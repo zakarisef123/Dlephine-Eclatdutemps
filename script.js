@@ -14,7 +14,8 @@ var I18N = {
     submitDefault: 'Envoyer ma demande',
     successMsg: "Votre demande de rendez-vous a bien été envoyée. Delphine vous confirme votre créneau par retour d'email ou de téléphone.",
     errorMsg: "Une erreur est survenue lors de l'envoi. Vous pouvez aussi nous contacter directement au +41 78 265 49 25 ou par email.",
-    takenMsg: "Désolé, ce créneau vient d'être réservé par une autre personne. Merci d'en choisir un autre."
+    takenMsg: "Désolé, ce créneau vient d'être réservé par une autre personne. Merci d'en choisir un autre.",
+    thanksRecap: 'Delphine a bien reçu votre demande pour le '
   },
   en: {
     weekdays: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],
@@ -30,7 +31,8 @@ var I18N = {
     submitDefault: 'Send my request',
     successMsg: "Your appointment request has been sent. Delphine will confirm your slot by email or phone.",
     errorMsg: 'Something went wrong while sending. You can also reach us directly at +41 78 265 49 25 or by email.',
-    takenMsg: 'Sorry, this time slot has just been booked by someone else. Please choose another one.'
+    takenMsg: 'Sorry, this time slot has just been booked by someone else. Please choose another one.',
+    thanksRecap: 'Delphine has received your request for '
   }
 }[LANG];
 
@@ -48,6 +50,74 @@ links.querySelectorAll('a').forEach(function(a){
     if (window.innerWidth <= 900) links.style.display = 'none';
   });
 });
+
+/* ---------- Suivi des conversions Google Ads (AW-18520211677) ----------
+   La balise Google est chargée dans le <head> de chaque page. Les envois ci-dessous
+   respectent le Consent Mode v2 : sans accord « Marketing », Google ne reçoit qu'un
+   signal anonyme sans cookie. */
+var ADS_ID = 'AW-18520211677';
+var ADS_CONVERSIONS = {
+  booking:      { label: 'R-lLCOi8k8AdEN2BkP9E', value: 139 }, // RDV - Réservation en ligne (principale)
+  calendarOpen: { label: 'BZTaCOu8k8AdEN2BkP9E' },             // RDV - Ouverture du calendrier (secondaire)
+  phoneClick:   { label: 'GZpmCO68k8AdEN2BkP9E', value: 139 }, // Appel - Clic sur le numéro (principale)
+  emailClick:   { label: 'Xh8FCOm9k8AdEN2BkP9E' },             // Contact - Clic e-mail (secondaire)
+  mapsClick:    { label: 'FcKLCOy9k8AdEN2BkP9E' }              // Itinéraire - Clic Google Maps (secondaire)
+};
+
+function trackConversion(name, extra){
+  var c = ADS_CONVERSIONS[name];
+  if (!c || typeof window.gtag !== 'function') return;
+  var params = { send_to: ADS_ID + '/' + c.label };
+  if (c.value){ params.value = c.value; params.currency = 'CHF'; }
+  if (extra){ for (var k in extra){ if (Object.prototype.hasOwnProperty.call(extra, k)) params[k] = extra[k]; } }
+  gtag('event', 'conversion', params);
+}
+
+function hasMarketingConsent(){
+  try{
+    var s = JSON.parse(localStorage.getItem('edt_consent_v1') || 'null');
+    return !!(s && s.marketing);
+  }catch(e){ return false; }
+}
+
+// Conversions améliorées : email / téléphone du formulaire, hachés par Google,
+// transmis uniquement si le visiteur a accepté les cookies marketing.
+function setEnhancedConversionData(email, phone){
+  if (!hasMarketingConsent() || typeof window.gtag !== 'function') return;
+  var data = {};
+  if (email) data.email = String(email).trim().toLowerCase();
+  var p = String(phone || '').replace(/[^\d+]/g, '');
+  if (p.indexOf('00') === 0) p = '+' + p.slice(2);
+  else if (/^0\d{9}$/.test(p)) p = '+41' + p.slice(1); // numéro suisse saisi au format national
+  if (/^\+\d{8,15}$/.test(p)) data.phone_number = p;
+  if (data.email || data.phone_number) gtag('set', 'user_data', data);
+}
+
+// Page Merci (merci.html / thank-you.html) : compte la réservation une seule fois.
+var PENDING_BOOKING_KEY = 'edt_pending_booking';
+(function(){
+  var thanks = document.querySelector('[data-thanks-page]');
+  if (!thanks) return;
+  var pending = null;
+  try{
+    pending = JSON.parse(sessionStorage.getItem(PENDING_BOOKING_KEY) || 'null');
+    sessionStorage.removeItem(PENDING_BOOKING_KEY); // un rafraîchissement ne recompte pas
+  }catch(e){}
+  if (!pending) return;
+  if (pending.recap) thanks.textContent = I18N.thanksRecap + pending.recap + '.';
+  setEnhancedConversionData(pending.email, pending.phone);
+  trackConversion('booking', { transaction_id: pending.id });
+})();
+
+// Clics sur téléphone, e-mail et Google Maps : un seul écouteur pour tous les liens du site.
+document.addEventListener('click', function(e){
+  var a = e.target.closest ? e.target.closest('a[href]') : null;
+  if (!a) return;
+  var href = a.getAttribute('href') || '';
+  if (href.indexOf('tel:') === 0) trackConversion('phoneClick');
+  else if (href.indexOf('mailto:') === 0 || href.indexOf('/cdn-cgi/l/email-protection') !== -1) trackConversion('emailClick');
+  else if (/google\.[a-z.]+\/maps|maps\.app\.goo\.gl|goo\.gl\/maps/.test(href)) trackConversion('mapsClick');
+}, true);
 
 /* ---------- Gestion du consentement RGPD (bandeau + Google Consent Mode v2) ---------- */
 (function(){
@@ -247,6 +317,7 @@ links.querySelectorAll('a').forEach(function(a){
     el.addEventListener('click', function(e){
       e.preventDefault();
       openCalendarModal();
+      trackConversion('calendarOpen');
     });
   });
 
@@ -482,6 +553,23 @@ links.querySelectorAll('a').forEach(function(a){
       });
     }).then(function(res){
       if (!res.ok) throw new Error('network');
+      // Conversion Google Ads « RDV - Réservation en ligne » : comptée sur la page Merci,
+      // uniquement quand on y arrive juste après un envoi réussi (pas en visite directe).
+      var thanksUrl = LANG === 'en' ? 'thank-you.html' : 'merci.html';
+      var pending = {
+        id: 'rdv-' + bookedKey + '-' + bookedTime,
+        recap: document.getElementById('fieldDate').value + I18N.recapAt + bookedTime,
+        email: document.getElementById('bkEmail').value,
+        phone: document.getElementById('bkPhone').value
+      };
+      var redirectToThanks = true;
+      try{ sessionStorage.setItem(PENDING_BOOKING_KEY, JSON.stringify(pending)); }
+      catch(e){
+        // Stockage indisponible (navigation privée stricte) : on compte la conversion ici.
+        redirectToThanks = false;
+        setEnhancedConversionData(pending.email, pending.phone);
+        trackConversion('booking', { transaction_id: pending.id });
+      }
       saveLocalBooking(bookedKey, bookedTime);
       markServerBooked(bookedKey, bookedTime);
       formStatus.className = 'form-status show ok';
@@ -492,9 +580,10 @@ links.querySelectorAll('a').forEach(function(a){
       renderDays();
       renderSlots();
       setTimeout(function(){
+        if (redirectToThanks){ window.location.href = thanksUrl; return; }
         closeBookingModal();
         recap.textContent = I18N.recapDefault;
-      }, 2500);
+      }, 1200);
     }).catch(function(err){
       formStatus.className = 'form-status show err';
       if (err && err.taken){
