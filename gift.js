@@ -192,10 +192,12 @@
           ];
           return sendMail({
             _subject: 'Nouvelle commande de bon cadeau - ' + name + ' - ' + res.code,
-            'Numéro du bon': res.code, 'Bon cadeau': name, 'Bénéficiaire': data.beneficiary,
+            'Numéro du bon': res.code,
+            'Valider le paiement (espace bons cadeaux)': SITE + 'espace-bons-cadeaux.html?code=' + encodeURIComponent(res.code),
+            'Bon cadeau': name, 'Bénéficiaire': data.beneficiary,
             'Expéditeur': data.sender || '-', 'Message': data.message || '-',
             'Acheteur': data.buyerName, email: data.buyerEmail, 'Téléphone': data.buyerPhone,
-            'Étape suivante': "Encaisser le règlement, puis valider le bon dans l'espace bons cadeaux : " + SITE + 'espace-bons-cadeaux.html',
+            'Étape suivante': "Encaisser le règlement (espèces ou TWINT), puis ouvrir le lien « Valider le paiement » ci-dessus et cliquer sur « Paiement reçu : émettre et envoyer ».",
             _replyto: data.buyerEmail, _autoresponse: reply.join('\n')
           }).catch(function(){ /* le bon est enregistré même si l'e-mail échoue : Delphine le voit dans son espace */ })
             .then(function(){ return res; });
@@ -293,6 +295,9 @@
     var key = '';
     try { key = sessionStorage.getItem(KEY_STORE) || ''; } catch(e){}
     var list = [], filter = 'all';
+    // Lien reçu par e-mail (espace-bons-cadeaux.html?code=EDT-...) : ouvre l'espace directement sur ce bon.
+    var focusCode = (new URLSearchParams(location.search).get('code') || '').toUpperCase();
+    var focused = false;
     var LABEL = { pending: 'En attente de paiement', issued: 'Émis', redeemed: 'Utilisé', cancelled: 'Annulé', expired: 'Expiré' };
 
     function api(method, body, query){
@@ -307,6 +312,12 @@
     function load(){
       return api('GET', null, '?list=1').then(function(j){
         list = j.vouchers; byId('gvLogin').hidden = true; byId('gvPanel').hidden = false; draw();
+        if (focusCode && !focused){
+          focused = true;
+          var row = root.querySelector('.gv-row[data-code="' + focusCode + '"]');
+          if (row) row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          else say('Le bon ' + focusCode + " n'a pas été trouvé.", false);
+        }
       }).catch(function(e){
         byId('gvLogin').hidden = false; byId('gvPanel').hidden = true;
         if (e.status === 503) say("L'espace n'est pas encore activé : ajoutez la variable VOUCHER_ADMIN_KEY dans Netlify (voir le guide).", false);
@@ -329,7 +340,7 @@
         if (v.status === 'issued') actions.push('<button data-a="resend" data-c="' + v.code + '" class="btn btn-ghost btn-sm">Renvoyer l\'e-mail</button>');
         if (v.status === 'pending' || v.status === 'issued') actions.push('<button data-a="cancel" data-c="' + v.code + '" class="btn btn-ghost btn-sm">Annuler</button>');
         if (v.status === 'redeemed' || v.status === 'cancelled') actions.push('<button data-a="reopen" data-c="' + v.code + '" class="btn btn-ghost btn-sm">Rétablir</button>');
-        return '<article class="gv-row">' +
+        return '<article class="gv-row' + (v.code === focusCode ? ' is-focus' : '') + '" data-code="' + esc(v.code) + '">' +
           '<div class="gv-row-head"><strong>' + esc(v.code) + '</strong><span class="gv-badge gv-' + v.status + '">' + LABEL[v.status] + '</span></div>' +
           '<p><b>' + esc(v.serviceName) + '</b> · ' + v.amount + ' CHF</p>' +
           '<p>Pour : ' + esc(v.beneficiary) + (v.sender ? ' · De : ' + esc(v.sender) : '') + '</p>' +
