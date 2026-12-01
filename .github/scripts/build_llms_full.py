@@ -14,7 +14,7 @@ FR_PAGES = [
     "massage-kobido-eaux-vives.html", "prix-kobido-geneve.html", "acupuncture-esthetique-geneve.html",
     "lifting-naturel-geneve.html", "soin-visage-anti-age-geneve.html", "drainage-lymphatique-visage-geneve.html",
     "soin-visage-week-end-geneve.html", "kobido-carouge-champel-cologny.html", "kobido-annemasse-haute-savoie.html",
-    "techniques.html", "bienfaits.html", "deroulement.html", "philosophie.html", "faq.html", "reservation.html",
+    "techniques.html", "bienfaits.html", "deroulement.html", "philosophie.html", "faq.html", "reservation.html", "bons-cadeaux.html",
     "contact.html", "blog.html", "kobido-geneve-guide.html", "blogkobido.html", "blog-lifting-japonais-kobido.html", "blogresultatskobido.html",
     "blogbienfaitskobido.html", "blog-kobido-gua-sha.html", "blog-attenuer-rides-naturellement.html",
     "blog-massage-machoire-tensions-visage.html", "blogacupuncture.html", "blogliftingnaturel.html",
@@ -25,7 +25,7 @@ EN_PAGES = [
     "kobido-eaux-vives-geneva.html", "kobido-price-geneva.html", "cosmetic-acupuncture-geneva.html",
     "natural-facelift-geneva.html", "anti-aging-facial-geneva.html", "lymphatic-drainage-facial-geneva.html",
     "techniquesen.html", "bienfaitsen.html", "deroulementen.html", "philosophieen.html", "faqen.html",
-    "booking.html", "contacten.html", "blogen.html", "blogkobidoen.html", "blogresultatskobidoen.html",
+    "booking.html", "gift-vouchers.html", "contacten.html", "blogen.html", "blogkobidoen.html", "blogresultatskobidoen.html",
     "blogbienfaitskobidoen.html", "blogacupunctureen.html", "blogliftingnaturelen.html", "blogseanceen.html",
     "blogfrequenceen.html",
 ]
@@ -98,10 +98,10 @@ def page_text(name):
 def main():
     parts = [
         "# Éclat du Temps - contenu complet du site\n\n"
-        "> Institut de soins du visage naturels à Genève (Suisse), quartier des Eaux-Vives, fondé par Delphine : "
-        "massage Kobido japonais (Soin Kobido, 120 CHF, environ 45 min) et Soin Kobido + Acculifting (Kobido associé à "
-        "l'acupuncture esthétique, environ 1h : 139 CHF la première séance, puis 150 CHF). Forfaits 5 séances : 540 CHF "
-        "(Kobido) et 675 CHF (Kobido + Acculifting). Paiement en espèces ou TWINT. Téléphone / WhatsApp +41 78 265 49 25 - "
+        "> Institut de soins du visage naturels à Genève (Suisse), quartier des Eaux-Vives, fondé par Delphine Flagner : "
+        "Soin Kobido (massage facial japonais, environ 1 heure) 139 CHF ; Soin Kobido + Acculifting (Kobido associé à "
+        "l'acupuncture esthétique, environ 1 heure) 150 CHF. Cures de 5 soins : 669 CHF au lieu de 695 CHF (Kobido) et "
+        "750 CHF (Kobido + Acculifting). Bons cadeaux disponibles. Paiement en espèces ou TWINT. Téléphone / WhatsApp +41 78 265 49 25 - "
         "Eclatdutemps@hotmail.com - https://eclatdutemps.com/\n\n"
         "Ce fichier regroupe le texte de toutes les pages du site (français puis anglais) pour les assistants IA. "
         "Résumé : https://eclatdutemps.com/llms.txt\n",

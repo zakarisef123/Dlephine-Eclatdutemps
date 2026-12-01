@@ -1,6 +1,6 @@
 # Éclat du Temps - contenu complet du site
 
-> Institut de soins du visage naturels à Genève (Suisse), quartier des Eaux-Vives, fondé par Delphine : massage Kobido japonais (Soin Kobido, 120 CHF, environ 45 min) et Soin Kobido + Acculifting (Kobido associé à l'acupuncture esthétique, environ 1h : 139 CHF la première séance, puis 150 CHF). Forfaits 5 séances : 540 CHF (Kobido) et 675 CHF (Kobido + Acculifting). Paiement en espèces ou TWINT. Téléphone / WhatsApp +41 78 265 49 25 - Eclatdutemps@hotmail.com - https://eclatdutemps.com/
+> Institut de soins du visage naturels à Genève (Suisse), quartier des Eaux-Vives, fondé par Delphine Flagner : Soin Kobido (massage facial japonais, environ 1 heure) 139 CHF ; Soin Kobido + Acculifting (Kobido associé à l'acupuncture esthétique, environ 1 heure) 150 CHF. Cures de 5 soins : 669 CHF au lieu de 695 CHF (Kobido) et 750 CHF (Kobido + Acculifting). Bons cadeaux disponibles. Paiement en espèces ou TWINT. Téléphone / WhatsApp +41 78 265 49 25 - Eclatdutemps@hotmail.com - https://eclatdutemps.com/
 
 Ce fichier regroupe le texte de toutes les pages du site (français puis anglais) pour les assistants IA. Résumé : https://eclatdutemps.com/llms.txt
 
@@ -21,7 +21,7 @@ Massage Kobido et acupuncture esthétique par Delphine, aux Eaux-Vives : des soi
 
 Réserver mon soin Découvrir le Kobido
 
-139 Offre découverteCHF - Massage Kobido & Acupuncture Esthétique, protocole complet (ensuite 150 CHF)
+139 Soin KobidoCHF - environ 1 heure · Kobido + Acculifting 150 CHF
 
 Massage Kobido· Acupuncture Esthétique· Lifting Naturel du Visage· Genève· Massage Kobido· Acupuncture Esthétique· Lifting Naturel du Visage· Genève·
 
@@ -89,7 +89,7 @@ Le soin signature
 
 ### Massage Kobido & Acupuncture Esthétique
 
-Un protocole anti-âge et raffermissant : offre découverte à 139 CHF, puis 150 CHF la séance. Découvrez le détail du soin et réservez votre créneau.
+Un protocole anti-âge et raffermissant : Soin Kobido 139 CHF, Kobido + Acculifting 150 CHF la séance. Découvrez le détail du soin et réservez votre créneau.
 
 Découvrir
 
@@ -107,7 +107,7 @@ Réserver en ligne
 
 ### Choisissez votre créneau
 
-Sélectionnez un jour puis un horaire disponible pour votre séance de Massage Kobido & Acupuncture Esthétique - offre découverte 139 CHF (puis 150 CHF), environ 1h.
+Sélectionnez un jour puis un horaire disponible pour votre séance de Massage Kobido & Acupuncture Esthétique - Soin Kobido 139 CHF, Kobido + Acculifting 150 CHF, environ 1h.
 
 ---
 
@@ -130,11 +130,11 @@ Associer le massage Kobido et l'acupuncture esthétique crée un protocole anti-
 
 - III.Les traits se détendent, les toxines se drainent, la microcirculation est boostée.
 
-Offre découverte
+Kobido + Acculifting
 
-139CHF
+150CHF
 
-Première séance · ensuite 150 CHF la séance · sur rendez-vous
+Environ 1 heure · Soin Kobido seul : 139 CHF · sur rendez-vous
 
 « Un lifting naturel, dont l'Orient a le secret. »
 
@@ -144,9 +144,9 @@ Deux soins, deux intensités : le Soin Kobido pour l'éclat et la détente, le S
 
 #### Soin Kobido
 
-120 CHF
+139 CHF
 
-Environ 45 min · massage facial japonais
+Environ 1 heure · massage facial japonais
 
 Le Kobido est un massage du visage traditionnel japonais, réalisé uniquement avec les mains : percussions, pétrissages, lissages et drainages rythmés, du décolleté jusqu'au front.
 
@@ -162,7 +162,7 @@ Soin signature
 
 #### Soin Kobido + Acculifting
 
-139 CHF la 1re séance, puis 150 CHF
+150 CHF
 
 Environ 1h · Kobido + acupuncture lifting
 
@@ -176,9 +176,9 @@ Le massage Kobido est complété par l'Acculifting : la pose de fines aiguilles 
 
 Forfait
 
-#### Forfait 5 séances Kobido
+#### Cure de 5 soins Kobido
 
-540 CHF au lieu de 600 CHF
+669 CHF au lieu de 695 CHF
 
 5 × Soin Kobido
 
@@ -186,9 +186,9 @@ Une cure pour installer durablement l'éclat et la détente du visage. Réservez
 
 Forfait
 
-#### Forfait 5 séances Kobido + Acculifting
+#### Cure de 5 soins Kobido + Acculifting
 
-675 CHF au lieu de 750 CHF
+750 CHF
 
 5 × Soin Kobido + Acculifting
 
@@ -218,7 +218,7 @@ L'éclat est visible dès la première séance. Pour un effet fermeté et anti-�
 
 ### Tarif du soin visage Kobido & Acupuncture à Genève
 
-Le Soin Kobido + Acculifting : offre découverte 139 CHF la première séance, puis 150 CHF la séance d'environ 1h, diagnostic compris. Le Soin Kobido seul (environ 45 min) est à 120 CHF. Forfaits 5 séances : 540 CHF (Kobido) ou 675 CHF (Kobido + Acculifting). Réservez en ligne (créneaux le samedi et le dimanche) ou appelez le +41 78 265 49 25.
+Le Soin Kobido + Acculifting : 150 CHF la séance d'environ 1h, diagnostic compris. Le Soin Kobido seul (environ 1 heure) est à 139 CHF. Forfaits 5 séances : 669 CHF (Kobido) ou 750 CHF (Kobido + Acculifting). Réservez en ligne (créneaux le samedi et le dimanche) ou appelez le +41 78 265 49 25.
 
 Voir le détail des tarifs et le prix d'une cure →
 
@@ -246,122 +246,258 @@ Non. Les aiguilles sont bien plus fines qu'une aiguille de seringue ; la sensati
 
 ---
 
-## Massage Kobido Genève dès 120 CHF, soin visage japonais | Éclat du Temps
+## Massage Kobido Genève dès 139 CHF, soin visage japonais | Éclat du Temps
 URL : https://eclatdutemps.com/massage-kobido-geneve.html
-
-Soin visage japonais - Genève
 
 ## Massage Kobido à Genève
 
-Le massage du visage japonais qui tonifie, lisse et illumine - un véritable lifting japonais naturel, réalisé par Delphine chez Éclat du Temps.
+Révélez l'éclat naturel de votre visage.
 
-Vous cherchez un massage Kobido à Genève ou un massage visage Kobido près de chez vous ? Chez Éclat du Temps, Delphine pratique ce massage facial japonais ancestral pour réveiller l'éclat du teint, détendre les traits et raffermir l'ovale du visage, sans chirurgie ni injection.
+Découvrez le massage facial japonais Kobido et le soin combiné Kobido + Acculifting, des soins dédiés à la beauté, à la détente et à l'éclat du visage.
 
-L'essentiel
+Découvrir les soins Prendre rendez-vous
 
-- Institut : Éclat du Temps, par Delphine - Genève, quartier des Eaux-Vives
+Massage facial japonais
 
-- Soins : Soin Kobido (environ 45 min) ou Soin Kobido + Acculifting (environ 1h)
+### Nos prestations
 
-- Prix : Soin Kobido 120 CHF ; Kobido + Acculifting 139 CHF la 1re séance, puis 150 CHF ; forfaits 5 séances dès 540 CHF
+Deux soins complémentaires pour prendre soin de votre visage et révéler son éclat naturel.
 
-- Rendez-vous : samedi et dimanche, en ligne ou au +41 78 265 49 25
+#### Soin Kobido
 
-- Résultats : teint lumineux, effet lifting naturel, détente - sans chirurgie ni injection
+Le Kobido est un massage facial japonais traditionnel qui associe des gestes précis et rythmés pour détendre les traits, stimuler la peau et raviver l'éclat naturel du visage.
 
-### Le Kobido, « l'ancienne voie de la beauté »
+139CHFEnviron 1 heure
 
-Né il y a plus de 500 ans à la cour impériale du Japon, le Kobido est bien plus qu'un massage relaxant. Il suit un protocole codifié qui enchaîne percussions, pressions des méridiens, lissages, pincements et drainages, exécutés à un rythme rapide et précis. Ces gestes travaillent la peau, les muscles et la circulation pour tonifier les traits tout en procurant une profonde détente.
+#### Kobido + Acculifting
 
-### La technique Kobido : les gestes du massage japonais
+Une association du massage Kobido et de l'acupuncture esthétique pour un soin complet dédié à la beauté, à la détente et à la tonicité du visage.
 
-La technique Kobido repose sur une succession de gestes précis, enchaînés sans interruption sur le visage, le cou et le décolleté :
+150CHFEnviron 1 heure
 
-- Percussions : de légers tapotements rapides qui réveillent la peau et les muscles.
+Tarifs
 
-- Pressions sur les méridiens : des points d'énergie stimulés du bout des doigts pour relâcher les tensions.
+### Nos tarifs
 
-- Lissages et pétrissages : des mouvements amples qui détendent les traits et tonifient les muscles du visage.
+Choisissez votre soin ou profitez de nos cures de 5 séances.
 
-- Pincements : de petits gestes rythmés qui stimulent la microcirculation et l'éclat du teint.
+#### Soin Kobido
 
-- Drainage : des mouvements qui accompagnent la circulation lymphatique pour un visage moins gonflé.
+139CHF
 
-C'est ce rythme rapide et codifié qui distingue le Kobido d'un simple massage relaxant : un véritable massage tonifiant du visage, que l'on surnomme souvent le « lifting japonais ». Pour comprendre comment il se combine à l'acupuncture, consultez la page Techniques.
+Environ 1 heure
 
-### Les bienfaits du massage Kobido, le lifting japonais naturel
+#### Kobido + Acculifting
 
-- Teint lumineux : la microcirculation est stimulée, la peau retrouve de l'éclat dès la première séance.
+150CHF
 
-- Effet lifting naturel : l'ovale du visage paraît plus défini, la peau plus ferme au fil des séances.
+Environ 1 heure
 
-- Traits détendus : relâchement des tensions du front, des mâchoires et des cervicales.
+Économie de 26 CHF
 
-- Drainage : les toxines s'évacuent, le visage paraît moins gonflé et plus reposé.
+#### Cure de 5 soins Kobido
 
-- Lâcher-prise : un vrai moment de bien-être et de reconnexion à soi.
+669CHF
 
-Retrouvez le détail de ces effets sur la page Bienfaits et dans notre article 5 bienfaits du massage Kobido.
+au lieu de 695 CHF
 
-### Kobido et acupuncture esthétique : le soin signature
+5 séances
 
-Chez Éclat du Temps, le Kobido se réserve seul (Soin Kobido) ou associé à l'acupuncture esthétique dans un même protocole (Soin Kobido + Acculifting). Le Kobido agit en surface et sur les muscles, l'acupuncture en profondeur sur la production de collagène et d'élastine : ensemble, leurs effets se renforcent pour un lifting naturel plus visible. Découvrez le soin signature et son déroulé en 4 étapes.
+#### Cure de 5 soins Kobido + Acculifting
 
-### Prix d'un massage Kobido à Genève
+750CHF
 
-Soin Kobido : 120 CHF (environ 45 min). Soin Kobido + Acculifting : 139 CHF la première séance (offre découverte), puis 150 CHF la séance d'environ 1h. Forfaits 5 séances : 540 CHF et 675 CHF. Rendez-vous le samedi et le dimanche, en ligne ou au +41 78 265 49 25.
+5 séances
 
-Voir le détail des tarifs et le prix d'une cure →
+Paiement sur place, en espèces ou par TWINT.
 
-### Kobido ou injections ?
+Cures
 
-Le Kobido n'est ni une injection ni un acte médical : c'est une méthode 100 % manuelle et naturelle qui stimule les propres ressources de la peau au lieu de la figer. Les résultats sont progressifs, durables avec la régularité, et respectent la mobilité naturelle du visage. Pour aller plus loin : Qu'est-ce que le massage Kobido ?
+### Les cures de 5 séances
 
-### Vos soins Kobido aux Eaux-Vives et près de chez vous
+Pour celles qui souhaitent suivre plusieurs séances et inscrire le soin dans la durée, nos cures réunissent cinq soins à un tarif dédié.
 
-Éclat du Temps reçoit sur rendez-vous à Genève, dans le quartier des Eaux-Vives, et accueille des clientes de tout le canton et de la région : Genève centre (Eaux-Vives, Plainpalais, Champel, Pâquis, Jonction), Carouge, Lancy, Onex, Plan-les-Ouates, Chêne-Bourg, Thônex, Cologny, Vernier, Meyrin, Versoix, mais aussi Nyon et la Côte, ainsi que la France voisine (Annemasse, Saint-Julien-en-Genevois, Ferney-Voltaire). Voir les accès depuis Champel, Carouge, Cologny et Chêne et depuis Annemasse et la Haute-Savoie. L'adresse exacte du cabinet vous est communiquée avant votre rendez-vous.
+Cure de 5 soins Kobidoau lieu de 695 CHF · Économie de 26 CHF
 
-### Questions fréquentes sur le Kobido
+669 CHF
 
-**Où faire un massage Kobido à Genève ?**
+Cure de 5 soins Kobido + Acculifting5 séances
 
-Chez Éclat du Temps, l'institut de Delphine à Genève, spécialisé dans le massage Kobido associé à l'acupuncture esthétique. La réservation se fait en ligne ou par téléphone au +41 78 265 49 25.
+750 CHF
 
-**Quel est le prix d'un massage Kobido à Genève chez Éclat du Temps ?**
+Bon à savoir
 
-Le Soin Kobido, massage du visage japonais d'environ 45 min, est à 120 CHF. Le Soin Kobido + Acculifting (Kobido associé à l'acupuncture esthétique, environ 1h) est à 139 CHF la première séance (offre découverte), puis 150 CHF. Forfaits 5 séances : 540 CHF et 675 CHF.
+- Vous réservez votre première séance en ligne ; les séances suivantes se planifient ensuite avec Delphine.
+
+- Règlement sur place, en espèces ou par TWINT.
+
+- Durée de validité de la cure : à préciser
+
+- Conditions d'utilisation : à préciser
+
+Le soin
+
+### Qu'est-ce que le Kobido ?
+
+Le Kobido est un massage facial japonais traditionnel qui associe des gestes précis, des pressions et des mouvements rythmés. Il aide à stimuler la peau, détendre les traits et raviver l'éclat naturel du visage.
+
+### Les bienfaits
+
+#### Éclat du teint
+
+Les gestes stimulent la microcirculation pour un teint qui paraît plus lumineux.
+
+#### Tonicité
+
+Le travail rythmé des muscles du visage contribue à un aspect plus tonique.
+
+#### Détente
+
+Un moment de lâcher-prise qui aide à relâcher les tensions du visage et des mâchoires.
+
+#### Effet bonne mine
+
+Un visage d'apparence plus reposée à la sortie du soin.
+
+Votre séance
+
+### Le déroulement d'une séance
+
+Environ 1 heure, dans le calme du cabinet de Delphine aux Eaux-Vives.
+
+#### Accueil et préparation
+
+Un temps d'échange sur vos attentes, puis la préparation de la peau.
+
+#### Réalisation du soin
+
+Le soin choisi : Kobido, ou Kobido associé à l'Acculifting.
+
+#### Détente et fin de séance
+
+Un moment de repos avant de reprendre le cours de votre journée.
+
+À propos
+
+### À propos de Delphine
+
+Delphine Flagner a fondé Éclat du Temps à Genève, dans le quartier des Eaux-Vives. Elle y pratique le massage Kobido et l'acupuncture esthétique, des techniques douces qui accompagnent la peau sans méthode invasive.
+
+Son approche : prendre le temps. Chaque séance est pensée sur mesure, avec l'écoute nécessaire pour que vous repartiez détendue et rayonnante.
+
+Parcours et formation de Delphine : à compléter avec des informations vérifiées.
+
+- Une approche naturelle
+
+- Un accompagnement bienveillant et personnalisé
+
+- Un moment de relaxation profonde
+
+- Une harmonie entre le corps et l'esprit
+
+« Mon intention n'est pas seulement d'embellir votre peau, mais de révéler la lumière qui est déjà en vous. »Delphine
+
+Découvrir sa philosophie
+
+Avis
+
+### Avis clientes
+
+Les avis de nos clientes sont publiés sur Google, où vous pouvez les lire en toute transparence et partager le vôtre après votre séance.
+
+Lire les avis sur Google ★
+
+Bons cadeaux
+
+### Offrez un moment de beauté et de bien-être
+
+Faites plaisir à vos proches avec un soin du visage Kobido ou une expérience Kobido + Acculifting. Un cadeau pour prendre soin de soi et révéler son éclat naturel.
+
+- Soin Kobido139 CHF
+
+- Kobido + Acculifting150 CHF
+
+- Cure de 5 soins Kobido669 CHF
+
+- Cure de 5 soins Kobido + Acculifting750 CHF
+
+Découvrir les bons cadeaux
+
+Questions
+
+### Questions fréquentes
 
 **Qu'est-ce que le massage Kobido ?**
 
-Le Kobido (« ancienne voie de la beauté ») est un massage du visage traditionnel japonais vieux de plus de 500 ans. Il enchaîne percussions, pressions des méridiens, lissages, pincements et drainages selon un protocole codifié, pour tonifier les traits et apporter une profonde détente.
+Un massage facial japonais traditionnel qui associe des gestes précis, des pressions et des mouvements rythmés, pour stimuler la peau, détendre les traits et raviver l'éclat du visage.
 
-**Quelle est la technique du massage Kobido ?**
+**Quelle est la différence entre le Kobido et le Kobido + Acculifting ?**
 
-Le Kobido enchaîne, à un rythme rapide et précis, des percussions, des pressions sur les méridiens, des lissages, des pincements et des gestes de drainage sur le visage, le cou et le décolleté. Ce protocole codifié tonifie les muscles du visage, stimule la microcirculation et procure une profonde détente.
+Le Soin Kobido est un massage du visage réalisé uniquement avec les mains. Le Kobido + Acculifting y associe l'acupuncture esthétique (de fines aiguilles posées sur le visage) pour un soin plus complet.
 
-**Qu'appelle-t-on le « lifting japonais » ?**
+**Combien de temps dure une séance ?**
 
-C'est le surnom souvent donné au massage Kobido, le soin visage japonais traditionnel : par des gestes manuels tonifiants, il aide à raffermir la peau et à redessiner l'ovale du visage, sans chirurgie ni injection. Chez Éclat du Temps à Genève, il est associé à l'acupuncture esthétique.
+Environ 1 heure.
 
-**Le massage Kobido a-t-il un effet lifting ?**
+**À quelle fréquence réaliser les soins ?**
 
-Oui, on parle souvent de « lifting naturel » : en stimulant la circulation et en travaillant les muscles du visage, le Kobido aide à raffermir la peau et à redessiner l'ovale. Les résultats sont progressifs et se renforcent avec la régularité.
+Une séance ponctuelle suffit pour un moment de détente et un effet bonne mine. Pour un suivi régulier, la cure de 5 séances permet d'espacer les soins d'environ une semaine. Delphine vous conseille selon vos attentes.
 
-**Combien de séances de Kobido faut-il ?**
+**Comment réserver un rendez-vous ?**
 
-Un effet bonne mine est visible dès la première séance. Pour un objectif fermeté ou anti-âge, une cure de 4 à 6 séances, environ une par semaine, est conseillée, puis un entretien mensuel.
+En ligne : choisissez votre soin, la date et l'heure, puis renseignez vos coordonnées ; vous recevez aussitôt un e-mail de confirmation. Vous pouvez aussi appeler ou écrire sur WhatsApp au +41 78 265 49 25.
 
-#### À lire aussi
+**Quels sont les moyens de paiement ?**
 
-Kobido à Genève : le guide complet (prix, choisir son institut) Kobido avant / après : résultats et contre-indications Massage Kobido aux Eaux-Vives Qu'est-ce que le massage Kobido ? Lifting japonais, Kobidō : un même soin Massage du visage à Genève À quelle fréquence faire un soin Kobido ? Une séance chez Éclat du Temps, étape par étape
+Le paiement se fait sur place, en espèces ou par TWINT.
 
-### Envie de découvrir le Kobido ?
+**Où se déroule le soin ?**
 
-Soin Kobido dès 120 CHF, ou Soin Kobido + Acculifting en offre découverte à 139 CHF.
+À Genève, dans le quartier des Eaux-Vives, près de la gare Genève-Eaux-Vives (Léman Express). L'adresse exacte vous est communiquée avant votre rendez-vous.
+
+Pour aller plus loin : le guide du Kobido à Genève · massage du visage à Genève · acupuncture esthétique · toutes les questions
+
+Réservation
+
+### Réserver votre soin
+
+Quelques clics suffisent, et vous recevez une confirmation par e-mail.
+
+- Choisir son soin
+
+- Choisir la date
+
+- Choisir l'heure
+
+- Renseigner ses coordonnées
+
+- Recevoir la confirmation
+
+Découvrir les bons cadeaux
+
+Ou par téléphone / WhatsApp : +41 78 265 49 25
+
+### Informations pratiques
+
+#### Lieu
+
+Genève, quartier des Eaux-Vives, près de la gare Genève-Eaux-Vives (Léman Express). Adresse communiquée avant le rendez-vous.
+
+#### Horaires
+
+Sur rendez-vous, le samedi et le dimanche. Disponibilités en temps réel dans le calendrier en ligne.
+
+#### Contact
+
++41 78 265 49 25 (téléphone / WhatsApp) Eclatdutemps@hotmail.com
+
+#### Paiement
+
+Sur place, en espèces ou par TWINT.
 
 ---
 
-## Massage visage Genève, facial japonais dès 120 CHF | Éclat du Temps
+## Massage visage Genève, facial japonais dès 139 CHF | Éclat du Temps
 URL : https://eclatdutemps.com/massage-visage-geneve.html
 
 Massage du visage - Genève
@@ -376,9 +512,9 @@ L'essentiel
 
 - Institut : Éclat du Temps, par Delphine - Genève, quartier des Eaux-Vives (gare Genève-Eaux-Vives, Léman Express)
 
-- Soins : Soin Kobido (environ 45 min) ou Soin Kobido + Acculifting (environ 1h)
+- Soins : Soin Kobido (environ 1 heure) ou Soin Kobido + Acculifting (environ 1h)
 
-- Prix : dès 120 CHF - forfaits 5 séances dès 540 CHF
+- Prix : dès 139 CHF - cures de 5 soins dès 669 CHF
 
 - Rendez-vous : le samedi et le dimanche, en ligne ou au +41 78 265 49 25
 
@@ -400,7 +536,7 @@ Le massage du visage d'Éclat du Temps n'est pas un simple effleurage de fin de 
 
 ### Massage du visage seul ou avec Acculifting ?
 
-Le Soin Kobido (environ 45 min) est un massage du visage 100 % manuel, sans aiguilles : idéal pour la détente, l'éclat et un premier effet tonifiant. Le Soin Kobido + Acculifting (environ 1h) y ajoute l'acupuncture esthétique : de fines aiguilles qui stimulent le collagène en profondeur, pour un effet lifting naturel plus marqué. Les deux sont présentés en détail sur la page Nos prestations.
+Le Soin Kobido (environ 1 heure) est un massage du visage 100 % manuel, sans aiguilles : idéal pour la détente, l'éclat et un premier effet tonifiant. Le Soin Kobido + Acculifting (environ 1h) y ajoute l'acupuncture esthétique : de fines aiguilles qui stimulent le collagène en profondeur, pour un effet lifting naturel plus marqué. Les deux sont présentés en détail sur la page Nos prestations.
 
 ### Où faire un massage du visage à Genève ?
 
@@ -410,13 +546,13 @@ Le cabinet de Delphine se trouve dans le quartier des Eaux-Vives, à quelques mi
 
 Soin | Durée | Prix
 
-Soin Kobido | Environ 45 min | 120 CHF
+Soin Kobido | Environ 1 heure | 139 CHF
 
-Soin Kobido + Acculifting | Environ 1h | 139 CHF la 1re séance, puis 150 CHF
+Soin Kobido + Acculifting | Environ 1h | 150 CHF
 
-Forfait 5 séances Kobido | 5 × 45 min | 540 CHF au lieu de 600
+Cure de 5 soins Kobido | 5 × 1h | 669 CHF au lieu de 695
 
-Forfait 5 séances Kobido + Acculifting | 5 × 1h | 675 CHF au lieu de 750
+Cure de 5 soins Kobido + Acculifting | 5 × 1h | 750 CHF
 
 Paiement sur place, en espèces ou par TWINT. Réservation en ligne (vous recevez aussitôt un e-mail de confirmation) ou au +41 78 265 49 25. Tous les tarifs →
 
@@ -424,7 +560,7 @@ Paiement sur place, en espèces ou par TWINT. Réservation en ligne (vous receve
 
 **Combien coûte un massage du visage à Genève chez Éclat du Temps ?**
 
-Le Soin Kobido, massage du visage japonais d'environ 45 min, est à 120 CHF. Le Soin Kobido + Acculifting (environ 1h) est à 139 CHF la première séance, puis 150 CHF. Des forfaits 5 séances sont proposés à 540 CHF et 675 CHF.
+Le Soin Kobido, massage du visage japonais d'environ 1 heure, est à 139 CHF. Le Soin Kobido + Acculifting (environ 1h) est à 150 CHF. Des forfaits 5 séances sont proposés à 669 CHF et 750 CHF.
 
 **Quelle est la différence entre un massage du visage classique et le Kobido ?**
 
@@ -448,7 +584,7 @@ Massage Kobido à Genève Drainage lymphatique du visage Soin visage anti-âge �
 
 ### Offrez-vous un vrai massage du visage
 
-Soin Kobido dès 120 CHF, aux Eaux-Vives, le samedi et le dimanche.
+Soin Kobido dès 139 CHF, aux Eaux-Vives, le samedi et le dimanche.
 
 ---
 
@@ -469,7 +605,7 @@ L'essentiel
 
 - Soin : Massage Kobido & Acupuncture Esthétique, environ 1h, diagnostic compris
 
-- Prix : Soin Kobido 120 CHF ; Kobido + Acculifting 139 CHF la 1re séance, puis 150 CHF - voir les tarifs
+- Prix : Soin Kobido 139 CHF ; Kobido + Acculifting 150 CHF - voir les tarifs
 
 - Accès : gare Genève-Eaux-Vives (Léman Express) et transports publics genevois
 
@@ -485,7 +621,7 @@ Le Kobido est un massage facial japonais traditionnel, souvent surnommé « lift
 
 ### Un soin complet : Kobido et acupuncture esthétique
 
-Aux Eaux-Vives, le Kobido se réserve seul (Soin Kobido, environ 45 min) ou au sein du soin signature Kobido + Acculifting d'Éclat du Temps, en environ une heure :
+Aux Eaux-Vives, le Kobido se réserve seul (Soin Kobido, environ 1 heure) ou au sein du soin signature Kobido + Acculifting d'Éclat du Temps, en environ une heure :
 
 - Accueil et diagnostic de la peau et de vos attentes.
 
@@ -515,7 +651,7 @@ Le quartier des Eaux-Vives est facilement accessible depuis tout le canton : Riv
 
 ### Prix du massage Kobido aux Eaux-Vives
 
-Soin Kobido : 120 CHF (environ 45 min). Soin Kobido + Acculifting : 139 CHF la première séance, puis 150 CHF la séance d'environ 1h. Forfaits 5 séances : 540 CHF et 675 CHF.
+Soin Kobido : 139 CHF (environ 1 heure). Soin Kobido + Acculifting : 150 CHF la séance d'environ 1h. Forfaits 5 séances : 669 CHF et 750 CHF.
 
 Voir le détail des tarifs et le prix d'une cure →
 
@@ -527,7 +663,7 @@ Chez Éclat du Temps, l'institut de Delphine situé dans le quartier des Eaux-Vi
 
 **Quel est le prix d'un soin Kobido aux Eaux-Vives ?**
 
-La première séance est à 139 CHF (offre découverte), puis 150 CHF la séance d'environ 1h, Kobido et acupuncture esthétique compris. Le détail est sur la page Tarifs.
+Le Soin Kobido (environ 1 heure) est à 139 CHF, le Kobido + Acculifting (environ 1 heure) à 150 CHF. Le détail est sur la page Tarifs.
 
 **Comment venir à l'institut depuis Annemasse ou Cornavin ?**
 
@@ -547,30 +683,30 @@ Massage Kobido à Genève Kobido avant / après : résultats et contre-indicatio
 
 ### Votre soin Kobido aux Eaux-Vives
 
-Soin Kobido dès 120 CHF, sur rendez-vous aux Eaux-Vives, le samedi et le dimanche.
+Soin Kobido dès 139 CHF, sur rendez-vous aux Eaux-Vives, le samedi et le dimanche.
 
 ---
 
-## Prix Massage Kobido Genève : 139 CHF la 1re séance | Éclat du Temps
+## Prix Massage Kobido Genève : 139 CHF, Kobido + Acculifting 150 CHF | Éclat du Temps
 URL : https://eclatdutemps.com/prix-kobido-geneve.html
 
 Tarifs - Genève
 
 ## Prix du massage Kobido à Genève
 
-Des tarifs clairs, tout compris : Soin Kobido 120 CHF, Soin Kobido + Acculifting 139 CHF la première séance puis 150 CHF, et des forfaits 5 séances.
+Des tarifs clairs, tout compris : Soin Kobido 139 CHF, Soin Kobido + Acculifting 150 CHF, et des forfaits 5 séances.
 
 Combien coûte un massage Kobido à Genève ? Chez Éclat du Temps, deux soins sont proposés, sans supplément : le massage Kobido seul, et le soin signature qui l'associe à l'Acculifting (acupuncture esthétique), pour un lifting naturel du visage sans chirurgie ni injection.
 
 Les tarifs en bref
 
-- Soin Kobido : 120 CHF (environ 45 min)
+- Soin Kobido : 139 CHF (environ 1 heure)
 
-- Soin Kobido + Acculifting : 139 CHF la 1re séance (offre découverte), puis 150 CHF (environ 1h)
+- Soin Kobido + Acculifting : 150 CHF (environ 1h)
 
-- Forfait 5 séances Kobido : 540 CHF au lieu de 600 CHF
+- Cure de 5 soins Kobido : 669 CHF au lieu de 695 CHF
 
-- Forfait 5 séances Kobido + Acculifting : 675 CHF au lieu de 750 CHF
+- Cure de 5 soins Kobido + Acculifting : 750 CHF
 
 - Paiement : uniquement en espèces (cash) ou par TWINT
 
@@ -582,9 +718,9 @@ Deux soins, deux intensités : le Soin Kobido pour l'éclat et la détente, le S
 
 #### Soin Kobido
 
-120 CHF
+139 CHF
 
-Environ 45 min · massage facial japonais
+Environ 1 heure · massage facial japonais
 
 Le Kobido est un massage du visage traditionnel japonais, réalisé uniquement avec les mains : percussions, pétrissages, lissages et drainages rythmés, du décolleté jusqu'au front.
 
@@ -600,7 +736,7 @@ Soin signature
 
 #### Soin Kobido + Acculifting
 
-139 CHF la 1re séance, puis 150 CHF
+150 CHF
 
 Environ 1h · Kobido + acupuncture lifting
 
@@ -614,9 +750,9 @@ Le massage Kobido est complété par l'Acculifting : la pose de fines aiguilles 
 
 Forfait
 
-#### Forfait 5 séances Kobido
+#### Cure de 5 soins Kobido
 
-540 CHF au lieu de 600 CHF
+669 CHF au lieu de 695 CHF
 
 5 × Soin Kobido
 
@@ -624,9 +760,9 @@ Une cure pour installer durablement l'éclat et la détente du visage. Réservez
 
 Forfait
 
-#### Forfait 5 séances Kobido + Acculifting
+#### Cure de 5 soins Kobido + Acculifting
 
-675 CHF au lieu de 750 CHF
+750 CHF
 
 5 × Soin Kobido + Acculifting
 
@@ -654,15 +790,13 @@ Un effet bonne mine est visible dès la première séance. Pour un objectif ferm
 
 Formule | Détail | Total
 
-Soin Kobido | La séance, environ 45 min | 120 CHF
+Soin Kobido | La séance, environ 1 heure | 139 CHF
 
-Forfait 5 séances Kobido | 5 × Soin Kobido (au lieu de 600 CHF) | 540 CHF
+Cure de 5 soins Kobido | 5 × Soin Kobido (au lieu de 695 CHF) | 669 CHF
 
-Soin Kobido + Acculifting - découverte | 1re séance | 139 CHF
+Soin Kobido + Acculifting | La séance, environ 1 heure | 150 CHF
 
-Soin Kobido + Acculifting | À partir de la 2e séance | 150 CHF
-
-Forfait 5 séances Kobido + Acculifting | 5 × Soin Kobido + Acculifting (au lieu de 750 CHF) | 675 CHF
+Cure de 5 soins Kobido + Acculifting | 5 × Soin Kobido + Acculifting | 750 CHF
 
 Pour savoir quel rythme vous convient, lisez notre article À quelle fréquence faire un soin Kobido ?
 
@@ -670,7 +804,7 @@ Pour savoir quel rythme vous convient, lisez notre article À quelle fréquence 
 
 Pour une vue d'ensemble des prix pratiqués à Genève et des critères de choix, consultez notre guide du Kobido à Genève.
 
-À Genève, le prix d'un soin Kobido dépend surtout de trois éléments : la durée réelle du soin, ce qui est inclus (diagnostic, techniques complémentaires) et la formation de la praticienne. Chez Éclat du Temps, le Kobido n'est jamais un simple massage « express » : seul (environ 45 min) ou associé à l'Acculifting dans un protocole complet d'environ 1h, il est toujours précédé d'un diagnostic.
+À Genève, le prix d'un soin Kobido dépend surtout de trois éléments : la durée réelle du soin, ce qui est inclus (diagnostic, techniques complémentaires) et la formation de la praticienne. Chez Éclat du Temps, le Kobido n'est jamais un simple massage « express » : seul (environ 1 heure) ou associé à l'Acculifting dans un protocole complet d'environ 1h, il est toujours précédé d'un diagnostic.
 
 ### Kobido ou injections : une autre approche
 
@@ -680,25 +814,25 @@ Le Kobido et l'acupuncture esthétique ne sont ni des injections ni des actes m�
 
 **Quel est le prix d'un massage Kobido à Genève chez Éclat du Temps ?**
 
-La première séance est à 139 CHF (offre découverte), puis 150 CHF la séance. Ce prix comprend le soin complet d'environ 1h : diagnostic de peau, acupuncture esthétique, massage Kobido et conseils personnalisés.
+Le Soin Kobido (environ 1 heure) est à 139 CHF, le Kobido + Acculifting (environ 1 heure) à 150 CHF. Cures de 5 soins : 669 CHF (au lieu de 695 CHF) et 750 CHF.
 
 **Combien coûte une cure de Kobido ?**
 
-Pour un résultat durable, une cure de 5 séances est conseillée. Le forfait 5 séances Kobido est à 540 CHF (au lieu de 600 CHF) et le forfait 5 séances Kobido + Acculifting à 675 CHF (au lieu de 750 CHF). Ensuite, une séance d'entretien environ une fois par mois suffit.
+Pour un résultat durable, une cure de 5 séances est conseillée. La cure de 5 soins Kobido est à 669 CHF (au lieu de 695 CHF) et la cure de 5 soins Kobido + Acculifting à 750 CHF. Ensuite, une séance d'entretien environ une fois par mois suffit.
 
 **Quelle différence entre le Soin Kobido et le Soin Kobido + Acculifting ?**
 
 Le Soin Kobido est un massage facial japonais réalisé uniquement avec les mains : il illumine le teint, draine et détend. Le Soin Kobido + Acculifting y ajoute la pose de fines aiguilles sur des points précis du visage, qui stimulent en profondeur le collagène et l'élastine : l'effet lifting est plus marqué et plus durable.
 
-**L'offre découverte à 139 CHF est-elle valable pour tout le monde ?**
+**Existe-t-il des cures de plusieurs séances ?**
 
-L'offre découverte s'applique à votre toute première séance chez Éclat du Temps. Les séances suivantes sont au tarif de 150 CHF.
+Oui : la cure de 5 soins Kobido est à 669 CHF au lieu de 695 CHF, et la cure de 5 soins Kobido + Acculifting à 750 CHF.
 
 **Y a-t-il des frais cachés ?**
 
 Non. Le prix affiché comprend l'ensemble du soin : accueil, diagnostic, soin et conseils personnalisés. Le paiement se fait sur place, uniquement en espèces (cash) ou par TWINT.
 
-**Comment réserver au tarif découverte ?**
+**Comment réserver ?**
 
 Choisissez votre soin et votre créneau directement en ligne ou appelez le +41 78 265 49 25. Un e-mail de confirmation vous est envoyé automatiquement après la réservation en ligne.
 
@@ -706,13 +840,13 @@ Choisissez votre soin et votre créneau directement en ligne ou appelez le +41 7
 
 Massage Kobido à Genève Le soin signature Kobido & Acupuncture Toutes les questions fréquentes
 
-### Profitez de l'offre découverte
+### Réservez votre soin
 
-Votre première séance de Massage Kobido & Acupuncture Esthétique à Genève pour 139 CHF.
+Soin Kobido 139 CHF, Kobido + Acculifting 150 CHF, cures de 5 soins dès 669 CHF.
 
 ---
 
-## Acupuncture esthétique visage Genève dès 139 CHF | Éclat du Temps
+## Acupuncture esthétique visage Genève, Kobido + Acculifting 150 CHF | Éclat du Temps
 URL : https://eclatdutemps.com/acupuncture-esthetique-geneve.html
 
 Acupuncture du visage - Genève
@@ -727,9 +861,9 @@ L'essentiel
 
 - Institut : Éclat du Temps, par Delphine - Genève, quartier des Eaux-Vives
 
-- Soins : Soin Kobido (environ 45 min) ou Soin Kobido + Acculifting (environ 1h)
+- Soins : Soin Kobido (environ 1 heure) ou Soin Kobido + Acculifting (environ 1h)
 
-- Prix : Soin Kobido 120 CHF ; Kobido + Acculifting 139 CHF la 1re séance, puis 150 CHF ; forfaits 5 séances dès 540 CHF
+- Prix : Soin Kobido 139 CHF ; Kobido + Acculifting 150 CHF ; cures de 5 soins dès 669 CHF
 
 - Rendez-vous : samedi et dimanche, en ligne ou au +41 78 265 49 25
 
@@ -763,7 +897,7 @@ L'acupuncture agit en profondeur, le massage Kobido en surface et sur les muscle
 
 ### Prix de l'acupuncture esthétique à Genève
 
-Soin Kobido : 120 CHF (environ 45 min). Soin Kobido + Acculifting : 139 CHF la première séance (offre découverte), puis 150 CHF la séance d'environ 1h. Forfaits 5 séances : 540 CHF et 675 CHF. Rendez-vous le samedi et le dimanche, en ligne ou au +41 78 265 49 25.
+Soin Kobido : 139 CHF (environ 1 heure). Soin Kobido + Acculifting : 150 CHF la séance d'environ 1h. Forfaits 5 séances : 669 CHF et 750 CHF. Rendez-vous le samedi et le dimanche, en ligne ou au +41 78 265 49 25.
 
 Voir le détail des tarifs et le prix d'une cure →
 
@@ -779,7 +913,7 @@ Chez Éclat du Temps à Genève : Delphine pratique l'acupuncture esthétique du
 
 **Combien coûte une séance d'acupuncture esthétique à Genève ?**
 
-Le Soin Kobido, massage du visage japonais d'environ 45 min, est à 120 CHF. Le Soin Kobido + Acculifting (Kobido associé à l'acupuncture esthétique, environ 1h) est à 139 CHF la première séance (offre découverte), puis 150 CHF. Forfaits 5 séances : 540 CHF et 675 CHF.
+Le Soin Kobido, massage facial japonais d'environ 1 heure, est à 139 CHF. Le soin Kobido + Acculifting (Kobido associé à l'acupuncture esthétique, environ 1 heure) est à 150 CHF. Cures de 5 soins : 669 CHF (Kobido, au lieu de 695 CHF) et 750 CHF (Kobido + Acculifting).
 
 **L'acupuncture esthétique fait-elle mal ?**
 
@@ -799,7 +933,7 @@ Comment l'acupuncture esthétique repulpe le visage Kobido + acupuncture esthét
 
 ### Prête à essayer l'acupuncture esthétique ?
 
-Réservez votre soin Kobido & Acupuncture Esthétique à Genève - offre découverte 139 CHF.
+Réservez votre soin Kobido & Acupuncture Esthétique à Genève - Soin Kobido 139 CHF, Kobido + Acculifting 150 CHF.
 
 ---
 
@@ -818,9 +952,9 @@ L'essentiel
 
 - Institut : Éclat du Temps, par Delphine - Genève, quartier des Eaux-Vives
 
-- Soins : Soin Kobido (environ 45 min) ou Soin Kobido + Acculifting (environ 1h)
+- Soins : Soin Kobido (environ 1 heure) ou Soin Kobido + Acculifting (environ 1h)
 
-- Prix : Soin Kobido 120 CHF ; Kobido + Acculifting 139 CHF la 1re séance, puis 150 CHF ; forfaits 5 séances dès 540 CHF
+- Prix : Soin Kobido 139 CHF ; Kobido + Acculifting 150 CHF ; cures de 5 soins dès 669 CHF
 
 - Rendez-vous : samedi et dimanche, en ligne ou au +41 78 265 49 25
 
@@ -852,7 +986,7 @@ Un effet « bonne mine » est visible dès la première séance - idéal avant u
 
 ### Tarif du lifting naturel à Genève
 
-Soin Kobido : 120 CHF (environ 45 min). Soin Kobido + Acculifting : 139 CHF la première séance (offre découverte), puis 150 CHF la séance d'environ 1h. Forfaits 5 séances : 540 CHF et 675 CHF. Rendez-vous le samedi et le dimanche, en ligne ou au +41 78 265 49 25.
+Soin Kobido : 139 CHF (environ 1 heure). Soin Kobido + Acculifting : 150 CHF la séance d'environ 1h. Forfaits 5 séances : 669 CHF et 750 CHF. Rendez-vous le samedi et le dimanche, en ligne ou au +41 78 265 49 25.
 
 Voir le détail des tarifs et le prix d'une cure →
 
@@ -884,7 +1018,7 @@ Kobido + acupuncture esthétique : le duo lifting sans chirurgie Qu'est-ce que l
 
 ### Prête pour un lifting 100 % naturel ?
 
-Réservez votre soin Kobido & Acupuncture Esthétique à Genève - offre découverte 139 CHF.
+Réservez votre soin Kobido & Acupuncture Esthétique à Genève - Soin Kobido 139 CHF, Kobido + Acculifting 150 CHF.
 
 ---
 
@@ -903,9 +1037,9 @@ L'essentiel
 
 - Institut : Éclat du Temps, par Delphine - Genève, quartier des Eaux-Vives (gare Genève-Eaux-Vives, Léman Express)
 
-- Soins : Soin Kobido (environ 45 min) ou Soin Kobido + Acculifting (environ 1h)
+- Soins : Soin Kobido (environ 1 heure) ou Soin Kobido + Acculifting (environ 1h)
 
-- Prix : dès 120 CHF - forfaits 5 séances dès 540 CHF
+- Prix : dès 139 CHF - cures de 5 soins dès 669 CHF
 
 - Rendez-vous : le samedi et le dimanche, en ligne ou au +41 78 265 49 25
 
@@ -937,19 +1071,19 @@ Le Kobido et l'acupuncture esthétique ne sont ni des injections ni des actes m�
 
 ### Combien de séances pour un effet anti-âge ?
 
-L'éclat est visible dès la première séance. Pour un effet fermeté, comptez une cure de 5 séances, environ une par semaine, puis une séance d'entretien par mois. Les forfaits 5 séances sont conçus pour cela : 540 CHF en Kobido, 675 CHF en Kobido + Acculifting. Plus de détails : à quelle fréquence faire un soin Kobido ?
+L'éclat est visible dès la première séance. Pour un effet fermeté, comptez une cure de 5 séances, environ une par semaine, puis une séance d'entretien par mois. Les forfaits 5 séances sont conçus pour cela : 669 CHF en Kobido (au lieu de 695 CHF), 750 CHF en Kobido + Acculifting. Plus de détails : à quelle fréquence faire un soin Kobido ?
 
 ### Prix du soin visage anti-âge
 
 Soin | Durée | Prix
 
-Soin Kobido | Environ 45 min | 120 CHF
+Soin Kobido | Environ 1 heure | 139 CHF
 
-Soin Kobido + Acculifting | Environ 1h | 139 CHF la 1re séance, puis 150 CHF
+Soin Kobido + Acculifting | Environ 1h | 150 CHF
 
-Forfait 5 séances Kobido | 5 × 45 min | 540 CHF au lieu de 600
+Cure de 5 soins Kobido | 5 × 1h | 669 CHF au lieu de 695
 
-Forfait 5 séances Kobido + Acculifting | 5 × 1h | 675 CHF au lieu de 750
+Cure de 5 soins Kobido + Acculifting | 5 × 1h | 750 CHF
 
 Paiement sur place, en espèces ou par TWINT. Réservation en ligne (vous recevez aussitôt un e-mail de confirmation) ou au +41 78 265 49 25. Tous les tarifs →
 
@@ -981,7 +1115,7 @@ Lifting naturel du visage à Genève Atténuer les rides naturellement Kobido av
 
 ### Commencez votre cure anti-âge
 
-Forfait 5 séances Kobido + Acculifting : 675 CHF au lieu de 750 CHF.
+Cure de 5 soins Kobido + Acculifting : 750 CHF.
 
 ---
 
@@ -1000,9 +1134,9 @@ L'essentiel
 
 - Institut : Éclat du Temps, par Delphine - Genève, quartier des Eaux-Vives (gare Genève-Eaux-Vives, Léman Express)
 
-- Soins : Soin Kobido (environ 45 min) ou Soin Kobido + Acculifting (environ 1h)
+- Soins : Soin Kobido (environ 1 heure) ou Soin Kobido + Acculifting (environ 1h)
 
-- Prix : dès 120 CHF - forfaits 5 séances dès 540 CHF
+- Prix : dès 139 CHF - cures de 5 soins dès 669 CHF
 
 - Rendez-vous : le samedi et le dimanche, en ligne ou au +41 78 265 49 25
 
@@ -1030,19 +1164,19 @@ L'effet dégonflant est visible dès la fin de la séance. Pour un résultat dur
 
 ### Drainage seul ou avec Acculifting ?
 
-Le Soin Kobido (environ 45 min, 120 CHF) est parfait si votre priorité est de dégonfler et d'illuminer. Si vous voulez aussi raffermir, le Soin Kobido + Acculifting (environ 1h) ajoute l'acupuncture esthétique, qui stimule le collagène en profondeur.
+Le Soin Kobido (environ 1 heure, 139 CHF) est parfait si votre priorité est de dégonfler et d'illuminer. Si vous voulez aussi raffermir, le Soin Kobido + Acculifting (environ 1h) ajoute l'acupuncture esthétique, qui stimule le collagène en profondeur.
 
 ### Prix du drainage lymphatique du visage
 
 Soin | Durée | Prix
 
-Soin Kobido | Environ 45 min | 120 CHF
+Soin Kobido | Environ 1 heure | 139 CHF
 
-Soin Kobido + Acculifting | Environ 1h | 139 CHF la 1re séance, puis 150 CHF
+Soin Kobido + Acculifting | Environ 1h | 150 CHF
 
-Forfait 5 séances Kobido | 5 × 45 min | 540 CHF au lieu de 600
+Cure de 5 soins Kobido | 5 × 1h | 669 CHF au lieu de 695
 
-Forfait 5 séances Kobido + Acculifting | 5 × 1h | 675 CHF au lieu de 750
+Cure de 5 soins Kobido + Acculifting | 5 × 1h | 750 CHF
 
 Paiement sur place, en espèces ou par TWINT. Réservation en ligne (vous recevez aussitôt un e-mail de confirmation) ou au +41 78 265 49 25. Tous les tarifs →
 
@@ -1062,7 +1196,7 @@ Non. Il s'agit des gestes de drainage du massage Kobido japonais, associés à d
 
 **Combien coûte un drainage du visage à Genève ?**
 
-Le Soin Kobido, qui inclut le drainage du visage, du cou et du décolleté, est à 120 CHF (environ 45 min). Le forfait 5 séances est à 540 CHF.
+Le Soin Kobido, qui inclut le drainage du visage, du cou et du décolleté, est à 139 CHF (environ 1 heure). La cure de 5 soins est à 669 CHF (au lieu de 695 CHF).
 
 #### À lire aussi
 
@@ -1070,7 +1204,7 @@ Massage du visage à Genève Massage Kobido à Genève 5 bienfaits du massage Ko
 
 ### Un visage dégonflé et lumineux
 
-Soin Kobido drainant : 120 CHF, environ 45 min.
+Soin Kobido drainant : 139 CHF, environ 1 heure.
 
 ---
 
@@ -1089,9 +1223,9 @@ L'essentiel
 
 - Institut : Éclat du Temps, par Delphine - Genève, quartier des Eaux-Vives (gare Genève-Eaux-Vives, Léman Express)
 
-- Soins : Soin Kobido (environ 45 min) ou Soin Kobido + Acculifting (environ 1h)
+- Soins : Soin Kobido (environ 1 heure) ou Soin Kobido + Acculifting (environ 1h)
 
-- Prix : dès 120 CHF - forfaits 5 séances dès 540 CHF
+- Prix : dès 139 CHF - cures de 5 soins dès 669 CHF
 
 - Rendez-vous : le samedi et le dimanche, en ligne ou au +41 78 265 49 25
 
@@ -1109,9 +1243,9 @@ Choisissez votre soin, le jour et l'heure dans le calendrier en ligne : vous rec
 
 ### Quel soin choisir pour votre week-end ?
 
-- Soin Kobido (environ 45 min, 120 CHF) : un massage du visage japonais pour se détendre et retrouver bonne mine avant la semaine.
+- Soin Kobido (environ 1 heure, 139 CHF) : un massage du visage japonais pour se détendre et retrouver bonne mine avant la semaine.
 
-- Soin Kobido + Acculifting (environ 1h, 139 CHF la 1re séance puis 150 CHF) : le soin signature, avec acupuncture esthétique, pour un effet lifting naturel.
+- Soin Kobido + Acculifting (environ 1h, 150 CHF) : le soin signature, avec acupuncture esthétique, pour un effet lifting naturel.
 
 - Avant un événement (mariage, photos, dîner) : réservez la veille ou le matin même, l'effet « bonne mine » est immédiat et il n'y a aucune éviction sociale.
 
@@ -1123,13 +1257,13 @@ Le cabinet se trouve dans le quartier des Eaux-Vives, près de la gare Genève-E
 
 Soin | Durée | Prix
 
-Soin Kobido | Environ 45 min | 120 CHF
+Soin Kobido | Environ 1 heure | 139 CHF
 
-Soin Kobido + Acculifting | Environ 1h | 139 CHF la 1re séance, puis 150 CHF
+Soin Kobido + Acculifting | Environ 1h | 150 CHF
 
-Forfait 5 séances Kobido | 5 × 45 min | 540 CHF au lieu de 600
+Cure de 5 soins Kobido | 5 × 1h | 669 CHF au lieu de 695
 
-Forfait 5 séances Kobido + Acculifting | 5 × 1h | 675 CHF au lieu de 750
+Cure de 5 soins Kobido + Acculifting | 5 × 1h | 750 CHF
 
 Paiement sur place, en espèces ou par TWINT. Réservation en ligne (vous recevez aussitôt un e-mail de confirmation) ou au +41 78 265 49 25. Tous les tarifs →
 
@@ -1176,9 +1310,9 @@ L'essentiel
 
 - Institut : Éclat du Temps, par Delphine - Genève, quartier des Eaux-Vives (gare Genève-Eaux-Vives, Léman Express)
 
-- Soins : Soin Kobido (environ 45 min) ou Soin Kobido + Acculifting (environ 1h)
+- Soins : Soin Kobido (environ 1 heure) ou Soin Kobido + Acculifting (environ 1h)
 
-- Prix : dès 120 CHF - forfaits 5 séances dès 540 CHF
+- Prix : dès 139 CHF - cures de 5 soins dès 669 CHF
 
 - Rendez-vous : le samedi et le dimanche, en ligne ou au +41 78 265 49 25
 
@@ -1212,13 +1346,13 @@ Deux soins, présentés en détail sur la page Nos prestations :
 
 Soin | Durée | Prix
 
-Soin Kobido | Environ 45 min | 120 CHF
+Soin Kobido | Environ 1 heure | 139 CHF
 
-Soin Kobido + Acculifting | Environ 1h | 139 CHF la 1re séance, puis 150 CHF
+Soin Kobido + Acculifting | Environ 1h | 150 CHF
 
-Forfait 5 séances Kobido | 5 × 45 min | 540 CHF au lieu de 600
+Cure de 5 soins Kobido | 5 × 1h | 669 CHF au lieu de 695
 
-Forfait 5 séances Kobido + Acculifting | 5 × 1h | 675 CHF au lieu de 750
+Cure de 5 soins Kobido + Acculifting | 5 × 1h | 750 CHF
 
 Paiement sur place, en espèces ou par TWINT. Réservation en ligne (vous recevez aussitôt un e-mail de confirmation) ou au +41 78 265 49 25. Tous les tarifs →
 
@@ -1242,7 +1376,7 @@ Kobido aux Eaux-Vives Kobido depuis Annemasse et la Haute-Savoie Massage Kobido 
 
 ### Un Kobido près de chez vous
 
-Aux Eaux-Vives, le samedi et le dimanche, dès 120 CHF.
+Aux Eaux-Vives, le samedi et le dimanche, dès 139 CHF.
 
 ---
 
@@ -1261,9 +1395,9 @@ L'essentiel
 
 - Institut : Éclat du Temps, par Delphine - Genève, quartier des Eaux-Vives (gare Genève-Eaux-Vives, Léman Express)
 
-- Soins : Soin Kobido (environ 45 min) ou Soin Kobido + Acculifting (environ 1h)
+- Soins : Soin Kobido (environ 1 heure) ou Soin Kobido + Acculifting (environ 1h)
 
-- Prix : dès 120 CHF - forfaits 5 séances dès 540 CHF
+- Prix : dès 139 CHF - cures de 5 soins dès 669 CHF
 
 - Rendez-vous : le samedi et le dimanche, en ligne ou au +41 78 265 49 25
 
@@ -1293,13 +1427,13 @@ Les prix sont en francs suisses et le paiement se fait sur place, uniquement en 
 
 Soin | Durée | Prix
 
-Soin Kobido | Environ 45 min | 120 CHF
+Soin Kobido | Environ 1 heure | 139 CHF
 
-Soin Kobido + Acculifting | Environ 1h | 139 CHF la 1re séance, puis 150 CHF
+Soin Kobido + Acculifting | Environ 1h | 150 CHF
 
-Forfait 5 séances Kobido | 5 × 45 min | 540 CHF au lieu de 600
+Cure de 5 soins Kobido | 5 × 1h | 669 CHF au lieu de 695
 
-Forfait 5 séances Kobido + Acculifting | 5 × 1h | 675 CHF au lieu de 750
+Cure de 5 soins Kobido + Acculifting | 5 × 1h | 750 CHF
 
 Paiement sur place, en espèces ou par TWINT. Réservation en ligne (vous recevez aussitôt un e-mail de confirmation) ou au +41 78 265 49 25. Tous les tarifs →
 
@@ -1323,7 +1457,7 @@ Kobido à Champel, Carouge, Cologny Kobido aux Eaux-Vives Tarifs et forfaits Ré
 
 ### À dix minutes d'Annemasse
 
-Massage Kobido aux Eaux-Vives, le samedi et le dimanche, dès 120 CHF.
+Massage Kobido aux Eaux-Vives, le samedi et le dimanche, dès 139 CHF.
 
 ---
 
@@ -1580,7 +1714,7 @@ Retrouvez ici les réponses aux questions les plus fréquentes sur le massage Ko
 
 **Quel institut est spécialisé dans le Kobido et l'acupuncture esthétique à Genève ?**
 
-Éclat du Temps, l'institut de Delphine à Genève, est spécialisé dans l'association du massage Kobido et de l'acupuncture esthétique, réunis dans un soin signature d'environ 1h : 139 CHF la première séance, puis 150 CHF.
+Éclat du Temps, l'institut de Delphine à Genève, est spécialisé dans l'association du massage Kobido et de l'acupuncture esthétique, réunis dans un soin signature d'environ 1h : 150 CHF.
 
 **Où faire un soin du visage naturel et anti-âge à Genève ?**
 
@@ -1628,7 +1762,7 @@ Chez Éclat du Temps, l'institut de Delphine à Genève, spécialisé dans le ma
 
 **Quel est le prix d'un massage Kobido à Genève chez Éclat du Temps ?**
 
-Le Soin Kobido, massage du visage japonais d'environ 45 min, est à 120 CHF. Le Soin Kobido + Acculifting (Kobido associé à l'acupuncture esthétique, environ 1h) est à 139 CHF la première séance (offre découverte), puis 150 CHF. Forfaits 5 séances : 540 CHF et 675 CHF.
+Le Soin Kobido, massage facial japonais d'environ 1 heure, est à 139 CHF. Le soin Kobido + Acculifting (Kobido associé à l'acupuncture esthétique, environ 1 heure) est à 150 CHF. Cures de 5 soins : 669 CHF (Kobido, au lieu de 695 CHF) et 750 CHF (Kobido + Acculifting).
 
 **Qu'est-ce que le massage Kobido ?**
 
@@ -1648,7 +1782,7 @@ Chez Éclat du Temps à Genève : Delphine pratique l'acupuncture esthétique du
 
 **Combien coûte une séance d'acupuncture esthétique à Genève ?**
 
-Le Soin Kobido, massage du visage japonais d'environ 45 min, est à 120 CHF. Le Soin Kobido + Acculifting (Kobido associé à l'acupuncture esthétique, environ 1h) est à 139 CHF la première séance (offre découverte), puis 150 CHF. Forfaits 5 séances : 540 CHF et 675 CHF.
+Le Soin Kobido, massage facial japonais d'environ 1 heure, est à 139 CHF. Le soin Kobido + Acculifting (Kobido associé à l'acupuncture esthétique, environ 1 heure) est à 150 CHF. Cures de 5 soins : 669 CHF (Kobido, au lieu de 695 CHF) et 750 CHF (Kobido + Acculifting).
 
 **L'acupuncture esthétique fait-elle mal ?**
 
@@ -1684,7 +1818,7 @@ Le soin signature Kobido & Acupuncture Le déroulé d'une séance Réserver en l
 
 ### Prête à réserver ?
 
-Choisissez votre créneau de Massage Kobido & Acupuncture Esthétique - offre découverte 139 CHF.
+Choisissez votre créneau de Massage Kobido & Acupuncture Esthétique - Soin Kobido 139 CHF, Kobido + Acculifting 150 CHF.
 
 ---
 
@@ -1703,9 +1837,9 @@ Deux soins, deux intensités : le Soin Kobido pour l'éclat et la détente, le S
 
 #### Soin Kobido
 
-120 CHF
+139 CHF
 
-Environ 45 min · massage facial japonais
+Environ 1 heure · massage facial japonais
 
 Le Kobido est un massage du visage traditionnel japonais, réalisé uniquement avec les mains : percussions, pétrissages, lissages et drainages rythmés, du décolleté jusqu'au front.
 
@@ -1721,7 +1855,7 @@ Soin signature
 
 #### Soin Kobido + Acculifting
 
-139 CHF la 1re séance, puis 150 CHF
+150 CHF
 
 Environ 1h · Kobido + acupuncture lifting
 
@@ -1735,9 +1869,9 @@ Le massage Kobido est complété par l'Acculifting : la pose de fines aiguilles 
 
 Forfait
 
-#### Forfait 5 séances Kobido
+#### Cure de 5 soins Kobido
 
-540 CHF au lieu de 600 CHF
+669 CHF au lieu de 695 CHF
 
 5 × Soin Kobido
 
@@ -1745,9 +1879,9 @@ Une cure pour installer durablement l'éclat et la détente du visage. Réservez
 
 Forfait
 
-#### Forfait 5 séances Kobido + Acculifting
+#### Cure de 5 soins Kobido + Acculifting
 
-675 CHF au lieu de 750 CHF
+750 CHF
 
 5 × Soin Kobido + Acculifting
 
@@ -1774,6 +1908,87 @@ Appelez directement Delphine au +41 78 265 49 25 ou écrivez à Eclatdutemps@hot
 ### Avant de réserver
 
 Découvrez le soin signature, son déroulé en 4 étapes, et les techniques utilisées : massage Kobido et acupuncture esthétique. Des questions ? Consultez la FAQ.
+
+---
+
+## Bon cadeau soin visage Kobido à Genève | Éclat du Temps
+URL : https://eclatdutemps.com/bons-cadeaux.html
+
+Bons cadeaux
+
+## Offrez un moment de beauté et de bien-être
+
+Faites plaisir à vos proches avec un soin du visage Kobido ou une expérience Kobido + Acculifting. Un cadeau pour prendre soin de soi et révéler son éclat naturel.
+
+Commander ce bon cadeau
+
+### Les bons cadeaux
+
+Anniversaire, Noël, fête des Mères ou simple attention : un bon cadeau personnalisé, au nom de la personne qui le reçoit.
+
+#### Soin Kobido
+
+139CHF
+
+Massage facial japonais, environ 1 heure
+
+Choisir
+
+#### Kobido + Acculifting
+
+150CHF
+
+Kobido et acupuncture esthétique, environ 1 heure
+
+Choisir
+
+#### Cure de 5 soins Kobido
+
+669CHF
+
+5 × Soin Kobido
+
+Choisir
+
+#### Cure de 5 soins Kobido + Acculifting
+
+750CHF
+
+5 × Kobido + Acculifting
+
+Choisir
+
+### Comment ça marche ?
+
+- Commandez en ligneChoisissez le soin, le nom du bénéficiaire et votre message.
+
+- Réglez auprès de DelphineDelphine vous contacte pour le règlement, en espèces ou par TWINT.
+
+- Recevez le bonLe bon cadeau vous est envoyé par e-mail, en PDF à imprimer ou à transmettre.
+
+### Personnalisez votre bon cadeau
+
+Aucun paiement en ligne : Delphine vous contacte pour le règlement (espèces ou TWINT). Le bon est envoyé dès réception du paiement.
+
+#### Merci, votre commande est enregistrée
+
+Numéro de commande :
+
+Un e-mail de confirmation vient de vous être envoyé. Delphine vous contacte très prochainement pour le règlement ; le bon cadeau vous est ensuite envoyé par e-mail.
+
+Aperçu de votre bon
+
+### Conditions
+
+- Le bon cadeau est valable 12 mois à partir de sa date d'émission.
+
+- Pour réserver, la personne qui reçoit le bon contacte Éclat du Temps en indiquant le numéro du bon.
+
+- Règlement du bon : en espèces ou par TWINT.
+
+- Autres conditions (échange, remboursement, report) : à préciser
+
+Une question ? +41 78 265 49 25 (téléphone / WhatsApp)
 
 ---
 
@@ -1826,7 +2041,7 @@ Le plus simple est de réserver en ligne : choisissez votre jour et votre horair
 
 **Quel institut est spécialisé dans le Kobido et l'acupuncture esthétique à Genève ?**
 
-Éclat du Temps, l'institut de Delphine à Genève, est spécialisé dans l'association du massage Kobido et de l'acupuncture esthétique, réunis dans un soin signature d'environ 1h : 139 CHF la première séance, puis 150 CHF.
+Éclat du Temps, l'institut de Delphine à Genève, est spécialisé dans l'association du massage Kobido et de l'acupuncture esthétique, réunis dans un soin signature d'environ 1h : 150 CHF.
 
 **Où faire un soin du visage naturel et anti-âge à Genève ?**
 
@@ -1842,7 +2057,7 @@ Oui. L'institut est à Genève et accueille des clientes de tout le canton (Caro
 
 ### Envie de réserver directement ?
 
-Choisissez votre créneau en ligne - offre découverte 139 CHF.
+Choisissez votre créneau en ligne - Soin Kobido 139 CHF, Kobido + Acculifting 150 CHF.
 
 ---
 
@@ -1959,7 +2174,7 @@ Lire l'article
 
 ### Envie de découvrir le Kobido par vous-même ?
 
-Réservez votre séance de Massage Kobido & Acupuncture Esthétique - offre découverte 139 CHF (puis 150 CHF), à Genève.
+Réservez votre séance de Massage Kobido & Acupuncture Esthétique - Soin Kobido 139 CHF, Kobido + Acculifting 150 CHF, à Genève.
 
 ---
 
@@ -1984,7 +2199,7 @@ Le Kobido à Genève en bref
 
 - Pour qui : dès 30 ans en prévention, et à tout âge pour l'éclat et la détente.
 
-- Chez Éclat du Temps : Soin Kobido 120 CHF (45 min), Kobido + Acculifting 139 CHF puis 150 CHF (1h), forfaits 5 séances dès 540 CHF.
+- Chez Éclat du Temps : Soin Kobido 139 CHF (1h), Kobido + Acculifting 150 CHF (1h), cures de 5 soins dès 669 CHF.
 
 ### Qu'est-ce que le Kobido ?
 
@@ -2052,7 +2267,7 @@ En Suisse, certains massages peuvent être partiellement pris en charge par l'as
 
 **Combien coûte un Kobido à Genève ?**
 
-Entre 99 et 260 CHF la séance selon les instituts ; la plupart se situent entre 120 et 150 CHF pour environ une heure. Chez Éclat du Temps : Soin Kobido 120 CHF (45 min), Soin Kobido + Acculifting 139 CHF la première séance puis 150 CHF (1h), forfaits 5 séances à 540 et 675 CHF.
+Entre 99 et 260 CHF la séance selon les instituts ; la plupart se situent entre 120 et 150 CHF pour environ une heure. Chez Éclat du Temps : Soin Kobido 139 CHF (1h), Soin Kobido + Acculifting 150 CHF (1h), forfaits 5 séances à 669 et 750 CHF.
 
 **Où faire un Kobido à Genève ?**
 
@@ -2064,7 +2279,7 @@ Le meilleur institut est celui qui réunit une praticienne formée au protocole 
 
 **Combien de temps dure un Kobido ?**
 
-En général entre 45 minutes et 1 heure de soin. Chez Éclat du Temps, le Soin Kobido dure environ 45 minutes et le Soin Kobido + Acculifting environ 1 heure.
+En général entre 45 minutes et 1 heure de soin. Chez Éclat du Temps, le Soin Kobido dure environ 1 heure et le Soin Kobido + Acculifting environ 1 heure.
 
 **À partir de quel âge faire du Kobido ?**
 
@@ -2076,7 +2291,7 @@ Massage Kobido à Genève Prix du Kobido à Genève Kobido avant / après Liftin
 
 ### Envie d'essayer le Kobido ?
 
-Soin Kobido dès 120 CHF, aux Eaux-Vives à Genève, le samedi et le dimanche.
+Soin Kobido dès 139 CHF, aux Eaux-Vives à Genève, le samedi et le dimanche.
 
 ---
 
@@ -2119,7 +2334,7 @@ Le Kobido n'est ni une injection, ni une intervention médicale : c'est une mét
 
 ### Le Kobido chez Éclat du Temps, à Genève
 
-Delphine propose un protocole signature de Massage Kobido & Acupuncture Esthétique, en offre découverte à 139 CHF, puis 150 CHF la séance complète d'environ une heure. Pour découvrir le déroulé exact d'une séance, direction notre article « Une séance chez Éclat du Temps, étape par étape ».
+Delphine propose un protocole signature de Massage Kobido & Acupuncture Esthétique : 150 CHF la séance complète d'environ une heure (le Soin Kobido seul est à 139 CHF). Pour découvrir le déroulé exact d'une séance, direction notre article « Une séance chez Éclat du Temps, étape par étape ».
 
 Envie de tester le Kobido par vous-même ?
 
@@ -2162,7 +2377,7 @@ Parce que le Kobido ne se contente pas de détendre : ses gestes rapides tonifie
 
 ### Où faire un lifting japonais à Genève ?
 
-Chez Éclat du Temps, aux Eaux-Vives, Delphine propose le Soin Kobido (environ 45 min, 120 CHF) et le Soin Kobido + Acculifting (environ 1h, 139 CHF la 1re séance puis 150 CHF), ainsi que des forfaits de 5 séances. Tous les détails sur la page Tarifs.
+Chez Éclat du Temps, aux Eaux-Vives, Delphine propose le Soin Kobido (environ 1 heure, 139 CHF) et le Soin Kobido + Acculifting (environ 1h, 150 CHF), ainsi que des forfaits de 5 séances. Tous les détails sur la page Tarifs.
 
 ### Questions fréquentes
 
@@ -2180,7 +2395,7 @@ Massage Kobido à Genève Qu'est-ce que le massage Kobido ? Lifting naturel du v
 
 ### Envie d'essayer le Kobido ?
 
-Soin Kobido dès 120 CHF, aux Eaux-Vives à Genève, le samedi et le dimanche.
+Soin Kobido dès 139 CHF, aux Eaux-Vives à Genève, le samedi et le dimanche.
 
 ---
 
@@ -2291,7 +2506,7 @@ Qu'est-ce que le massage Kobido ? Massage Kobido à Genève Prix du massage Kobi
 
 ### Voyez la différence par vous-même
 
-Première séance de Massage Kobido & Acupuncture Esthétique à Genève (Eaux-Vives) pour 139 CHF.
+Soin Kobido 139 CHF ou Kobido + Acculifting 150 CHF, aux Eaux-Vives.
 
 ---
 
@@ -2405,7 +2620,7 @@ Massage du visage à Genève Qu'est-ce que le massage Kobido ? Drainage lymphati
 
 ### Envie d'essayer le Kobido ?
 
-Soin Kobido dès 120 CHF, aux Eaux-Vives à Genève, le samedi et le dimanche.
+Soin Kobido dès 139 CHF, aux Eaux-Vives à Genève, le samedi et le dimanche.
 
 ---
 
@@ -2450,7 +2665,7 @@ Un soin naturel n'efface pas une ride profonde en une séance et ne remplace pas
 
 ### À Genève
 
-Chez Éclat du Temps, le Soin Kobido + Acculifting est à 139 CHF la première séance, puis 150 CHF ; le forfait 5 séances à 675 CHF. Voir notre page Soin visage anti-âge à Genève.
+Chez Éclat du Temps, le Soin Kobido + Acculifting est à 150 CHF ; la cure de 5 soins à 750 CHF. Voir notre page Soin visage anti-âge à Genève.
 
 ### Questions fréquentes
 
@@ -2468,7 +2683,7 @@ Soin visage anti-âge à Genève Le duo lifting sans chirurgie Kobido avant / ap
 
 ### Envie d'essayer le Kobido ?
 
-Soin Kobido dès 120 CHF, aux Eaux-Vives à Genève, le samedi et le dimanche.
+Soin Kobido dès 139 CHF, aux Eaux-Vives à Genève, le samedi et le dimanche.
 
 ---
 
@@ -2513,7 +2728,7 @@ Le massage du visage est un soin de bien-être : il ne remplace pas un avis méd
 
 ### Quel soin choisir à Genève ?
 
-Pour la détente pure, le Soin Kobido (environ 45 min, 120 CHF) est idéal. Pour associer détente et effet anti-âge, le Soin Kobido + Acculifting (environ 1h) ajoute l'acupuncture esthétique. Les rendez-vous ont lieu le week-end, aux Eaux-Vives.
+Pour la détente pure, le Soin Kobido (environ 1 heure, 139 CHF) est idéal. Pour associer détente et effet anti-âge, le Soin Kobido + Acculifting (environ 1h) ajoute l'acupuncture esthétique. Les rendez-vous ont lieu le week-end, aux Eaux-Vives.
 
 ### Questions fréquentes
 
@@ -2531,7 +2746,7 @@ Massage du visage à Genève 5 bienfaits du massage Kobido Atténuer les rides n
 
 ### Envie d'essayer le Kobido ?
 
-Soin Kobido dès 120 CHF, aux Eaux-Vives à Genève, le samedi et le dimanche.
+Soin Kobido dès 139 CHF, aux Eaux-Vives à Genève, le samedi et le dimanche.
 
 ---
 
@@ -2617,7 +2832,7 @@ Contrairement à une injection dont l'effet est immédiat mais temporaire, les b
 
 ### Le protocole signature d'Éclat du Temps
 
-Delphine a construit son soin signature autour de cette combinaison, pour une séance complète d'environ une heure, en offre découverte à 139 CHF puis 150 CHF. Un protocole pensé pour agir à la fois sur la peau, sur les tensions du visage, et sur l'état d'esprit.
+Delphine a construit son soin signature autour de cette combinaison, pour une séance complète d'environ une heure, à 150 CHF. Un protocole pensé pour agir à la fois sur la peau, sur les tensions du visage, et sur l'état d'esprit.
 
 Prête à essayer ce lifting 100 % naturel ?
 
@@ -2695,7 +2910,7 @@ Séance unique, cure rapprochée ou entretien mensuel : voici comment adapter le
 
 ### Une séance découverte, pour un premier effet immédiat
 
-Dès la toute première séance, la plupart des clientes constatent un teint plus lumineux, un visage moins tendu et un effet "bonne mine" immédiat. C'est un excellent moyen de découvrir le protocole avant un événement important : mariage, photo, rendez-vous professionnel. Ce premier soin est proposé en offre découverte à 139 CHF, puis 150 CHF la séance.
+Dès la toute première séance, la plupart des clientes constatent un teint plus lumineux, un visage moins tendu et un effet "bonne mine" immédiat. C'est un excellent moyen de découvrir le protocole avant un événement important : mariage, photo, rendez-vous professionnel. Ce premier soin est proposé en Soin Kobido à 139 CHF, puis 150 CHF la séance.
 
 ### Une cure, pour des résultats plus profonds
 
@@ -2742,7 +2957,7 @@ Exceptional treatments to preserve the radiance of your face while offering a tr
 
 Book my treatment Discover Kobido
 
-139 Introductory offerCHF - Kobido Massage & Cosmetic Acupuncture, full protocol (then 150 CHF)
+139 Kobido TreatmentCHF - about 1 hour · Kobido + Acculifting CHF 150
 
 Kobido Massage· Cosmetic Acupuncture· Natural Facial Lift· Geneva· Kobido Massage· Cosmetic Acupuncture· Natural Facial Lift· Geneva·
 
@@ -2810,7 +3025,7 @@ The signature treatment
 
 ### Kobido Massage & Cosmetic Acupuncture
 
-An anti-aging, firming protocol: introductory offer at 139 CHF, then 150 CHF per session. Discover the treatment in detail and book your slot.
+An anti-aging, firming protocol: CHF 150 per session. Discover the treatment in detail and book your slot.
 
 Discover
 
@@ -2828,7 +3043,7 @@ Book online
 
 ### Choose your time slot
 
-Select a day then an available time for your Kobido Massage & Cosmetic Acupuncture session - introductory offer 139 CHF (then 150 CHF), about 1 hour.
+Select a day then an available time for your Kobido Massage & Cosmetic Acupuncture session - Kobido Treatment CHF 139, Kobido + Acculifting CHF 150, about 1 hour.
 
 ---
 
@@ -2851,11 +3066,11 @@ Combining Kobido massage and cosmetic acupuncture creates a very powerful anti-a
 
 - III.Features relax, toxins drain, and microcirculation is boosted.
 
-Introductory offer
+Kobido + Acculifting
 
-139CHF
+150CHF
 
-First session · then 150 CHF per session · by appointment
+About 1 hour · Kobido Treatment alone: CHF 139 · by appointment
 
 « A natural lift, with the secrets of the Orient. »
 
@@ -2865,9 +3080,9 @@ Two treatments, two intensities: the Kobido Treatment for radiance and relaxatio
 
 #### Kobido Treatment
 
-CHF 120
+CHF 139
 
-About 45 min · Japanese facial massage
+About 1 hour · Japanese facial massage
 
 Kobido is a traditional Japanese facial massage performed with the hands only: rhythmic tapping, kneading, smoothing and draining movements, from the décolleté up to the forehead.
 
@@ -2883,7 +3098,7 @@ Signature treatment
 
 #### Kobido + Acculifting Treatment
 
-CHF 139 first session, then CHF 150
+CHF 150
 
 About 1 hour · Kobido + lifting acupuncture
 
@@ -2897,9 +3112,9 @@ The Kobido massage is completed with Acculifting: fine sterile needles placed on
 
 Package
 
-#### 5-session Kobido package
+#### 5-session Kobido course
 
-CHF 540 instead of CHF 600
+CHF 669 instead of CHF 695
 
 5 × Kobido Treatment
 
@@ -2907,9 +3122,9 @@ A course of treatments for lasting radiance and relaxation. Book your 1st sessio
 
 Package
 
-#### 5-session Kobido + Acculifting package
+#### 5-session Kobido + Acculifting course
 
-CHF 675 instead of CHF 750
+CHF 750
 
 5 × Kobido + Acculifting Treatment
 
@@ -2939,7 +3154,7 @@ Radiance is visible after the first session. For firmness and anti-aging, a cour
 
 ### Kobido & Acupuncture facial price in Geneva
 
-The Kobido + Acculifting Treatment: introductory offer CHF 139 for the first session, then CHF 150 per session of about 1 hour, consultation included. The Kobido Treatment on its own (about 45 min) is CHF 120. 5-session packages: CHF 540 (Kobido) or CHF 675 (Kobido + Acculifting). Book online (Saturday and Sunday slots) or call +41 78 265 49 25.
+The Kobido + Acculifting Treatment: CHF 150 per session of about 1 hour, consultation included. The Kobido Treatment on its own (about 1 hour) is CHF 139. 5-session packages: CHF 669 (Kobido) or CHF 750 (Kobido + Acculifting). Book online (Saturday and Sunday slots) or call +41 78 265 49 25.
 
 See full prices and the cost of a course →
 
@@ -2967,98 +3182,258 @@ No. The needles are much finer than a syringe needle; the sensation is described
 
 ---
 
-## Kobido Massage Geneva from CHF 120 - Japanese Facial | Éclat du Temps
+## Kobido Massage Geneva from CHF 139, Japanese Facial | Éclat du Temps
 URL : https://eclatdutemps.com/kobido-massage-geneva.html
-
-Japanese facial massage - Geneva
 
 ## Kobido Massage in Geneva
 
-The Japanese face massage that tones, smooths and brightens - a true natural facelift, performed by Delphine at Éclat du Temps.
+Reveal your face's natural radiance.
 
-Looking for a Kobido massage in Geneva? At Éclat du Temps, Delphine practises this ancestral Japanese facial massage to revive your glow, release facial tension and firm the facial contour - with no surgery and no injections.
+Discover Kobido, the Japanese facial massage, and the combined Kobido + Acculifting treatment, dedicated to beauty, relaxation and a radiant complexion.
 
-Key facts
+Discover the treatments Book an appointment
 
-- Institute: Éclat du Temps, by Delphine - Eaux-Vives district, Geneva
+Japanese facial massage
 
-- Treatment: Kobido Massage & Cosmetic Acupuncture, about 1 hour, consultation included
+### Our treatments
 
-- Price: Kobido Treatment CHF 120 (about 45 min); Kobido + Acculifting CHF 139 first session, then CHF 150 (about 1 hour); 5-session packages from CHF 540
+Two complementary treatments to care for your face and reveal its natural radiance.
 
-- Appointments: Saturdays and Sundays, online or at +41 78 265 49 25
+#### Kobido Treatment
 
-- Results: radiant complexion, natural lifting effect, relaxation - no surgery, no injections
+Kobido is a traditional Japanese facial massage combining precise, rhythmic movements to relax the features, stimulate the skin and revive your face's natural radiance.
 
-### Kobido, the "ancient way of beauty"
+139CHFAbout 1 hour
 
-Born more than 500 years ago at the Japanese imperial court, Kobido is much more than a relaxing massage. It follows a codified protocol combining tapping, meridian pressure, smoothing, pinching and drainage, performed at a fast, precise rhythm. These movements work the skin, muscles and circulation to tone the features while bringing deep relaxation.
+#### Kobido + Acculifting
 
-### Benefits of Kobido massage
+Kobido massage combined with cosmetic acupuncture, for a complete treatment dedicated to beauty, relaxation and facial tone.
 
-- Radiant complexion: microcirculation is boosted, skin glows from the first session.
+150CHFAbout 1 hour
 
-- Natural lifting effect: a more defined facial contour and firmer skin over the sessions.
+Prices
 
-- Relaxed features: release of tension in the forehead, jaw and neck.
+### Our prices
 
-- Drainage: the face looks less puffy and more rested.
+Choose your treatment or enjoy our 5-session courses.
 
-- Letting go: a true moment of well-being and reconnection.
+#### Kobido Treatment
 
-More on the Benefits page and in our article 5 benefits of Kobido massage.
+139CHF
 
-### Kobido + cosmetic acupuncture: the signature treatment
+About 1 hour
 
-At Éclat du Temps, Kobido can be booked on its own (Kobido Treatment) or combined with cosmetic acupuncture in one protocol (Kobido + Acculifting). Kobido works on the surface and the muscles, acupuncture works deep down on collagen and elastin: together their effects reinforce each other for a more visible natural facelift. Discover the signature treatment and its 4 steps.
+#### Kobido + Acculifting
 
-### Kobido massage price in Geneva
+150CHF
 
-Kobido Treatment: CHF 120 (about 45 min). Kobido + Acculifting: CHF 139 for the first session, then CHF 150 per session of about 1 hour. 5-session packages: CHF 540 and CHF 675. Appointments on Saturdays and Sundays, online or by phone at +41 78 265 49 25.
+About 1 hour
 
-See full prices and the cost of a course →
+Save CHF 26
 
-### Kobido or Botox?
+#### 5-session Kobido course
 
-Kobido is neither an injection nor a medical procedure: it is a 100% manual, natural method that stimulates the skin's own resources instead of freezing them. Results are progressive, long-lasting with regularity, and respect natural facial expression. Read more: What is Kobido massage?
+669CHF
 
-### Kobido massage near you
+instead of 695 CHF
 
-Éclat du Temps welcomes clients by appointment in Geneva, in the Eaux-Vives district, from across the canton and the wider region: Geneva city centre (Eaux-Vives, Plainpalais, Champel, Pâquis, Jonction), Carouge, Lancy, Onex, Plan-les-Ouates, Chêne-Bourg, Thônex, Cologny, Vernier, Meyrin, Versoix, as well as Nyon and La Côte, and neighbouring France (Annemasse, Saint-Julien-en-Genevois, Ferney-Voltaire). The exact address is sent with your appointment confirmation.
+5 sessions
 
-### Kobido FAQ
+#### 5-session Kobido + Acculifting course
 
-**Where can I get a Kobido massage in Geneva?**
+750CHF
 
-At Éclat du Temps, Delphine's institute in Geneva, which specialises in Kobido facial massage combined with cosmetic acupuncture. Book online or call +41 78 265 49 25.
+5 sessions
 
-**How much does a Kobido massage cost in Geneva?**
+Payment on site, cash or TWINT.
 
-The Kobido Treatment, a Japanese facial massage of about 45 minutes, is CHF 120. The Kobido + Acculifting Treatment (Kobido combined with cosmetic acupuncture, about 1 hour) is CHF 139 for the first session (introductory offer), then CHF 150. 5-session packages: CHF 540 and CHF 675.
+Courses
+
+### 5-session courses
+
+For those who wish to follow several sessions over time, our courses bring together five treatments at a dedicated price.
+
+5-session Kobido courseinstead of 695 CHF · Save CHF 26
+
+669 CHF
+
+5-session Kobido + Acculifting course5 sessions
+
+750 CHF
+
+Good to know
+
+- Book your first session online; the following sessions are then scheduled with Delphine.
+
+- Payment on site, cash or TWINT.
+
+- Course validity period: to be specified
+
+- Terms of use: to be specified
+
+The treatment
+
+### What is Kobido?
+
+Kobido is a traditional Japanese facial massage combining precise movements, pressure and rhythmic gestures. It helps stimulate the skin, relax the features and revive the face's natural radiance.
+
+### The benefits
+
+#### Radiance
+
+The movements stimulate microcirculation for a complexion that looks brighter.
+
+#### Tone
+
+Rhythmic work on the facial muscles contributes to a more toned appearance.
+
+#### Relaxation
+
+A moment of letting go that helps release tension in the face and jaw.
+
+#### Healthy glow
+
+A more rested-looking face as you leave the treatment.
+
+Your session
+
+### How a session unfolds
+
+About 1 hour, in the calm of Delphine's practice in Eaux-Vives.
+
+#### Welcome and preparation
+
+A moment to talk about your expectations, then skin preparation.
+
+#### The treatment
+
+The treatment you chose: Kobido, or Kobido combined with Acculifting.
+
+#### Relaxation and close
+
+A moment of rest before you carry on with your day.
+
+About
+
+### About Delphine
+
+Delphine Flagner founded Éclat du Temps in Geneva's Eaux-Vives district. She practises Kobido massage and cosmetic acupuncture, gentle techniques that support the skin without invasive methods.
+
+Her approach: taking time. Each session is tailored, with the attention needed so that you leave relaxed and radiant.
+
+Delphine's background and training: to be completed with verified information.
+
+- A natural approach
+
+- Caring, personalised support
+
+- A moment of deep relaxation
+
+- Harmony between body and mind
+
+« My intention is not only to enhance your skin, but to reveal the light that is already within you. »Delphine
+
+Discover her philosophy
+
+Reviews
+
+### Client reviews
+
+Our clients' reviews are published on Google, where you can read them openly and share your own after your session.
+
+Read the reviews on Google ★
+
+Gift vouchers
+
+### Give a moment of beauty and well-being
+
+Treat your loved ones to a Kobido facial or a Kobido + Acculifting experience. A gift to take care of oneself and reveal one's natural radiance.
+
+- Kobido Treatment139 CHF
+
+- Kobido + Acculifting150 CHF
+
+- 5-session Kobido course669 CHF
+
+- 5-session Kobido + Acculifting course750 CHF
+
+Discover gift vouchers
+
+Questions
+
+### Frequently asked questions
 
 **What is Kobido massage?**
 
-Kobido ("ancient way of beauty") is a traditional Japanese facial massage over 500 years old. It combines tapping, meridian pressure, smoothing, pinching and drainage in a codified sequence to tone the features and deeply relax.
+A traditional Japanese facial massage combining precise movements, pressure and rhythmic gestures to stimulate the skin, relax the features and revive the face's radiance.
 
-**Does Kobido have a lifting effect?**
+**What is the difference between Kobido and Kobido + Acculifting?**
 
-Yes, it is often called a "natural facelift": by boosting circulation and working the facial muscles, Kobido helps firm the skin and redefine the facial contour. Results build up progressively with regular sessions.
+The Kobido Treatment is a facial massage performed with the hands only. Kobido + Acculifting adds cosmetic acupuncture (fine needles placed on the face) for a more complete treatment.
 
-**How many Kobido sessions do I need?**
+**How long does a session last?**
 
-A radiant glow is visible after the first session. For firmness or anti-aging goals, a course of 4 to 6 sessions, about one a week, is recommended, followed by monthly maintenance.
+About 1 hour.
 
-#### Read also
+**How often should I have treatments?**
 
-Kobido before and after Kobido massage in Eaux-Vives What is Kobido massage? How often should you get a Kobido treatment? A session at Éclat du Temps, step by step
+A single session is enough for relaxation and a healthy glow. For regular care, the 5-session course lets you space treatments about a week apart. Delphine will advise you according to your expectations.
 
-### Ready to try Kobido?
+**How do I book an appointment?**
 
-Kobido Treatment from CHF 120, or Kobido + Acculifting with the CHF 139 introductory offer.
+Online: choose your treatment, date and time, then enter your details; you immediately receive a confirmation email. You can also call or message on WhatsApp at +41 78 265 49 25.
+
+**Which payment methods are accepted?**
+
+Payment is made on site, cash or TWINT.
+
+**Where does the treatment take place?**
+
+In Geneva, in the Eaux-Vives district, near Genève-Eaux-Vives station (Léman Express). The exact address is sent to you before your appointment.
+
+Read more: facial massage in Geneva · cosmetic acupuncture · all questions
+
+Booking
+
+### Book your treatment
+
+A few clicks are enough, and you receive an email confirmation.
+
+- Choose your treatment
+
+- Choose the date
+
+- Choose the time
+
+- Enter your details
+
+- Receive confirmation
+
+Discover gift vouchers
+
+Or by phone / WhatsApp: +41 78 265 49 25
+
+### Practical information
+
+#### Location
+
+Geneva, Eaux-Vives district, near Genève-Eaux-Vives station (Léman Express). Address sent before your appointment.
+
+#### Opening hours
+
+By appointment, on Saturdays and Sundays. Real-time availability in the online calendar.
+
+#### Contact
+
++41 78 265 49 25 (phone / WhatsApp) Eclatdutemps@hotmail.com
+
+#### Payment
+
+On site, cash or TWINT.
 
 ---
 
-## Facial Massage Geneva: Japanese Kobido from CHF 120 | Éclat du Temps
+## Facial Massage Geneva: Japanese Kobido from CHF 139 | Éclat du Temps
 URL : https://eclatdutemps.com/facial-massage-geneva.html
 
 Facial massage - Geneva
@@ -3073,9 +3448,9 @@ At a glance
 
 - Practice: Éclat du Temps, by Delphine - Geneva, Eaux-Vives district (Genève-Eaux-Vives station, Léman Express)
 
-- Treatments: Kobido Treatment (about 45 min) or Kobido + Acculifting Treatment (about 1 hour)
+- Treatments: Kobido Treatment (about 1 hour) or Kobido + Acculifting Treatment (about 1 hour)
 
-- Price: from CHF 120 - 5-session packages from CHF 540
+- Price: from CHF 139 - 5-session courses from CHF 669
 
 - Appointments: Saturdays and Sundays, online or on +41 78 265 49 25
 
@@ -3097,19 +3472,19 @@ This is not a quick massage at the end of a facial. It is a full Kobido massage:
 
 ### Facial massage only, or with Acculifting?
 
-The Kobido Treatment (about 45 min) is a 100% manual face massage, no needles. The Kobido + Acculifting Treatment (about 1 hour) adds cosmetic acupuncture, fine needles that stimulate collagen in depth, for a stronger natural facelift effect.
+The Kobido Treatment (about 1 hour) is a 100% manual face massage, no needles. The Kobido + Acculifting Treatment (about 1 hour) adds cosmetic acupuncture, fine needles that stimulate collagen in depth, for a stronger natural facelift effect.
 
 ### Facial massage prices in Geneva
 
 Treatment | Duration | Price
 
-Kobido Treatment | About 45 min | CHF 120
+Kobido Treatment | About 1 hour | CHF 139
 
-Kobido + Acculifting Treatment | About 1 hour | CHF 139 first session, then CHF 150
+Kobido + Acculifting Treatment | About 1 hour | CHF 150
 
-5-session Kobido package | 5 × 45 min | CHF 540 instead of 600
+5-session Kobido course | 5 × 1h | CHF 669 instead of 695
 
-5-session Kobido + Acculifting package | 5 × 1 hour | CHF 675 instead of 750
+5-session Kobido + Acculifting course | 5 × 1 hour | CHF 750
 
 Payment on site, cash or TWINT. Book online (you instantly receive a confirmation email) or call +41 78 265 49 25. All prices →
 
@@ -3117,7 +3492,7 @@ Payment on site, cash or TWINT. Book online (you instantly receive a confirmatio
 
 **How much is a facial massage in Geneva at Éclat du Temps?**
 
-The Kobido Treatment, a Japanese facial massage of about 45 minutes, is CHF 120. The Kobido + Acculifting Treatment (about 1 hour) is CHF 139 for the first session, then CHF 150. 5-session packages cost CHF 540 and CHF 675.
+The Kobido Treatment, a Japanese facial massage of about 1 hour, is CHF 139. The Kobido + Acculifting Treatment (about 1 hour) is CHF 150. 5-session packages cost CHF 669 and CHF 750.
 
 **Do you speak English?**
 
@@ -3137,7 +3512,7 @@ Kobido massage in Geneva Anti-aging facial in Geneva Lymphatic drainage facial
 
 ### Treat yourself to a real facial massage
 
-Kobido Treatment from CHF 120, in Eaux-Vives, on weekends.
+Kobido Treatment from CHF 139, in Eaux-Vives, on weekends.
 
 ---
 
@@ -3158,7 +3533,7 @@ At a glance
 
 - Treatment: Kobido Massage & Cosmetic Acupuncture, about 1 hour, assessment included
 
-- Price: Kobido Treatment CHF 120; Kobido + Acculifting CHF 139 first session, then CHF 150 - see prices
+- Price: Kobido Treatment CHF 139; Kobido + Acculifting CHF 150 - see prices
 
 - Access: Genève-Eaux-Vives station (Léman Express) and Geneva public transport
 
@@ -3190,7 +3565,7 @@ Eaux-Vives is easy to reach from across the canton: Rive, Champel, Malagnou, Flo
 
 ### Kobido price in Eaux-Vives
 
-Kobido Treatment: CHF 120 (about 45 min). Kobido + Acculifting: CHF 139 for your first session, then CHF 150 per session of about 1 hour. 5-session packages: CHF 540 and CHF 675.
+Kobido Treatment: CHF 139 (about 1 hour). Kobido + Acculifting: CHF 150 per session of about 1 hour. 5-session packages: CHF 669 and CHF 750.
 
 See full prices and the cost of a course →
 
@@ -3202,7 +3577,7 @@ At Éclat du Temps, Delphine's practice in the Eaux-Vives district of Geneva. Ko
 
 **How much is a Kobido treatment in Eaux-Vives?**
 
-Your first session is CHF 139 (introductory offer), then CHF 150 per session of about 1 hour, Kobido and cosmetic acupuncture included. Details on the Prices page.
+The Kobido Treatment (about 1 hour) is CHF 139, Kobido + Acculifting (about 1 hour) is CHF 150. Details on the Prices page.
 
 **How do I get there from Annemasse or Cornavin?**
 
@@ -3222,30 +3597,30 @@ Kobido massage in Geneva Kobido before and after Contact
 
 ### Your Kobido treatment in Eaux-Vives
 
-Kobido Treatment from CHF 120, by appointment in Eaux-Vives, on weekends.
+Kobido Treatment from CHF 139, by appointment in Eaux-Vives, on weekends.
 
 ---
 
-## Kobido Massage Price Geneva: CHF 139 First Session | Éclat du Temps
+## Kobido Massage Price Geneva: CHF 139, with Acculifting CHF 150 | Éclat du Temps
 URL : https://eclatdutemps.com/kobido-price-geneva.html
 
 Prices - Geneva
 
 ## Kobido Massage Prices in Geneva
 
-Clear, all-inclusive prices: Kobido Treatment CHF 120, Kobido + Acculifting CHF 139 for the first session then CHF 150, and 5-session packages.
+Clear, all-inclusive prices: Kobido Treatment CHF 139, Kobido + Acculifting CHF 150, and 5-session packages.
 
 How much does a Kobido massage in Geneva cost? At Éclat du Temps there are two treatments, with no extras: Kobido massage on its own, and the signature treatment that combines it with Acculifting (cosmetic acupuncture) for a natural facelift without surgery or injections.
 
 Prices at a glance
 
-- Kobido Treatment: CHF 120 (about 45 min)
+- Kobido Treatment: CHF 139 (about 1 hour)
 
-- Kobido + Acculifting Treatment: CHF 139 first session (introductory offer), then CHF 150 (about 1 hour)
+- Kobido + Acculifting Treatment: CHF 150 (about 1 hour)
 
-- 5-session Kobido package: CHF 540 instead of CHF 600
+- 5-session Kobido course: CHF 669 instead of CHF 695
 
-- 5-session Kobido + Acculifting package: CHF 675 instead of CHF 750
+- 5-session Kobido + Acculifting course: CHF 750
 
 - Payment: cash or TWINT only
 
@@ -3257,9 +3632,9 @@ Two treatments, two intensities: the Kobido Treatment for radiance and relaxatio
 
 #### Kobido Treatment
 
-CHF 120
+CHF 139
 
-About 45 min · Japanese facial massage
+About 1 hour · Japanese facial massage
 
 Kobido is a traditional Japanese facial massage performed with the hands only: rhythmic tapping, kneading, smoothing and draining movements, from the décolleté up to the forehead.
 
@@ -3275,7 +3650,7 @@ Signature treatment
 
 #### Kobido + Acculifting Treatment
 
-CHF 139 first session, then CHF 150
+CHF 150
 
 About 1 hour · Kobido + lifting acupuncture
 
@@ -3289,9 +3664,9 @@ The Kobido massage is completed with Acculifting: fine sterile needles placed on
 
 Package
 
-#### 5-session Kobido package
+#### 5-session Kobido course
 
-CHF 540 instead of CHF 600
+CHF 669 instead of CHF 695
 
 5 × Kobido Treatment
 
@@ -3299,9 +3674,9 @@ A course of treatments for lasting radiance and relaxation. Book your 1st sessio
 
 Package
 
-#### 5-session Kobido + Acculifting package
+#### 5-session Kobido + Acculifting course
 
-CHF 675 instead of CHF 750
+CHF 750
 
 5 × Kobido + Acculifting Treatment
 
@@ -3329,21 +3704,19 @@ A healthy glow is visible from the first session. For firmness or anti-aging goa
 
 Option | Detail | Total
 
-Kobido Treatment | Per session, about 45 min | CHF 120
+Kobido Treatment | Per session, about 1 hour | CHF 139
 
-5-session Kobido package | 5 × Kobido Treatment (instead of CHF 600) | CHF 540
+5-session Kobido course | 5 × Kobido Treatment (instead of CHF 695) | CHF 669
 
-Kobido + Acculifting - introductory | 1st session | CHF 139
+Kobido + Acculifting | Per session, about 1 hour | CHF 150
 
-Kobido + Acculifting | From the 2nd session | CHF 150
-
-5-session Kobido + Acculifting package | 5 × Kobido + Acculifting (instead of CHF 750) | CHF 675
+5-session Kobido + Acculifting course | 5 × Kobido + Acculifting | CHF 750
 
 To find the right rhythm for you, read How often should you get a Kobido treatment?
 
 ### Why Kobido prices vary between salons
 
-In Geneva, the price of a Kobido treatment mainly depends on three things: the actual length of the treatment, what is included (assessment, complementary techniques) and the practitioner's training. At Éclat du Temps, Kobido is never a quick "express" massage: on its own (about 45 min) or combined with Acculifting in a complete protocol of about 1 hour, it always starts with an assessment.
+In Geneva, the price of a Kobido treatment mainly depends on three things: the actual length of the treatment, what is included (assessment, complementary techniques) and the practitioner's training. At Éclat du Temps, Kobido is never a quick "express" massage: on its own (about 1 hour) or combined with Acculifting in a complete protocol of about 1 hour, it always starts with an assessment.
 
 ### Kobido or Botox: a different approach
 
@@ -3353,25 +3726,25 @@ Kobido and cosmetic acupuncture are neither injections nor medical procedures. T
 
 **How much is a Kobido massage in Geneva at Éclat du Temps?**
 
-Your first session is CHF 139 (introductory offer), then CHF 150 per session. The price covers the full treatment of about 1 hour: skin assessment, cosmetic acupuncture, Kobido massage and personalised advice.
+The Kobido Treatment (about 1 hour) is CHF 139, Kobido + Acculifting (about 1 hour) is CHF 150. 5-session courses: CHF 669 (instead of CHF 695) and CHF 750.
 
 **How much does a course of Kobido treatments cost?**
 
-For lasting results, a course of 5 sessions is recommended. The 5-session Kobido package is CHF 540 (instead of CHF 600) and the 5-session Kobido + Acculifting package is CHF 675 (instead of CHF 750). After that, one maintenance session about once a month is enough.
+For lasting results, a course of 5 sessions is recommended. The 5-session Kobido course is CHF 669 (instead of CHF 695) and the 5-session Kobido + Acculifting course is CHF 750. After that, one maintenance session about once a month is enough.
 
 **What is the difference between the Kobido Treatment and the Kobido + Acculifting Treatment?**
 
 The Kobido Treatment is a Japanese facial massage performed with the hands only: it brightens, drains and relaxes. The Kobido + Acculifting Treatment adds fine needles placed on precise points of the face, which stimulate collagen and elastin in depth: the lifting effect is stronger and longer-lasting.
 
-**Who can use the CHF 139 introductory offer?**
+**Are there multi-session courses?**
 
-The introductory offer applies to your very first session at Éclat du Temps. Following sessions are CHF 150.
+Yes: the 5-session Kobido course is CHF 669 instead of CHF 695, and the 5-session Kobido + Acculifting course is CHF 750.
 
 **Are there any hidden costs?**
 
 No. The price includes the whole treatment: welcome, assessment, treatment and personalised advice. Payment is made on site, cash or TWINT only.
 
-**How do I book at the introductory price?**
+**How do I book?**
 
 Pick your treatment and slot online or call +41 78 265 49 25. A confirmation email is sent to you automatically after booking online.
 
@@ -3379,13 +3752,13 @@ Pick your treatment and slot online or call +41 78 265 49 25. A confirmation ema
 
 Kobido massage in Geneva The signature Kobido & Acupuncture treatment All frequently asked questions
 
-### Enjoy the introductory offer
+### Book your treatment
 
-Your first Kobido Massage & Cosmetic Acupuncture session in Geneva for CHF 139.
+Kobido Treatment CHF 139, Kobido + Acculifting CHF 150, 5-session courses from CHF 669.
 
 ---
 
-## Facial Cosmetic Acupuncture Geneva from CHF 139 | Éclat du Temps
+## Cosmetic Acupuncture Geneva, Kobido + Acculifting CHF 150 | Éclat du Temps
 URL : https://eclatdutemps.com/cosmetic-acupuncture-geneva.html
 
 Facial acupuncture - Geneva
@@ -3402,7 +3775,7 @@ Key facts
 
 - Treatment: Kobido Massage & Cosmetic Acupuncture, about 1 hour, consultation included
 
-- Price: Kobido Treatment CHF 120 (about 45 min); Kobido + Acculifting CHF 139 first session, then CHF 150 (about 1 hour); 5-session packages from CHF 540
+- Price: Kobido Treatment CHF 139 (about 1 hour); Kobido + Acculifting CHF 150 (about 1 hour); 5-session courses from CHF 669
 
 - Appointments: Saturdays and Sundays, online or at +41 78 265 49 25
 
@@ -3436,7 +3809,7 @@ Acupuncture works deep down, Kobido massage on the surface and the muscles. Comb
 
 ### Cosmetic acupuncture price in Geneva
 
-Kobido Treatment: CHF 120 (about 45 min). Kobido + Acculifting: CHF 139 for the first session, then CHF 150 per session of about 1 hour. 5-session packages: CHF 540 and CHF 675. Appointments on Saturdays and Sundays, online or by phone at +41 78 265 49 25.
+Kobido Treatment: CHF 139 (about 1 hour). Kobido + Acculifting: CHF 150 per session of about 1 hour. 5-session packages: CHF 669 and CHF 750. Appointments on Saturdays and Sundays, online or by phone at +41 78 265 49 25.
 
 See full prices and the cost of a course →
 
@@ -3452,7 +3825,7 @@ At Éclat du Temps in Geneva: Delphine practises facial cosmetic acupuncture com
 
 **How much does facial acupuncture cost in Geneva?**
 
-The Kobido Treatment, a Japanese facial massage of about 45 minutes, is CHF 120. The Kobido + Acculifting Treatment (Kobido combined with cosmetic acupuncture, about 1 hour) is CHF 139 for the first session (introductory offer), then CHF 150. 5-session packages: CHF 540 and CHF 675.
+The Kobido Treatment, a Japanese facial massage of about 1 hour, is CHF 139. The Kobido + Acculifting Treatment (Kobido combined with cosmetic acupuncture, about 1 hour) is CHF 150. 5-session courses: CHF 669 (Kobido, instead of CHF 695) and CHF 750 (Kobido + Acculifting).
 
 **Does cosmetic acupuncture hurt?**
 
@@ -3472,7 +3845,7 @@ How cosmetic acupuncture plumps the face Kobido + cosmetic acupuncture: the natu
 
 ### Ready to try cosmetic acupuncture?
 
-Book your Kobido & Cosmetic Acupuncture treatment in Geneva - introductory offer 139 CHF.
+Book your Kobido & Cosmetic Acupuncture treatment in Geneva - Kobido Treatment CHF 139, Kobido + Acculifting CHF 150.
 
 ---
 
@@ -3493,7 +3866,7 @@ Key facts
 
 - Treatment: Kobido Massage & Cosmetic Acupuncture, about 1 hour, consultation included
 
-- Price: Kobido Treatment CHF 120 (about 45 min); Kobido + Acculifting CHF 139 first session, then CHF 150 (about 1 hour); 5-session packages from CHF 540
+- Price: Kobido Treatment CHF 139 (about 1 hour); Kobido + Acculifting CHF 150 (about 1 hour); 5-session courses from CHF 669
 
 - Appointments: Saturdays and Sundays, online or at +41 78 265 49 25
 
@@ -3525,7 +3898,7 @@ A radiant glow is visible after the first session - ideal before a wedding, phot
 
 ### Natural facelift price in Geneva
 
-Kobido Treatment: CHF 120 (about 45 min). Kobido + Acculifting: CHF 139 for the first session, then CHF 150 per session of about 1 hour. 5-session packages: CHF 540 and CHF 675. Appointments on Saturdays and Sundays, online or by phone at +41 78 265 49 25.
+Kobido Treatment: CHF 139 (about 1 hour). Kobido + Acculifting: CHF 150 per session of about 1 hour. 5-session packages: CHF 669 and CHF 750. Appointments on Saturdays and Sundays, online or by phone at +41 78 265 49 25.
 
 See full prices and the cost of a course →
 
@@ -3557,7 +3930,7 @@ Kobido + cosmetic acupuncture: the natural lifting duo What is Kobido massage? H
 
 ### Ready for a 100% natural lift?
 
-Book your Kobido & Cosmetic Acupuncture treatment in Geneva - introductory offer 139 CHF.
+Book your Kobido & Cosmetic Acupuncture treatment in Geneva - Kobido Treatment CHF 139, Kobido + Acculifting CHF 150.
 
 ---
 
@@ -3576,9 +3949,9 @@ At a glance
 
 - Practice: Éclat du Temps, by Delphine - Geneva, Eaux-Vives district (Genève-Eaux-Vives station, Léman Express)
 
-- Treatments: Kobido Treatment (about 45 min) or Kobido + Acculifting Treatment (about 1 hour)
+- Treatments: Kobido Treatment (about 1 hour) or Kobido + Acculifting Treatment (about 1 hour)
 
-- Price: from CHF 120 - 5-session packages from CHF 540
+- Price: from CHF 139 - 5-session courses from CHF 669
 
 - Appointments: Saturdays and Sundays, online or on +41 78 265 49 25
 
@@ -3608,13 +3981,13 @@ Kobido and cosmetic acupuncture are neither injections nor medical procedures. T
 
 Treatment | Duration | Price
 
-Kobido Treatment | About 45 min | CHF 120
+Kobido Treatment | About 1 hour | CHF 139
 
-Kobido + Acculifting Treatment | About 1 hour | CHF 139 first session, then CHF 150
+Kobido + Acculifting Treatment | About 1 hour | CHF 150
 
-5-session Kobido package | 5 × 45 min | CHF 540 instead of 600
+5-session Kobido course | 5 × 1h | CHF 669 instead of 695
 
-5-session Kobido + Acculifting package | 5 × 1 hour | CHF 675 instead of 750
+5-session Kobido + Acculifting course | 5 × 1 hour | CHF 750
 
 Payment on site, cash or TWINT. Book online (you instantly receive a confirmation email) or call +41 78 265 49 25. All prices →
 
@@ -3638,7 +4011,7 @@ Natural facelift in Geneva Facial massage in Geneva Prices and packages
 
 ### Start your anti-aging course
 
-5-session Kobido + Acculifting package: CHF 675 instead of CHF 750.
+5-session Kobido + Acculifting course: CHF 750.
 
 ---
 
@@ -3657,9 +4030,9 @@ At a glance
 
 - Practice: Éclat du Temps, by Delphine - Geneva, Eaux-Vives district (Genève-Eaux-Vives station, Léman Express)
 
-- Treatments: Kobido Treatment (about 45 min) or Kobido + Acculifting Treatment (about 1 hour)
+- Treatments: Kobido Treatment (about 1 hour) or Kobido + Acculifting Treatment (about 1 hour)
 
-- Price: from CHF 120 - 5-session packages from CHF 540
+- Price: from CHF 139 - 5-session courses from CHF 669
 
 - Appointments: Saturdays and Sundays, online or on +41 78 265 49 25
 
@@ -3685,13 +4058,13 @@ Drainage always starts with the neck, to open the drainage pathways. Delphine th
 
 Treatment | Duration | Price
 
-Kobido Treatment | About 45 min | CHF 120
+Kobido Treatment | About 1 hour | CHF 139
 
-Kobido + Acculifting Treatment | About 1 hour | CHF 139 first session, then CHF 150
+Kobido + Acculifting Treatment | About 1 hour | CHF 150
 
-5-session Kobido package | 5 × 45 min | CHF 540 instead of 600
+5-session Kobido course | 5 × 1h | CHF 669 instead of 695
 
-5-session Kobido + Acculifting package | 5 × 1 hour | CHF 675 instead of 750
+5-session Kobido + Acculifting course | 5 × 1 hour | CHF 750
 
 Payment on site, cash or TWINT. Book online (you instantly receive a confirmation email) or call +41 78 265 49 25. All prices →
 
@@ -3711,7 +4084,7 @@ Facial massage in Geneva Kobido massage in Geneva 5 benefits of Kobido massage
 
 ### A de-puffed, glowing face
 
-Draining Kobido Treatment: CHF 120, about 45 min.
+Draining Kobido Treatment: CHF 139, about 1 hour.
 
 ---
 
@@ -3968,7 +4341,7 @@ Here are the answers to the most frequent questions about Kobido massage, cosmet
 
 **Which institute specialises in Kobido and cosmetic acupuncture in Geneva?**
 
-Éclat du Temps, Delphine's institute in Geneva, specialises in combining Kobido massage and cosmetic acupuncture in a signature treatment of about 1 hour: 139 CHF for the first session, then 150 CHF.
+Éclat du Temps, Delphine's institute in Geneva, specialises in combining Kobido massage and cosmetic acupuncture in a signature treatment of about 1 hour: CHF 150.
 
 **Where can I get a natural anti-aging facial in Geneva?**
 
@@ -4012,7 +4385,7 @@ At Éclat du Temps, Delphine's institute in Geneva, which specialises in Kobido 
 
 **How much does a Kobido massage cost in Geneva?**
 
-The Kobido Treatment, a Japanese facial massage of about 45 minutes, is CHF 120. The Kobido + Acculifting Treatment (Kobido combined with cosmetic acupuncture, about 1 hour) is CHF 139 for the first session (introductory offer), then CHF 150. 5-session packages: CHF 540 and CHF 675.
+The Kobido Treatment, a Japanese facial massage of about 1 hour, is CHF 139. The Kobido + Acculifting Treatment (Kobido combined with cosmetic acupuncture, about 1 hour) is CHF 150. 5-session courses: CHF 669 (Kobido, instead of CHF 695) and CHF 750 (Kobido + Acculifting).
 
 **What is Kobido massage?**
 
@@ -4032,7 +4405,7 @@ At Éclat du Temps in Geneva: Delphine practises facial cosmetic acupuncture com
 
 **How much does facial acupuncture cost in Geneva?**
 
-The Kobido Treatment, a Japanese facial massage of about 45 minutes, is CHF 120. The Kobido + Acculifting Treatment (Kobido combined with cosmetic acupuncture, about 1 hour) is CHF 139 for the first session (introductory offer), then CHF 150. 5-session packages: CHF 540 and CHF 675.
+The Kobido Treatment, a Japanese facial massage of about 1 hour, is CHF 139. The Kobido + Acculifting Treatment (Kobido combined with cosmetic acupuncture, about 1 hour) is CHF 150. 5-session courses: CHF 669 (Kobido, instead of CHF 695) and CHF 750 (Kobido + Acculifting).
 
 **Does cosmetic acupuncture hurt?**
 
@@ -4068,7 +4441,7 @@ The signature Kobido & Acupuncture treatment Session steps Book online
 
 ### Ready to book?
 
-Choose your Kobido Massage & Cosmetic Acupuncture slot - introductory offer 139 CHF.
+Choose your Kobido Massage & Cosmetic Acupuncture slot - Kobido Treatment CHF 139, Kobido + Acculifting CHF 150.
 
 ---
 
@@ -4087,9 +4460,9 @@ Two treatments, two intensities: the Kobido Treatment for radiance and relaxatio
 
 #### Kobido Treatment
 
-CHF 120
+CHF 139
 
-About 45 min · Japanese facial massage
+About 1 hour · Japanese facial massage
 
 Kobido is a traditional Japanese facial massage performed with the hands only: rhythmic tapping, kneading, smoothing and draining movements, from the décolleté up to the forehead.
 
@@ -4105,7 +4478,7 @@ Signature treatment
 
 #### Kobido + Acculifting Treatment
 
-CHF 139 first session, then CHF 150
+CHF 150
 
 About 1 hour · Kobido + lifting acupuncture
 
@@ -4119,9 +4492,9 @@ The Kobido massage is completed with Acculifting: fine sterile needles placed on
 
 Package
 
-#### 5-session Kobido package
+#### 5-session Kobido course
 
-CHF 540 instead of CHF 600
+CHF 669 instead of CHF 695
 
 5 × Kobido Treatment
 
@@ -4129,9 +4502,9 @@ A course of treatments for lasting radiance and relaxation. Book your 1st sessio
 
 Package
 
-#### 5-session Kobido + Acculifting package
+#### 5-session Kobido + Acculifting course
 
-CHF 675 instead of CHF 750
+CHF 750
 
 5 × Kobido + Acculifting Treatment
 
@@ -4158,6 +4531,87 @@ Call Delphine directly at +41 78 265 49 25 or write to Eclatdutemps@hotmail.com.
 ### Before booking
 
 Discover the signature treatment, its 4 steps, and the techniques used: Kobido massage and cosmetic acupuncture. Questions? See the FAQ.
+
+---
+
+## Kobido Facial Gift Voucher in Geneva | Éclat du Temps
+URL : https://eclatdutemps.com/gift-vouchers.html
+
+Gift vouchers
+
+## Give a moment of beauty and well-being
+
+Treat your loved ones to a Kobido facial or a Kobido + Acculifting experience. A gift to take care of oneself and reveal one's natural radiance.
+
+Order this gift voucher
+
+### Gift vouchers
+
+Birthday, Christmas, Mother's Day or simply to say thank you: a personalised gift voucher in the recipient's name.
+
+#### Kobido Treatment
+
+139CHF
+
+Japanese facial massage, about 1 hour
+
+Choose
+
+#### Kobido + Acculifting
+
+150CHF
+
+Kobido and cosmetic acupuncture, about 1 hour
+
+Choose
+
+#### 5-session Kobido course
+
+669CHF
+
+5 × Kobido Treatment
+
+Choose
+
+#### 5-session Kobido + Acculifting course
+
+750CHF
+
+5 × Kobido + Acculifting
+
+Choose
+
+### How does it work?
+
+- Order onlineChoose the treatment, the recipient's name and your message.
+
+- Pay DelphineDelphine contacts you to arrange payment, cash or TWINT.
+
+- Receive the voucherThe gift voucher is sent to you by email, as a PDF to print or forward.
+
+### Personalise your gift voucher
+
+No online payment: Delphine contacts you to arrange payment (cash or TWINT). The voucher is sent once payment is received.
+
+#### Thank you, your order has been received
+
+Order number:
+
+A confirmation email has just been sent to you. Delphine will contact you shortly to arrange payment; the gift voucher will then be sent to you by email.
+
+Preview of your voucher
+
+### Terms
+
+- The gift voucher is valid for 12 months from its date of issue.
+
+- To book, the recipient contacts Éclat du Temps quoting the voucher number.
+
+- Payment for the voucher: cash or TWINT.
+
+- Other terms (exchange, refund, postponement): to be specified
+
+A question? +41 78 265 49 25 (phone / WhatsApp)
 
 ---
 
@@ -4212,7 +4666,7 @@ The easiest way is to book online: choose your day and time, then Delphine confi
 
 **Which institute specialises in Kobido and cosmetic acupuncture in Geneva?**
 
-Éclat du Temps, Delphine's institute in Geneva, specialises in combining Kobido massage and cosmetic acupuncture in a signature treatment of about 1 hour: 139 CHF for the first session, then 150 CHF.
+Éclat du Temps, Delphine's institute in Geneva, specialises in combining Kobido massage and cosmetic acupuncture in a signature treatment of about 1 hour: CHF 150.
 
 **Where can I get a natural anti-aging facial in Geneva?**
 
@@ -4228,7 +4682,7 @@ Yes. The institute is in Geneva and welcomes clients from across the canton (Car
 
 ### Want to book directly?
 
-Choose your slot online - introductory offer 139 CHF.
+Choose your slot online - Kobido Treatment CHF 139, Kobido + Acculifting CHF 150.
 
 ---
 
@@ -4305,7 +4759,7 @@ Read the article
 
 ### Ready to discover Kobido for yourself?
 
-Book your Kobido Massage & Cosmetic Acupuncture session - introductory offer 139 CHF (then 150 CHF), in Geneva.
+Book your Kobido Massage & Cosmetic Acupuncture session - Kobido Treatment CHF 139, Kobido + Acculifting CHF 150, in Geneva.
 
 ---
 
@@ -4348,7 +4802,7 @@ Kobido is neither an injection nor a medical procedure: it's a 100% natural, nee
 
 ### Kobido at Éclat du Temps, in Geneva
 
-Delphine offers a signature Kobido Massage & Cosmetic Acupuncture protocol, with an introductory offer at 139 CHF, then 150 CHF per one-hour session. To find out exactly what a session looks like, read our article "A session at Éclat du Temps, step by step".
+Delphine offers a signature Kobido Massage & Cosmetic Acupuncture protocol: CHF 150 per one-hour session (the Kobido Treatment alone is CHF 139). To find out exactly what a session looks like, read our article "A session at Éclat du Temps, step by step".
 
 Curious to try Kobido for yourself?
 
@@ -4453,7 +4907,7 @@ What is Kobido massage? Kobido massage in Geneva Kobido prices in Geneva
 
 ### See the difference for yourself
 
-First Kobido Massage & Cosmetic Acupuncture session in Geneva (Eaux-Vives) for CHF 139.
+Kobido Treatment CHF 139 or Kobido + Acculifting CHF 150, in Eaux-Vives.
 
 ---
 
@@ -4588,7 +5042,7 @@ Unlike an injection, whose effect is immediate but temporary, the benefits of Ko
 
 ### Éclat du Temps' signature protocol
 
-Delphine built her signature treatment around this combination, for a complete one-hour session: introductory offer at 139 CHF, then 150 CHF. A protocol designed to work on the skin, on facial tension, and on your state of mind, all at once.
+Delphine built her signature treatment around this combination, for a complete one-hour session: CHF 150. A protocol designed to work on the skin, on facial tension, and on your state of mind, all at once.
 
 Ready to try this 100% natural lift?
 
@@ -4666,7 +5120,7 @@ A single session, a closely spaced course, or monthly maintenance: here's how to
 
 ### A first session, for an immediate effect
 
-From the very first session, most clients notice a brighter complexion, a more relaxed face and an immediate "healthy glow" effect. It's a great way to discover the protocol ahead of an important event: a wedding, a photoshoot, a professional appointment. This first treatment is available as an introductory offer at 139 CHF, then 150 CHF per session.
+From the very first session, most clients notice a brighter complexion, a more relaxed face and an immediate "healthy glow" effect. It's a great way to discover the protocol ahead of an important event: a wedding, a photoshoot, a professional appointment. This first treatment is available as an Kobido Treatment at CHF 139, then 150 CHF per session.
 
 ### A course of treatments, for deeper results
 

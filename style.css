@@ -1317,3 +1317,260 @@
     .google-reviews{padding:26px 18px;}
     .google-reviews-actions .btn{width:100%;justify-content:center;white-space:normal;}
   }
+
+  /* =====================================================================
+     Refonte 2026 : menu simplifié, page Kobido premium, bons cadeaux
+     ===================================================================== */
+  :root{
+    --ivory:#fbf8f2;
+    --beige:#efe7da;
+    --sand:#e2d5c1;
+    --taupe:#8a7a68;
+  }
+
+  /* ---------- Menu ---------- */
+  .nav.container{max-width:1320px;gap:28px;}
+  .logo{flex-shrink:0;}
+  .nav-links{gap:22px;}
+  .nav-cta{flex-shrink:0;}
+  .nav-gift{padding:11px 20px;font-size:.72rem;}
+  .nav-mobile-cta{display:none;}
+  @media (max-width: 1260px){ .nav-gift{display:none;} }
+  @media (max-width: 1080px) and (min-width: 901px){ .nav-links{gap:16px;font-size:.76rem;} .nav-cta{gap:12px;} }
+  @media (max-width: 900px){
+    .nav-mobile-cta{display:flex;flex-direction:column;gap:12px;width:100%;padding-top:8px;border-top:1px solid var(--line);}
+    .nav-mobile-cta .btn{justify-content:center;}
+    .nav-links .nav-mobile-cta a:after{display:none;}
+  }
+
+  /* ---------- Éléments communs ---------- */
+  .kb-section{padding:96px 0;}
+  .kb-section.tone-ivory{background:var(--ivory);}
+  .kb-section.tone-beige{background:var(--beige);}
+  .kb-head{max-width:640px;margin:0 auto 48px;text-align:center;}
+  .kb-head h2{font-size:clamp(1.9rem,3.4vw,2.6rem);line-height:1.15;margin:10px 0 14px;color:var(--wine-deep);}
+  .kb-head p{color:var(--ink-soft);margin:0;font-size:1.04rem;}
+  .kb-kicker{display:inline-block;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600;}
+  .kb-btn-row{display:flex;flex-wrap:wrap;gap:14px;}
+  .js-reveal .kb-reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease;}
+  .js-reveal .kb-reveal.is-visible{opacity:1;transform:none;}
+  @media (prefers-reduced-motion: reduce){ .js-reveal .kb-reveal{opacity:1;transform:none;transition:none;} }
+
+  /* ---------- Bannière ---------- */
+  .kb-hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--wine-deep);}
+  .kb-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  .kb-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,23,19,.05) 20%,rgba(29,23,19,.62) 100%);}
+  .kb-hero .container{position:relative;z-index:1;padding-top:140px;padding-bottom:84px;}
+  .kb-hero .breadcrumb{color:rgba(255,255,255,.8);}
+  .kb-hero .breadcrumb a{color:rgba(255,255,255,.8);}
+  .kb-hero h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.04;margin:14px 0 14px;color:#fff;font-weight:400;max-width:780px;}
+  .kb-hero .kb-sub{font-family:var(--serif);font-style:italic;font-size:clamp(1.2rem,2.2vw,1.6rem);margin:0 0 16px;color:#f3ebdf;}
+  .kb-hero .kb-text{max-width:560px;margin:0 0 30px;color:rgba(255,255,255,.88);font-size:1.02rem;}
+  .kb-hero .btn-light:hover{background:#fff;color:var(--wine-deep);}
+
+  /* ---------- Deux soins ---------- */
+  .kb-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;}
+  .kb-soin{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;}
+  .kb-soin-photo{aspect-ratio:4/3;overflow:hidden;background:var(--beige);}
+  .kb-soin-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease;}
+  .kb-soin:hover .kb-soin-photo img{transform:scale(1.03);}
+  .kb-soin-body{padding:30px 30px 34px;display:flex;flex-direction:column;flex:1;}
+  .kb-soin h3{font-size:1.6rem;margin:0 0 12px;color:var(--wine-deep);font-weight:400;}
+  .kb-soin p{color:var(--ink-soft);margin:0 0 22px;}
+  .kb-soin-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:20px;border-top:1px solid var(--line);}
+  .kb-soin-price{font-family:var(--serif);font-size:1.9rem;color:var(--wine-deep);line-height:1;}
+  .kb-soin-price small{font-family:var(--sans);font-size:.78rem;color:var(--ink-soft);letter-spacing:.06em;margin-left:4px;}
+  .kb-soin-duration{display:block;font-size:.8rem;color:var(--taupe);margin-top:6px;letter-spacing:.04em;}
+
+  /* ---------- Tarifs ---------- */
+  .kb-prices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;}
+  .kb-price{background:#fff;border:1px solid var(--line);padding:30px 24px 26px;display:flex;flex-direction:column;text-align:center;position:relative;}
+  .kb-price.is-cure{background:var(--ivory);}
+  .kb-price h3{font-family:var(--sans);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);font-weight:600;margin:0 0 18px;min-height:2.4em;}
+  .kb-price .kb-amount{font-family:var(--serif);font-size:2.6rem;line-height:1;color:var(--wine-deep);margin:0;}
+  .kb-price .kb-amount small{font-family:var(--sans);font-size:.85rem;color:var(--ink-soft);margin-left:4px;}
+  .kb-price .kb-was{font-size:.85rem;color:var(--ink-soft);margin:8px 0 0;}
+  .kb-price .kb-was s{opacity:.8;}
+  .kb-price .kb-detail{font-size:.84rem;color:var(--taupe);margin:10px 0 22px;}
+  .kb-price .btn{margin-top:auto;justify-content:center;}
+  .kb-save{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--wine);color:#fff;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;white-space:nowrap;}
+  .kb-note{text-align:center;color:var(--ink-soft);font-size:.9rem;margin:28px 0 0;}
+
+  /* ---------- Cures ---------- */
+  .kb-cures{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;}
+  .kb-cures-photo{aspect-ratio:4/5;overflow:hidden;}
+  .kb-cures-photo img{width:100%;height:100%;object-fit:cover;}
+  .kb-cures h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin:10px 0 16px;color:var(--wine-deep);}
+  .kb-cures > div > p{color:var(--ink-soft);}
+  .kb-cure-list{display:grid;gap:16px;margin:28px 0;}
+  .kb-cure{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:22px 24px;background:#fff;border:1px solid var(--line);flex-wrap:wrap;}
+  .kb-cure strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.2rem;color:var(--wine-deep);}
+  .kb-cure span{font-size:.85rem;color:var(--ink-soft);}
+  .kb-cure .kb-cure-price{font-family:var(--serif);font-size:1.6rem;color:var(--wine-deep);white-space:nowrap;}
+  .kb-conditions{font-size:.86rem;color:var(--ink-soft);margin:0;padding-left:18px;}
+  .kb-conditions li{margin-bottom:4px;}
+
+  /* ---------- Kobido & bienfaits ---------- */
+  .kb-intro{max-width:720px;margin:0 auto 56px;text-align:center;}
+  .kb-intro p{font-family:var(--serif);font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.6;color:var(--wine-deep);margin:0;}
+  .kb-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;}
+  .kb-benefit{padding:30px 24px;text-align:center;background:#fff;border:1px solid var(--line);}
+  .kb-benefit svg{width:34px;height:34px;color:var(--gold);margin-bottom:14px;}
+  .kb-benefit h3{font-size:1.15rem;margin:0 0 8px;color:var(--wine-deep);font-weight:400;}
+  .kb-benefit p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+  /* ---------- Déroulement ---------- */
+  .kb-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;counter-reset:kbstep;}
+  .kb-step{text-align:center;padding:0 10px;}
+  .kb-step:before{counter-increment:kbstep;content:"0" counter(kbstep);display:block;font-family:var(--serif);font-size:2.4rem;color:var(--gold);margin-bottom:10px;}
+  .kb-step h3{font-size:1.15rem;margin:0 0 8px;color:var(--wine-deep);font-weight:400;}
+  .kb-step p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+  /* ---------- À propos ---------- */
+  .kb-about{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center;}
+  .kb-about-photo{aspect-ratio:3/4;overflow:hidden;}
+  .kb-about-photo img{width:100%;height:100%;object-fit:cover;}
+  .kb-about h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin:10px 0 18px;color:var(--wine-deep);}
+  .kb-about p{color:var(--ink-soft);}
+  .kb-about blockquote{margin:26px 0 0;padding:0 0 0 22px;border-left:1px solid var(--gold);font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--wine-deep);line-height:1.6;}
+  .kb-about blockquote cite{display:block;font-style:normal;font-family:var(--sans);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-top:10px;}
+  .kb-values{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin:22px 0 0;padding:0;list-style:none;}
+  .kb-values li{font-size:.92rem;color:var(--ink);padding-left:18px;position:relative;}
+  .kb-values li:before{content:"";position:absolute;left:0;top:.65em;width:8px;height:1px;background:var(--gold);}
+
+  /* ---------- Avis ---------- */
+  .kb-reviews{text-align:center;max-width:620px;margin:0 auto;}
+  .kb-reviews .kb-btn-row{justify-content:center;margin-top:26px;}
+
+  /* ---------- Bons cadeaux (encart) ---------- */
+  .kb-gift{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
+  .kb-gift h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin:10px 0 16px;color:var(--wine-deep);}
+  .kb-gift p{color:var(--ink-soft);}
+  .kb-gift-list{list-style:none;padding:0;margin:24px 0 30px;border-top:1px solid var(--line);}
+  .kb-gift-list li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:.95rem;}
+  .kb-gift-list li span:last-child{font-family:var(--serif);color:var(--wine-deep);white-space:nowrap;}
+
+  /* ---------- FAQ ---------- */
+  .kb-faq{max-width:780px;margin:0 auto;}
+  .kb-more{max-width:780px;margin:40px auto 0;text-align:center;font-size:.9rem;color:var(--ink-soft);}
+  .kb-more a{color:var(--wine);}
+
+  /* ---------- Réservation ---------- */
+  .kb-book{background:var(--wine-deep);color:#f3ebdf;text-align:center;}
+  .kb-book h2{color:#fff;font-size:clamp(1.9rem,3.4vw,2.6rem);margin:10px 0 14px;}
+  .kb-book p{color:rgba(243,235,223,.85);}
+  .kb-book-steps{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 28px;list-style:none;padding:0;margin:28px 0 34px;counter-reset:bk;}
+  .kb-book-steps li{font-size:.86rem;letter-spacing:.04em;color:#f3ebdf;}
+  .kb-book-steps li:before{counter-increment:bk;content:counter(bk);display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border:1px solid var(--gold);border-radius:50%;margin-right:8px;font-size:.75rem;color:var(--gold);}
+  .kb-book .btn-light:hover{background:#fff;color:var(--wine-deep);}
+  .kb-book .kb-btn-row{justify-content:center;}
+
+  /* ---------- Infos pratiques ---------- */
+  .kb-info{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;}
+  .kb-info h3{font-family:var(--sans);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin:0 0 10px;}
+  .kb-info p{margin:0;font-size:.95rem;color:var(--ink);}
+  .kb-info a{color:var(--wine);}
+
+  @media (max-width: 1000px){
+    .kb-prices,.kb-benefits,.kb-info{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .kb-cures,.kb-about,.kb-gift{grid-template-columns:1fr;gap:36px;}
+    .kb-cures-photo{aspect-ratio:16/10;}
+    .kb-about-photo{aspect-ratio:4/3;max-width:520px;}
+  }
+  @media (max-width: 700px){
+    .kb-section{padding:68px 0;}
+    .kb-duo,.kb-steps{grid-template-columns:1fr;}
+    .kb-prices{grid-template-columns:1fr;gap:26px;}
+    .kb-benefits{grid-template-columns:1fr 1fr;gap:12px;}
+    .kb-benefit{padding:22px 14px;}
+    .kb-info{grid-template-columns:1fr;}
+    .kb-hero{min-height:78vh;}
+    .kb-hero .container{padding-bottom:56px;}
+    .kb-hero .kb-btn-row .btn{flex:1 1 100%;justify-content:center;}
+    .kb-soin-body{padding:24px 22px 26px;}
+    .kb-values{grid-template-columns:1fr;}
+  }
+
+  /* ---------- Boutique de bons cadeaux ---------- */
+  .gift-layout{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;}
+  .gift-picker{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:28px;border-radius:4px;}
+  .gift-picker.needs-choice{box-shadow:0 0 0 2px var(--wine);}
+  .gift-option{display:flex;flex-direction:column;gap:4px;text-align:left;padding:16px 18px;border:1px solid var(--line);background:#fff;cursor:pointer;font-family:var(--sans);color:var(--ink);transition:all .2s ease;}
+  .gift-option:hover{border-color:var(--wine);}
+  .gift-option-name{font-family:var(--serif);font-size:1.05rem;color:var(--wine-deep);line-height:1.25;}
+  .gift-option-price{font-weight:600;color:var(--wine);font-size:.92rem;}
+  .gift-option-meta{font-size:.76rem;color:var(--ink-soft);}
+  .gift-option.selected{background:var(--wine);border-color:var(--wine);}
+  .gift-option.selected span{color:#fff;}
+  .gift-form .field{margin-bottom:16px;}
+  .gift-form label{display:block;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;}
+  .gift-form input[type=text],.gift-form input[type=email],.gift-form input[type=tel],.gift-form textarea,.gift-form select{width:100%;padding:13px 14px;border:1px solid var(--line);background:#fff;font:inherit;color:var(--ink);}
+  .gift-form .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .gift-form .count{display:block;text-align:right;font-size:.75rem;color:var(--ink-soft);margin-top:4px;}
+  .gift-form fieldset{border:none;padding:0;margin:0 0 10px;}
+  .gift-form legend{font-family:var(--serif);font-size:1.2rem;color:var(--wine-deep);margin-bottom:14px;padding:0;}
+  .gift-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;}
+  .gift-preview-wrap{position:sticky;top:110px;}
+  .gift-preview-wrap > p{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 12px;text-align:center;}
+  .gift-done{text-align:center;padding:40px 30px;background:var(--ivory);border:1px solid var(--line);}
+  .gift-done h3{font-size:1.6rem;color:var(--wine-deep);margin:0 0 12px;font-weight:400;}
+  .gift-done .code{font-family:var(--serif);font-size:1.5rem;letter-spacing:.08em;color:var(--wine);margin:14px 0;}
+  .gift-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0 0 10px;list-style:none;padding:0;counter-reset:gs;}
+  .gift-steps li{text-align:center;font-size:.92rem;color:var(--ink-soft);}
+  .gift-steps li:before{counter-increment:gs;content:"0" counter(gs);display:block;font-family:var(--serif);font-size:2rem;color:var(--gold);margin-bottom:8px;}
+  .gift-steps strong{display:block;color:var(--wine-deep);font-weight:500;margin-bottom:4px;}
+  @media (max-width: 900px){
+    .gift-layout{grid-template-columns:1fr;}
+    .gift-preview-wrap{position:static;order:-1;}
+  }
+  @media (max-width: 560px){
+    .gift-picker,.gift-form .row2,.gift-steps{grid-template-columns:1fr;}
+  }
+
+  /* ---------- Visuel du bon cadeau ---------- */
+  .gv-card{position:relative;width:100%;max-width:640px;margin:0 auto;aspect-ratio:210/148;background:#fbf8f2;color:#3b2f27;padding:3.2%;box-shadow:0 30px 60px -30px rgba(54,42,34,.35);overflow:hidden;font-family:var(--sans);}
+  .gv-card:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 0 0,#efe4d2 0,transparent 42%),radial-gradient(circle at 100% 100%,#efe4d2 0,transparent 40%);}
+  .gv-inner{position:relative;height:100%;border:1px solid #c9b38f;outline:1px solid #e3d3b8;outline-offset:-7px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:3% 6%;container-type:inline-size;}
+  .gv-logo{width:13cqw;height:auto;margin-bottom:1.2cqw;}
+  .gv-kicker{font-size:2cqw;letter-spacing:.35em;text-transform:uppercase;color:#a58a63;margin:0 0 1cqw;}
+  .gv-service{font-family:var(--serif);font-size:4.4cqw;line-height:1.15;margin:0;color:#362a22;}
+  .gv-amount{font-family:var(--serif);font-size:4cqw;color:#6f4a3c;margin:.8cqw 0 1.6cqw;}
+  .gv-amount span{font-family:var(--sans);font-size:2cqw;letter-spacing:.1em;}
+  .gv-people p{margin:.2cqw 0;font-size:2.5cqw;color:#362a22;}
+  .gv-people span{font-size:1.7cqw;letter-spacing:.18em;text-transform:uppercase;color:#a58a63;margin-right:.8cqw;}
+  .gv-message{font-family:var(--serif);font-style:italic;font-size:2.1cqw;color:#5b4b40;margin:1.2cqw 0 0;max-width:80%;white-space:pre-line;}
+  .gv-meta{display:flex;gap:4cqw;margin-top:2.2cqw;padding-top:1.4cqw;border-top:1px solid #e3d3b8;}
+  .gv-meta p{margin:0;font-size:1.75cqw;color:#3b2f27;}
+  .gv-meta span{display:block;font-size:1.35cqw;letter-spacing:.16em;text-transform:uppercase;color:#a58a63;margin-bottom:.3cqw;}
+  .gv-book{font-size:1.5cqw;color:#776f68;margin:1.8cqw 0 0;letter-spacing:.03em;}
+  .gv-stamp{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-12deg);margin:0;padding:8px 22px;border:2px solid #6f4a3c;color:#6f4a3c;background:rgba(251,248,242,.85);font-size:.9rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;}
+  .gv-error{text-align:center;color:var(--ink-soft);}
+  .voucher-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:30px 0 0;}
+  @media print{
+    @page{size:A5 landscape;margin:0;}
+    body *{visibility:hidden;}
+    #voucherHolder,#voucherHolder *{visibility:visible;}
+    #voucherHolder{position:fixed;inset:0;}
+    #voucherHolder .gv-card{max-width:none;width:100vw;height:100vh;aspect-ratio:auto;box-shadow:none;}
+  }
+
+  /* ---------- Espace privé bons cadeaux ---------- */
+  .gv-admin{max-width:900px;margin:0 auto;}
+  .gv-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;}
+  .gv-filter{border:1px solid var(--line);background:#fff;padding:8px 14px;font:inherit;font-size:.85rem;cursor:pointer;}
+  .gv-filter.active{background:var(--wine);color:#fff;border-color:var(--wine);}
+  .gv-row{background:#fff;border:1px solid var(--line);padding:18px 20px;margin-bottom:12px;}
+  .gv-row p{margin:4px 0;font-size:.92rem;}
+  .gv-row-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px;}
+  .gv-dates{color:var(--ink-soft);font-size:.82rem !important;}
+  .gv-row-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}
+  .gv-badge{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;background:var(--beige);color:var(--wine-deep);}
+  .gv-badge.gv-pending{background:#f3e3c6;}
+  .gv-badge.gv-issued{background:#e2ead9;color:#3f5134;}
+  .gv-badge.gv-redeemed,.gv-badge.gv-cancelled,.gv-badge.gv-expired{background:#ece8e3;color:#776f68;}
+  .gv-new{background:var(--ivory);border:1px solid var(--line);padding:24px;margin-top:36px;}
+  .btn-light{background:transparent;}
+  @media (min-width: 701px){ .footer-col:last-child ul{columns:2;column-gap:28px;} .footer-col:last-child ul li{break-inside:avoid;} }
+  .nav-links .nav-mobile-cta .btn{padding:14px 22px;font-size:.78rem;}
+  .nav-links .nav-mobile-cta .btn-primary{color:#fff;}
+  .nav-links .nav-mobile-cta .btn-ghost{color:var(--wine);}
