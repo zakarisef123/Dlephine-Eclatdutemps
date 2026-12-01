@@ -2,7 +2,7 @@
 
 ## Activer l'espace privé (une seule fois)
 > Fait le 1er décembre 2026 : la variable `VOUCHER_ADMIN_KEY` est définie dans Netlify (contexte production, fonctions).
-> Pour changer le mot de passe : modifier sa valeur dans Netlify, puis redéployer le site.
+> Pour changer le mot de passe : modifier sa valeur dans Netlify, puis redéployer le site (dernier changement : 1er décembre 2026).
 
 1. Netlify > le site eclatdutemps.com > **Site configuration > Environment variables > Add a variable**.
 2. Nom : `VOUCHER_ADMIN_KEY` ; valeur : un mot de passe long, gardé secret.
