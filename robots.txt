@@ -9,6 +9,9 @@ User-agent: *
 Allow: /
 # Fichiers techniques sans intérêt pour la recherche
 Disallow: /.github/
+# Pages privées des bons cadeaux
+Disallow: /espace-bons-cadeaux.html
+Disallow: /bon-cadeau.html
 
 # --- Moteurs de recherche classiques --------------------------------------
 User-agent: Googlebot
