@@ -15,7 +15,7 @@ FR_PAGES = [
     "lifting-naturel-geneve.html", "soin-visage-anti-age-geneve.html", "drainage-lymphatique-visage-geneve.html",
     "soin-visage-week-end-geneve.html", "kobido-carouge-champel-cologny.html", "kobido-annemasse-haute-savoie.html",
     "techniques.html", "bienfaits.html", "deroulement.html", "philosophie.html", "faq.html", "reservation.html",
-    "contact.html", "blog.html", "blogkobido.html", "blog-lifting-japonais-kobido.html", "blogresultatskobido.html",
+    "contact.html", "blog.html", "kobido-geneve-guide.html", "blogkobido.html", "blog-lifting-japonais-kobido.html", "blogresultatskobido.html",
     "blogbienfaitskobido.html", "blog-kobido-gua-sha.html", "blog-attenuer-rides-naturellement.html",
     "blog-massage-machoire-tensions-visage.html", "blogacupuncture.html", "blogliftingnaturel.html",
     "blogseance.html", "blogfrequence.html",

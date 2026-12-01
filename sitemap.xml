@@ -790,4 +790,14 @@
       <image:loc>https://eclatdutemps.com/images/massage-kobido-teint-lumineux-eclat-geneve.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://eclatdutemps.com/kobido-geneve-guide.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CH" href="https://eclatdutemps.com/kobido-geneve-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eclatdutemps.com/kobido-geneve-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eclatdutemps.com/kobido-geneve-guide.html"/>
+    <image:image>
+      <image:loc>https://eclatdutemps.com/images/massage-kobido-geneve.jpg</image:loc>
+    </image:image>
+  </url>
 </urlset>
