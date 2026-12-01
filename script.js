@@ -6,16 +6,19 @@ var I18N = {
     chooseDateFirst: "Choisissez d'abord une date ci-dessus.",
     noSlotThisDay: 'Aucun créneau disponible ce jour-là.',
     bookedSuffix: ' · pris',
-    recapPrefix: 'Massage Kobido & Acupuncture Esthétique - ',
+    chooseService: '1. Choisissez votre soin',
+    chooseDate: '2. Choisissez une date',
+    chooseTime: '3. Choisissez un horaire',
+    packNote: 'Forfait : choisissez la date de votre 1re séance. Les 4 suivantes se fixent ensuite avec Delphine.',
     recapAt: ' à ',
     recapDefault: 'Sélectionnez une date et un horaire pour réserver votre soin.',
     validationError: "Merci de choisir une date et un horaire avant d'envoyer.",
     sending: 'Envoi en cours…',
-    submitDefault: 'Envoyer ma demande',
-    successMsg: "Votre demande de rendez-vous a bien été envoyée. Delphine vous confirme votre créneau par retour d'email ou de téléphone.",
+    submitDefault: 'Confirmer ma réservation',
+    successMsg: "Votre rendez-vous est enregistré. Un e-mail de confirmation vient de vous être envoyé.",
     errorMsg: "Une erreur est survenue lors de l'envoi. Vous pouvez aussi nous contacter directement au +41 78 265 49 25 ou par email.",
     takenMsg: "Désolé, ce créneau vient d'être réservé par une autre personne. Merci d'en choisir un autre.",
-    thanksRecap: 'Delphine a bien reçu votre demande pour le '
+    thanksRecap: 'Votre rendez-vous est confirmé : '
   },
   en: {
     weekdays: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],
@@ -23,16 +26,19 @@ var I18N = {
     chooseDateFirst: 'Please choose a date above first.',
     noSlotThisDay: 'No time slots available on this day.',
     bookedSuffix: ' · booked',
-    recapPrefix: 'Kobido Massage & Cosmetic Acupuncture - ',
+    chooseService: '1. Choose your treatment',
+    chooseDate: '2. Choose a date',
+    chooseTime: '3. Choose a time',
+    packNote: 'Package: choose the date of your 1st session. The other 4 are then scheduled with Delphine.',
     recapAt: ' at ',
     recapDefault: 'Select a date and time to book your treatment.',
     validationError: 'Please choose a date and time before sending.',
     sending: 'Sending…',
-    submitDefault: 'Send my request',
-    successMsg: "Your appointment request has been sent. Delphine will confirm your slot by email or phone.",
+    submitDefault: 'Confirm my booking',
+    successMsg: "Your appointment is booked. A confirmation email has just been sent to you.",
     errorMsg: 'Something went wrong while sending. You can also reach us directly at +41 78 265 49 25 or by email.',
     takenMsg: 'Sorry, this time slot has just been booked by someone else. Please choose another one.',
-    thanksRecap: 'Delphine has received your request for '
+    thanksRecap: 'Your appointment is confirmed: '
   }
 }[LANG];
 
@@ -106,7 +112,9 @@ var PENDING_BOOKING_KEY = 'edt_pending_booking';
   if (!pending) return;
   if (pending.recap) thanks.textContent = I18N.thanksRecap + pending.recap + '.';
   setEnhancedConversionData(pending.email, pending.phone);
-  trackConversion('booking', { transaction_id: pending.id });
+  var extra = { transaction_id: pending.id };
+  if (pending.value) extra.value = pending.value;
+  trackConversion('booking', extra);
 })();
 
 // Clics sur téléphone, e-mail et Google Maps : un seul écouteur pour tous les liens du site.
@@ -282,6 +290,33 @@ document.addEventListener('click', function(e){
   var SLOTS_API = '/api/slots';
   var serverBooked = {};
 
+  // Prestations proposées à la réservation. Pour changer un prix : modifier ici
+  // (et sur les pages Tarifs / Soin / Réserver). « value » = valeur de la conversion Google Ads.
+  var SERVICES = [
+    { id: 'kobido', value: 120,
+      fr: { name: 'Soin Kobido', price: '120 CHF', meta: 'Environ 45 min · massage facial japonais' },
+      en: { name: 'Kobido Treatment', price: 'CHF 120', meta: 'About 45 min · Japanese facial massage' } },
+    { id: 'kobido-acculifting', value: 139,
+      fr: { name: 'Soin Kobido + Acculifting', price: '139 CHF la 1re séance, puis 150 CHF', meta: 'Environ 1h · Kobido + acupuncture lifting' },
+      en: { name: 'Kobido + Acculifting Treatment', price: 'CHF 139 first session, then CHF 150', meta: 'About 1 hour · Kobido + lifting acupuncture' } },
+    { id: 'forfait-kobido', value: 540, pack: true,
+      fr: { name: 'Forfait 5 séances Kobido', price: '540 CHF au lieu de 600 CHF', meta: '5 × Soin Kobido' },
+      en: { name: '5-session Kobido package', price: 'CHF 540 instead of CHF 600', meta: '5 × Kobido Treatment' } },
+    { id: 'forfait-kobido-acculifting', value: 675, pack: true,
+      fr: { name: 'Forfait 5 séances Kobido + Acculifting', price: '675 CHF au lieu de 750 CHF', meta: '5 × Soin Kobido + Acculifting' },
+      en: { name: '5-session Kobido + Acculifting package', price: 'CHF 675 instead of CHF 750', meta: '5 × Kobido + Acculifting Treatment' } }
+  ];
+  function serviceById(id){
+    for (var i = 0; i < SERVICES.length; i++) if (SERVICES[i].id === id) return SERVICES[i];
+    return null;
+  }
+  function serviceText(svc){ return svc[LANG]; }
+  var selectedService = null;
+
+  // Contact WhatsApp de Delphine, repris dans l'e-mail de confirmation.
+  var WHATSAPP_NUMBER = '+41 78 265 49 25';
+  var WHATSAPP_LINK = 'https://wa.me/41782654925';
+
   var STORAGE_KEY = 'edt_bookings_v1';
   var WEEKDAYS = I18N.weekdays;
   var MONTHS = I18N.months;
@@ -296,9 +331,67 @@ document.addEventListener('click', function(e){
 
   if (!dayStrip || !slotGrid || !bookingForm) return;
 
+  // FormSubmit n'envoie l'e-mail automatique de confirmation (_autoresponse) qu'à
+  // l'adresse saisie dans un champ nommé exactement « email ».
+  var emailInput = document.getElementById('bkEmail');
+  if (emailInput) emailInput.name = 'email';
+  var soinInput = bookingForm.querySelector('input[name="Soin"], input[name="Treatment"]');
+  var subjectInput = bookingForm.querySelector('input[name="_subject"]');
+  var defaultSubject = subjectInput ? subjectInput.value : '';
+
+  // ---- Étape « Choisissez votre soin », ajoutée en tête du calendrier ----
+  var calendarCard = calendarModal.querySelector('.calendar-modal-card');
+  var stepTitles = calendarCard.querySelectorAll('h4');
+  if (stepTitles[0]) stepTitles[0].textContent = I18N.chooseDate;
+  if (stepTitles[1]) stepTitles[1].textContent = I18N.chooseTime;
+  var serviceTitle = document.createElement('h4');
+  serviceTitle.textContent = I18N.chooseService;
+  var servicePicker = document.createElement('div');
+  servicePicker.className = 'service-picker';
+  servicePicker.setAttribute('role', 'radiogroup');
+  servicePicker.setAttribute('aria-label', I18N.chooseService);
+  var serviceHint = document.createElement('p');
+  serviceHint.className = 'service-hint';
+  calendarCard.insertBefore(serviceHint, stepTitles[0]);
+  calendarCard.insertBefore(servicePicker, serviceHint);
+  calendarCard.insertBefore(serviceTitle, servicePicker);
+  if (stepTitles[0]) stepTitles[0].style.marginTop = '28px';
+
+  function renderServices(){
+    servicePicker.innerHTML = '';
+    SERVICES.forEach(function(svc){
+      var t = serviceText(svc);
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      var active = selectedService && selectedService.id === svc.id;
+      btn.className = 'service-btn' + (active ? ' selected' : '') + (svc.pack ? ' is-pack' : '');
+      btn.setAttribute('role', 'radio');
+      btn.setAttribute('aria-checked', active ? 'true' : 'false');
+      btn.innerHTML = '<span class="service-name"></span><span class="service-price"></span><span class="service-meta"></span>';
+      btn.querySelector('.service-name').textContent = t.name;
+      btn.querySelector('.service-price').textContent = t.price;
+      btn.querySelector('.service-meta').textContent = t.meta;
+      btn.addEventListener('click', function(){ selectService(svc.id); });
+      servicePicker.appendChild(btn);
+    });
+    serviceHint.className = 'service-hint' + (selectedService && selectedService.pack ? ' show' : '');
+    serviceHint.textContent = selectedService && selectedService.pack ? I18N.packNote : '';
+  }
+  function selectService(id){
+    var svc = serviceById(id);
+    if (!svc) return;
+    selectedService = svc;
+    servicePicker.classList.remove('needs-choice');
+    renderServices();
+  }
+
   function openBookingModal(){ bookingModal.hidden = false; }
   function closeBookingModal(){ bookingModal.hidden = true; }
-  function openCalendarModal(){ calendarModal.hidden = false; refreshServerBooked(); }
+  function openCalendarModal(serviceId){
+    if (serviceId) selectService(serviceId);
+    calendarModal.hidden = false;
+    refreshServerBooked();
+  }
   function closeCalendarModal(){ calendarModal.hidden = true; }
 
   document.getElementById('bookingModalClose').addEventListener('click', closeBookingModal);
@@ -316,7 +409,7 @@ document.addEventListener('click', function(e){
   document.querySelectorAll('.js-book-btn').forEach(function(el){
     el.addEventListener('click', function(e){
       e.preventDefault();
-      openCalendarModal();
+      openCalendarModal(el.getAttribute('data-service'));
       trackConversion('calendarOpen');
     });
   });
@@ -426,6 +519,12 @@ document.addEventListener('click', function(e){
       btn.disabled = isBooked;
       btn.textContent = isBooked ? time + I18N.bookedSuffix : time;
       btn.addEventListener('click', function(){
+        if (!selectedService){
+          // Le soin doit être choisi avant de passer au formulaire.
+          servicePicker.classList.add('needs-choice');
+          servicePicker.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          return;
+        }
         selectedTime = time;
         renderSlots();
         showForm();
@@ -438,7 +537,9 @@ document.addEventListener('click', function(e){
     if (!selectedDay || !selectedTime) return;
     var label = WEEKDAYS[selectedDay.getDay()] + ' ' + selectedDay.getDate() + ' ' +
                 MONTHS[selectedDay.getMonth()] + ' ' + selectedDay.getFullYear();
-    recap.textContent = I18N.recapPrefix + label + I18N.recapAt + selectedTime;
+    var t = serviceText(selectedService);
+    recap.textContent = t.name + ' - ' + label + I18N.recapAt + selectedTime;
+    if (soinInput) soinInput.value = t.name + ' (' + t.price + ')';
     document.getElementById('fieldDate').value = label;
     document.getElementById('fieldTime').value = selectedTime;
     formStatus.className = 'form-status';
@@ -447,8 +548,66 @@ document.addEventListener('click', function(e){
     openBookingModal();
   }
 
+  renderServices();
   renderDays();
   renderSlots();
+
+  // Date longue pour l'e-mail : « samedi 5 décembre 2026 ».
+  var LONG_DAYS = { fr: ['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'],
+                    en: ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'] }[LANG];
+  var LONG_MONTHS = { fr: ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],
+                      en: ['January','February','March','April','May','June','July','August','September','October','November','December'] }[LANG];
+  function longDate(d){
+    return LONG_DAYS[d.getDay()] + ' ' + d.getDate() + ' ' + LONG_MONTHS[d.getMonth()] + ' ' + d.getFullYear();
+  }
+
+  // Texte de l'e-mail de confirmation envoyé automatiquement à la cliente (FormSubmit _autoresponse).
+  function confirmationEmail(name, svc, day, time){
+    var t = serviceText(svc);
+    var whatsapp = WHATSAPP_NUMBER + ' - ' + WHATSAPP_LINK;
+    if (LANG === 'en'){
+      return [
+        'Hello ' + name + ',',
+        '',
+        'Thank you for your booking at Éclat du Temps. Your appointment is confirmed:',
+        '',
+        'Treatment: ' + t.name + ' (' + t.price + ')',
+        'Date: ' + longDate(day),
+        'Time: ' + time,
+        svc.pack ? 'This date is your 1st session; we will schedule the other 4 together.' : '',
+        '',
+        'Payment: cash or TWINT only.',
+        'Please arrive 5 minutes before your appointment time.',
+        '',
+        'If you need to reschedule, please let me know as soon as possible on WhatsApp.',
+        '',
+        'Looking forward to welcoming you,',
+        '',
+        'Delphine Flagner',
+        '📱 WhatsApp: ' + whatsapp
+      ].join('\n');
+    }
+    return [
+      'Bonjour ' + name + ',',
+      '',
+      'Merci pour votre réservation chez Éclat du Temps. Votre rendez-vous est confirmé :',
+      '',
+      'Soin : ' + t.name + ' (' + t.price + ')',
+      'Date : ' + longDate(day),
+      'Heure : ' + time,
+      svc.pack ? 'Cette date correspond à votre 1re séance ; nous fixerons ensemble les 4 suivantes.' : '',
+      '',
+      'Paiement : uniquement en espèces (cash) ou par TWINT.',
+      "Merci d'arriver 5 minutes avant l'heure de votre rendez-vous.",
+      '',
+      "En cas d'empêchement, merci de me prévenir au plus vite sur WhatsApp.",
+      '',
+      'Au plaisir de vous accueillir,',
+      '',
+      'Delphine Flagner',
+      '📱 WhatsApp : ' + whatsapp
+    ].join('\n');
+  }
 
   fetch(BUSY_URL + '?t=' + Date.now(), { cache: 'no-store' })
     .then(function(res){ return res.ok ? res.json() : {}; })
@@ -506,7 +665,7 @@ document.addEventListener('click', function(e){
 
   bookingForm.addEventListener('submit', function(e){
     e.preventDefault();
-    if (!selectedDay || !selectedTime){
+    if (!selectedDay || !selectedTime || !selectedService){
       formStatus.className = 'form-status show err';
       formStatus.textContent = I18N.validationError;
       return;
@@ -518,9 +677,18 @@ document.addEventListener('click', function(e){
     submitBtn.disabled = true;
     submitBtn.textContent = I18N.sending;
 
+    var bookedService = selectedService;
+    var svcText = serviceText(bookedService);
+    if (subjectInput){
+      subjectInput.value = (LANG === 'en' ? 'New appointment' : 'Nouveau rendez-vous') + ' - ' +
+        svcText.name + ' - ' + document.getElementById('fieldDate').value + ' ' + selectedTime;
+    }
     var payload = new FormData(bookingForm);
+    if (subjectInput) subjectInput.value = defaultSubject;
     var bookedDay = selectedDay;
     var bookedTime = selectedTime;
+    payload.append('_autoresponse', confirmationEmail(
+      document.getElementById('bkName').value.trim(), bookedService, bookedDay, bookedTime));
     var bookedKey = dateKey(bookedDay);
     var reservation = {};
 
@@ -531,7 +699,7 @@ document.addEventListener('click', function(e){
     var end = new Date(start.getTime() + SESSION_MINUTES * 60000);
     var clientName = document.getElementById('bkName').value;
     var outlookLink = 'https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent' +
-      '&subject=' + encodeURIComponent('RDV ' + clientName) +
+      '&subject=' + encodeURIComponent('RDV ' + clientName + ' - ' + svcText.name) +
       '&startdt=' + encodeURIComponent(start.toISOString()) +
       '&enddt=' + encodeURIComponent(end.toISOString()) +
       '&body=' + encodeURIComponent('Tél : ' + document.getElementById('bkPhone').value +
@@ -558,7 +726,8 @@ document.addEventListener('click', function(e){
       var thanksUrl = LANG === 'en' ? 'thank-you.html' : 'merci.html';
       var pending = {
         id: 'rdv-' + bookedKey + '-' + bookedTime,
-        recap: document.getElementById('fieldDate').value + I18N.recapAt + bookedTime,
+        recap: svcText.name + ', ' + longDate(bookedDay) + I18N.recapAt + bookedTime,
+        value: bookedService.value,
         email: document.getElementById('bkEmail').value,
         phone: document.getElementById('bkPhone').value
       };
@@ -568,7 +737,7 @@ document.addEventListener('click', function(e){
         // Stockage indisponible (navigation privée stricte) : on compte la conversion ici.
         redirectToThanks = false;
         setEnhancedConversionData(pending.email, pending.phone);
-        trackConversion('booking', { transaction_id: pending.id });
+        trackConversion('booking', { transaction_id: pending.id, value: pending.value });
       }
       saveLocalBooking(bookedKey, bookedTime);
       markServerBooked(bookedKey, bookedTime);
