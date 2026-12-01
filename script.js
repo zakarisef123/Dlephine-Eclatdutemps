@@ -9,7 +9,7 @@ var I18N = {
     chooseService: '1. Choisissez votre soin',
     chooseDate: '2. Choisissez une date',
     chooseTime: '3. Choisissez un horaire',
-    packNote: 'Forfait : choisissez la date de votre 1re séance. Les 4 suivantes se fixent ensuite avec Delphine.',
+    packNote: 'Cure : choisissez la date de votre 1re séance. Les 4 suivantes se fixent ensuite avec Delphine.',
     recapAt: ' à ',
     recapDefault: 'Sélectionnez une date et un horaire pour réserver votre soin.',
     validationError: "Merci de choisir une date et un horaire avant d'envoyer.",
@@ -29,7 +29,7 @@ var I18N = {
     chooseService: '1. Choose your treatment',
     chooseDate: '2. Choose a date',
     chooseTime: '3. Choose a time',
-    packNote: 'Package: choose the date of your 1st session. The other 4 are then scheduled with Delphine.',
+    packNote: 'Course: choose the date of your 1st session. The other 4 are then scheduled with Delphine.',
     recapAt: ' at ',
     recapDefault: 'Select a date and time to book your treatment.',
     validationError: 'Please choose a date and time before sending.',
@@ -293,18 +293,18 @@ document.addEventListener('click', function(e){
   // Prestations proposées à la réservation. Pour changer un prix : modifier ici
   // (et sur les pages Tarifs / Soin / Réserver). « value » = valeur de la conversion Google Ads.
   var SERVICES = [
-    { id: 'kobido', value: 120,
-      fr: { name: 'Soin Kobido', price: '120 CHF', meta: 'Environ 45 min · massage facial japonais' },
-      en: { name: 'Kobido Treatment', price: 'CHF 120', meta: 'About 45 min · Japanese facial massage' } },
-    { id: 'kobido-acculifting', value: 139,
-      fr: { name: 'Soin Kobido + Acculifting', price: '139 CHF la 1re séance, puis 150 CHF', meta: 'Environ 1h · Kobido + acupuncture lifting' },
-      en: { name: 'Kobido + Acculifting Treatment', price: 'CHF 139 first session, then CHF 150', meta: 'About 1 hour · Kobido + lifting acupuncture' } },
-    { id: 'forfait-kobido', value: 540, pack: true,
-      fr: { name: 'Forfait 5 séances Kobido', price: '540 CHF au lieu de 600 CHF', meta: '5 × Soin Kobido' },
-      en: { name: '5-session Kobido package', price: 'CHF 540 instead of CHF 600', meta: '5 × Kobido Treatment' } },
-    { id: 'forfait-kobido-acculifting', value: 675, pack: true,
-      fr: { name: 'Forfait 5 séances Kobido + Acculifting', price: '675 CHF au lieu de 750 CHF', meta: '5 × Soin Kobido + Acculifting' },
-      en: { name: '5-session Kobido + Acculifting package', price: 'CHF 675 instead of CHF 750', meta: '5 × Kobido + Acculifting Treatment' } }
+    { id: 'kobido', value: 139,
+      fr: { name: 'Soin Kobido', price: '139 CHF', meta: 'Environ 1 heure · massage facial japonais' },
+      en: { name: 'Kobido Treatment', price: 'CHF 139', meta: 'About 1 hour · Japanese facial massage' } },
+    { id: 'kobido-acculifting', value: 150,
+      fr: { name: 'Soin Kobido + Acculifting', price: '150 CHF', meta: 'Environ 1 heure · Kobido + acupuncture esthétique' },
+      en: { name: 'Kobido + Acculifting Treatment', price: 'CHF 150', meta: 'About 1 hour · Kobido + cosmetic acupuncture' } },
+    { id: 'forfait-kobido', value: 669, pack: true,
+      fr: { name: 'Cure de 5 soins Kobido', price: '669 CHF au lieu de 695 CHF', meta: '5 × Soin Kobido' },
+      en: { name: '5-session Kobido course', price: 'CHF 669 instead of CHF 695', meta: '5 × Kobido Treatment' } },
+    { id: 'forfait-kobido-acculifting', value: 750, pack: true,
+      fr: { name: 'Cure de 5 soins Kobido + Acculifting', price: '750 CHF', meta: '5 × Soin Kobido + Acculifting' },
+      en: { name: '5-session Kobido + Acculifting course', price: 'CHF 750', meta: '5 × Kobido + Acculifting Treatment' } }
   ];
   function serviceById(id){
     for (var i = 0; i < SERVICES.length; i++) if (SERVICES[i].id === id) return SERVICES[i];
