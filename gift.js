@@ -223,24 +223,47 @@
       document.head.appendChild(s);
     });
   }
-  function downloadPdf(node, code, btn){
-    var label = btn.textContent;
-    btn.disabled = true; btn.textContent = T.pdfBusy;
+  // Génère le PDF (A5 paysage) à partir du visuel du bon. Résout avec l'objet jsPDF.
+  function buildPdf(node){
     var ready = window.jspdf && window.html2canvas ? Promise.resolve() : Promise.all([
       loadScript('https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js'),
       loadScript('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js')
     ]);
+    node.classList.add('gv-export'); // fond uni : les dégradés sortent mal dans le PDF
     return ready.then(function(){
-      return window.html2canvas(node, { scale: 2, backgroundColor: '#fbf8f2', useCORS: true });
+      return window.html2canvas(node, { scale: 3, backgroundColor: '#fbf8f2', useCORS: true, logging: false });
     }).then(function(canvas){
-      var pdf = new window.jspdf.jsPDF({ orientation: 'landscape', unit: 'mm', format: 'a5' });
+      node.classList.remove('gv-export');
+      var pdf = new window.jspdf.jsPDF({ orientation: 'landscape', unit: 'mm', format: 'a5', compress: true });
       var w = 210, h = 148, ratio = canvas.width / canvas.height;
       var iw = w, ih = w / ratio;
       if (ih > h){ ih = h; iw = h * ratio; }
-      pdf.addImage(canvas.toDataURL('image/jpeg', 0.95), 'JPEG', (w - iw) / 2, (h - ih) / 2, iw, ih);
-      pdf.save('bon-cadeau-eclat-du-temps-' + code + '.pdf');
-    }).catch(function(){ window.print(); })
+      pdf.setFillColor(251, 248, 242); pdf.rect(0, 0, w, h, 'F');
+      pdf.addImage(canvas.toDataURL('image/jpeg', 0.92), 'JPEG', (w - iw) / 2, (h - ih) / 2, iw, ih);
+      pdf.setProperties({ title: 'Bon cadeau Éclat du Temps', author: 'Éclat du Temps' });
+      return pdf;
+    }, function(err){ node.classList.remove('gv-export'); throw err; });
+  }
+  function downloadPdf(node, code, btn){
+    var label = btn.textContent;
+    btn.disabled = true; btn.textContent = T.pdfBusy;
+    return buildPdf(node).then(function(pdf){ pdf.save('bon-cadeau-eclat-du-temps-' + code + '.pdf'); })
+      .catch(function(){ window.print(); })
       .finally(function(){ btn.disabled = false; btn.textContent = label; });
+  }
+  // PDF d'un bon sans l'afficher à l'écran (espace privé) : rendu hors champ puis conversion.
+  function pdfBase64For(v){
+    var box = document.createElement('div');
+    box.style.cssText = 'position:fixed;left:-10000px;top:0;width:900px;';
+    box.innerHTML = voucherHTML(v);
+    document.body.appendChild(box);
+    var card = box.querySelector('.gv-card');
+    card.style.maxWidth = '900px';
+    var img = box.querySelector('img');
+    var loaded = img && !img.complete ? new Promise(function(r){ img.onload = img.onerror = r; }) : Promise.resolve();
+    return loaded.then(function(){ return buildPdf(card); })
+      .then(function(pdf){ box.remove(); return pdf.output('datauristring').split(',')[1]; },
+            function(err){ box.remove(); throw err; });
   }
 
   (function voucherPage(){
@@ -317,8 +340,18 @@
       }).join('') : '<p class="placeholder-empty">Aucun bon dans cette catégorie.</p>';
     }
 
+    // Envoie le bon à l'acheteur : PDF en pièce jointe (Resend) si configuré, sinon e-mail avec le lien du bon.
+    // Résout avec 'pdf', 'link' ou false (pas d'adresse e-mail).
     function mailVoucher(v){
       if (!v.buyerEmail) return Promise.resolve(false);
+      return pdfBase64For(v).then(function(pdf){
+        return api('POST', { action: 'email', code: v.code, pdf: pdf }).then(function(){ return 'pdf'; });
+      }).catch(function(err){
+        if (err && err.status === 503) return mailVoucherLink(v).then(function(){ return 'link'; });
+        throw err;
+      });
+    }
+    function mailVoucherLink(v){
       var en = v.lang === 'en';
       var body = en ? [
         'Hello ' + (v.buyerName || '') + ',', '', 'Thank you, your payment has been received. Here is your gift voucher:', '',
@@ -340,6 +373,11 @@
       }).then(function(){ return true; });
     }
 
+    function sentText(mode, email){
+      return mode === 'pdf' ? 'Bon envoyé en PDF (pièce jointe) à ' + email + '.'
+                            : 'Lien du bon envoyé par e-mail à ' + email + " (l'envoi du PDF en pièce jointe n'est pas encore activé).";
+    }
+
     root.addEventListener('click', function(e){
       var f = e.target.closest('[data-f]');
       if (f){ filter = f.getAttribute('data-f'); draw(); return; }
@@ -348,8 +386,9 @@
       var a = b.getAttribute('data-a'), code = b.getAttribute('data-c');
       var v = list.filter(function(x){ return x.code === code; })[0];
       if (a === 'resend'){
-        mailVoucher(v).then(function(sent){ say(sent ? 'E-mail renvoyé à ' + v.buyerEmail + '.' : "Pas d'adresse e-mail pour ce bon : imprimez-le depuis « Voir / imprimer ».", sent); })
-          .catch(function(){ say("L'e-mail n'a pas pu partir. Copiez le lien du bon depuis « Voir / imprimer ».", false); });
+        b.disabled = true;
+        mailVoucher(v).then(function(sent){ b.disabled = false; say(sent ? sentText(sent, v.buyerEmail) : "Pas d'adresse e-mail pour ce bon : imprimez-le depuis « Voir / imprimer ».", !!sent); })
+          .catch(function(){ b.disabled = false; say("L'e-mail n'a pas pu partir. Réessayez, ou imprimez le bon depuis « Voir / imprimer ».", false); });
         return;
       }
       var confirmText = { issue: 'Confirmer la réception du paiement et émettre le bon ' + code + ' ?', redeem: 'Marquer le bon ' + code + ' comme utilisé ?', cancel: 'Annuler le bon ' + code + ' ?', reopen: 'Rétablir le bon ' + code + ' ?' }[a];
@@ -359,7 +398,7 @@
         list = list.map(function(x){ return x.code === code ? j.voucher : x; });
         draw();
         if (a === 'issue') return mailVoucher(j.voucher).then(function(sent){
-          say(sent ? 'Bon émis et envoyé par e-mail à ' + j.voucher.buyerEmail + '.' : 'Bon émis. Aucune adresse e-mail : imprimez-le depuis « Voir / imprimer ».', true);
+          say(sent ? 'Bon émis. ' + sentText(sent, j.voucher.buyerEmail) : 'Bon émis. Aucune adresse e-mail : imprimez-le depuis « Voir / imprimer ».', true);
         }).catch(function(){ say("Bon émis, mais l'e-mail n'a pas pu partir : utilisez « Renvoyer l'e-mail ».", false); });
         say('Bon mis à jour.', true);
       }).catch(function(err){ say('Action impossible (' + err.message + ').', false); b.disabled = false; });
@@ -384,7 +423,7 @@
                     message: byId('gvNewMessage').value, buyerName: byId('gvNewBuyer').value, buyerEmail: byId('gvNewEmail').value })
         .then(function(j){
           list.unshift(j.voucher); draw(); e.target.reset();
-          return mailVoucher(j.voucher).then(function(sent){ say('Bon ' + j.voucher.code + ' créé' + (sent ? ' et envoyé par e-mail.' : ' : imprimez-le depuis « Voir / imprimer ».'), true); });
+          return mailVoucher(j.voucher).then(function(sent){ say('Bon ' + j.voucher.code + ' créé. ' + (sent ? sentText(sent, j.voucher.buyerEmail) : 'Imprimez-le depuis « Voir / imprimer ».'), true); });
         })
         .catch(function(err){ say('Création impossible (' + err.message + ').', false); });
     });

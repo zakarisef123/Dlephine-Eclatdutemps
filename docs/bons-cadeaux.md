@@ -12,11 +12,23 @@
 Sans cette variable, les clientes peuvent déjà commander des bons (Delphine reçoit un e-mail à chaque commande),
 mais l'espace privé affiche « pas encore activé ».
 
+## Envoi du bon en PDF par e-mail (pièce jointe)
+Quand Delphine émet un bon, l'espace privé génère le PDF et la fonction l'envoie à l'acheteur en pièce jointe
+(copie cachée à Eclatdutemps@hotmail.com, réponses adressées à cette même adresse).
+Cet envoi passe par Resend. Pour l'activer (une seule fois) :
+1. Créer un compte gratuit sur https://resend.com (3 000 e-mails / mois gratuits).
+2. Domains > Add domain > `eclatdutemps.com` > « Sign in to Cloudflare » pour ajouter automatiquement les
+   enregistrements DNS (ou les copier à la main dans Cloudflare > DNS). Attendre le statut « Verified ».
+3. API Keys > Create API key (permission « Sending access »), copier la clé `re_...`.
+4. Netlify > Environment variables : ajouter `RESEND_API_KEY` = cette clé (contexte Production, scope Functions), puis redéployer.
+Tant que ce n'est pas fait, l'acheteur reçoit un e-mail avec le lien du bon (PDF téléchargeable depuis la page du bon).
+Adresse d'expédition par défaut : bons-cadeaux@eclatdutemps.com (modifiable avec la variable `MAIL_FROM`).
+
 ## Parcours
 1. La cliente commande sur /bons-cadeaux.html : elle reçoit un e-mail de confirmation, Delphine un e-mail avec le détail.
 2. Delphine encaisse le règlement (espèces ou TWINT).
 3. Dans l'espace privé : « Paiement reçu : émettre et envoyer ». Le bon devient valable 12 mois et la cliente reçoit
-   automatiquement un e-mail avec le lien du bon (téléchargement PDF et impression).
+   automatiquement le bon en PDF en pièce jointe (ou le lien du bon tant que Resend n'est pas activé).
 4. Le jour du soin : « Marquer comme utilisé ».
 5. Bon vendu sur place : formulaire « Créer un bon » en bas de l'espace privé.
 
