@@ -1534,8 +1534,7 @@
   .gv-logo{width:13cqw;height:auto;margin-bottom:1.2cqw;}
   .gv-kicker{font-size:2cqw;letter-spacing:.35em;text-transform:uppercase;color:#a58a63;margin:0 0 1cqw;}
   .gv-service{font-family:var(--serif);font-size:4.4cqw;line-height:1.15;margin:0;color:#362a22;}
-  .gv-amount{font-family:var(--serif);font-size:4cqw;color:#6f4a3c;margin:.8cqw 0 1.6cqw;}
-  .gv-amount span{font-family:var(--sans);font-size:2cqw;letter-spacing:.1em;}
+  .gv-service{margin-bottom:2.4cqw !important;}
   .gv-people p{margin:.2cqw 0;font-size:2.5cqw;color:#362a22;}
   .gv-people span{font-size:1.7cqw;letter-spacing:.18em;text-transform:uppercase;color:#a58a63;margin-right:.8cqw;}
   .gv-message{font-family:var(--serif);font-style:italic;font-size:2.1cqw;color:#5b4b40;margin:1.2cqw 0 0;max-width:80%;white-space:pre-line;}
