@@ -60,11 +60,11 @@ function isAdmin(req) {
   return timingSafeEqual(Buffer.from(given), Buffer.from(expected));
 }
 
-// Ce que voit le bénéficiaire sur la page du bon (jamais les coordonnées de l'acheteur).
+// Ce que voit le bénéficiaire sur la page du bon : ni le prix ni les coordonnées de l'acheteur.
 function publicView(v) {
   const expired = v.status === "issued" && v.validUntil && new Date(v.validUntil) < new Date();
   return {
-    code: v.code, service: v.service, serviceName: v.serviceName, amount: v.amount, currency: "CHF",
+    code: v.code, service: v.service, serviceName: v.serviceName,
     beneficiary: v.beneficiary, sender: v.sender, message: v.message, lang: v.lang,
     status: expired ? "expired" : v.status, issuedAt: v.issuedAt || null, validUntil: v.validUntil || null,
   };
@@ -87,14 +87,14 @@ function voucherEmail(v) {
   const lines = en ? [
     `Hello ${v.buyerName || ""},`, "",
     "Thank you, your payment has been received. Your gift voucher is attached to this email as a PDF, ready to give or to print.", "",
-    `${v.serviceName} - ${v.amount} CHF`, `For: ${v.beneficiary}`, `Voucher number: ${v.code}`, `Valid until: ${fmtDate(v.validUntil, "en")}`, "",
+    `${v.serviceName}`, `For: ${v.beneficiary}`, `Voucher number: ${v.code}`, `Valid until: ${fmtDate(v.validUntil, "en")}`, "",
     `To book, simply call or message ${PHONE} (phone / WhatsApp) or book online at ${SITE}booking.html, quoting the voucher number.`,
     `The voucher can also be viewed online: ${link}`, "",
     "Kind regards,", "", "Delphine Flagner", `WhatsApp: ${PHONE}`,
   ] : [
     `Bonjour ${v.buyerName || ""},`, "",
     "Merci, votre règlement a bien été reçu. Vous trouverez votre bon cadeau en pièce jointe (PDF), prêt à offrir ou à imprimer.", "",
-    `${v.serviceName} - ${v.amount} CHF`, `Bénéficiaire : ${v.beneficiary}`, `Numéro du bon : ${v.code}`, `Valable jusqu'au : ${fmtDate(v.validUntil, "fr")}`, "",
+    `${v.serviceName}`, `Bénéficiaire : ${v.beneficiary}`, `Numéro du bon : ${v.code}`, `Valable jusqu'au : ${fmtDate(v.validUntil, "fr")}`, "",
     `Pour réserver le soin, il suffit d'appeler ou d'écrire au ${PHONE} (téléphone / WhatsApp) ou de réserver en ligne sur ${SITE}reservation.html, en indiquant le numéro du bon.`,
     `Le bon est aussi consultable en ligne : ${link}`, "",
     "Au plaisir de vous accueillir,", "", "Delphine Flagner", `WhatsApp : ${PHONE}`,

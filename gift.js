@@ -80,7 +80,6 @@
           '<img class="gv-logo" src="images/logo-eclat-du-temps.png" alt="Éclat du Temps" crossorigin="anonymous">' +
           '<p class="gv-kicker">' + esc(t.giftVoucher) + '</p>' +
           '<p class="gv-service">' + esc(v.serviceName || '') + '</p>' +
-          '<p class="gv-amount">' + esc(v.amount || '') + ' <span>' + t.chf + '</span></p>' +
           '<div class="gv-people">' +
             '<p><span>' + esc(t.offeredTo) + '</span> ' + esc(v.beneficiary || '…') + '</p>' +
             (v.sender ? '<p><span>' + esc(t.from) + '</span> ' + esc(v.sender) + '</p>' : '') +
@@ -366,13 +365,13 @@
       var en = v.lang === 'en';
       var body = en ? [
         'Hello ' + (v.buyerName || '') + ',', '', 'Thank you, your payment has been received. Here is your gift voucher:', '',
-        v.serviceName + ' - ' + v.amount + ' CHF', 'For: ' + v.beneficiary, 'Voucher number: ' + v.code, 'Valid until: ' + fmtDate(v.validUntil, 'en'), '',
+        v.serviceName, 'For: ' + v.beneficiary, 'Voucher number: ' + v.code, 'Valid until: ' + fmtDate(v.validUntil, 'en'), '',
         'View, download (PDF) or print the voucher: ' + voucherUrl(v.code), '',
         'To book, the recipient can call or message ' + PHONE + ' or book online at ' + SITE + 'booking.html, quoting the voucher number.', '',
         'Kind regards,', '', 'Delphine Flagner', '📱 WhatsApp: ' + PHONE + ' - ' + WHATSAPP_LINK
       ] : [
         'Bonjour ' + (v.buyerName || '') + ',', '', 'Merci, votre règlement a bien été reçu. Voici votre bon cadeau :', '',
-        v.serviceName + ' - ' + v.amount + ' CHF', 'Bénéficiaire : ' + v.beneficiary, 'Numéro du bon : ' + v.code, "Valable jusqu'au : " + fmtDate(v.validUntil, 'fr'), '',
+        v.serviceName, 'Bénéficiaire : ' + v.beneficiary, 'Numéro du bon : ' + v.code, "Valable jusqu'au : " + fmtDate(v.validUntil, 'fr'), '',
         'Voir, télécharger (PDF) ou imprimer le bon : ' + voucherUrl(v.code), '',
         'Pour réserver le soin, il suffit d\'appeler ou d\'écrire au ' + PHONE + ' ou de réserver en ligne sur ' + SITE + 'reservation.html, en indiquant le numéro du bon.', '',
         'Au plaisir de vous accueillir,', '', 'Delphine Flagner', '📱 WhatsApp : ' + PHONE + ' - ' + WHATSAPP_LINK
