@@ -797,6 +797,7 @@
   .form-status.show{display:block;}
   .form-status.ok{background:#e7efe8;color:#3d5c42;}
   .form-status.err{background:#fbeaea;color:#7a2b2b;}
+  .form-status a{color:inherit;font-weight:600;text-decoration:underline;}
 
   /* ---------- Gallery / duo techniques ---------- */
   .duo{background:#fff;}

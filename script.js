@@ -16,7 +16,7 @@ var I18N = {
     sending: 'Envoi en cours…',
     submitDefault: 'Confirmer ma réservation',
     successMsg: "Votre rendez-vous est enregistré. Un e-mail de confirmation vient de vous être envoyé.",
-    errorMsg: "Une erreur est survenue lors de l'envoi. Vous pouvez aussi nous contacter directement au +41 78 265 49 25 ou par email.",
+    errorMsg: "Votre demande n'a pas pu être envoyée. Pour réserver ce créneau, appelez ou écrivez à Delphine :",
     takenMsg: "Désolé, ce créneau vient d'être réservé par une autre personne. Merci d'en choisir un autre.",
     thanksRecap: 'Votre rendez-vous est confirmé : '
   },
@@ -36,7 +36,7 @@ var I18N = {
     sending: 'Sending…',
     submitDefault: 'Confirm my booking',
     successMsg: "Your appointment is booked. A confirmation email has just been sent to you.",
-    errorMsg: 'Something went wrong while sending. You can also reach us directly at +41 78 265 49 25 or by email.',
+    errorMsg: "Your request could not be sent. To book this slot, please call or message Delphine:",
     takenMsg: 'Sorry, this time slot has just been booked by someone else. Please choose another one.',
     thanksRecap: 'Your appointment is confirmed: '
   }
@@ -676,6 +676,24 @@ document.addEventListener('click', function(e){
     }).catch(function(){});
   }
 
+  // Message d'erreur avec le téléphone et WhatsApp cliquables, pour ne perdre aucune demande.
+  function showErrorWithContact(){
+    var tel = WHATSAPP_NUMBER.replace(/\s/g, '');
+    formStatus.textContent = '';
+    formStatus.appendChild(document.createTextNode(I18N.errorMsg + ' '));
+    var call = document.createElement('a');
+    call.href = 'tel:' + tel;
+    call.textContent = WHATSAPP_NUMBER;
+    var wa = document.createElement('a');
+    wa.href = WHATSAPP_LINK;
+    wa.target = '_blank';
+    wa.rel = 'noopener';
+    wa.textContent = 'WhatsApp';
+    formStatus.appendChild(call);
+    formStatus.appendChild(document.createTextNode(' · '));
+    formStatus.appendChild(wa);
+  }
+
   bookingForm.addEventListener('submit', function(e){
     e.preventDefault();
     if (!selectedDay || !selectedTime || !selectedService){
@@ -734,6 +752,11 @@ document.addEventListener('click', function(e){
       });
     }).then(function(res){
       if (!res.ok) throw new Error('network');
+      // FormSubmit peut répondre 200 avec {"success":"false"} (adresse non activée, anti-spam…) :
+      // dans ce cas l'email n'est PAS parti, on le traite comme une erreur.
+      return res.json().catch(function(){ return {}; });
+    }).then(function(data){
+      if (!data || String(data.success) !== 'true') throw new Error('formsubmit');
       // Conversion Google Ads « RDV - Réservation en ligne » : comptée sur la page Merci,
       // uniquement quand on y arrive juste après un envoi réussi (pas en visite directe).
       var thanksUrl = LANG === 'en' ? 'thank-you.html' : 'merci.html';
@@ -783,7 +806,7 @@ document.addEventListener('click', function(e){
       }
       // L'email n'est pas parti : on libère le créneau pour que le client puisse réessayer.
       releaseSlot(bookedKey, bookedTime, reservation.token);
-      formStatus.textContent = I18N.errorMsg;
+      showErrorWithContact();
     }).finally(function(){
       submitBtn.disabled = false;
       submitBtn.textContent = I18N.submitDefault;
