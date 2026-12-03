@@ -43,6 +43,20 @@
     security_storage: 'granted',
     wait_for_update: 500
   });
+  /* Choix déjà fait lors d'une visite précédente : on le réapplique tout de suite,
+     AVANT la balise Google, pour que les conversions (page Merci, clics) partent
+     avec le bon consentement et restent rattachées au clic sur l'annonce. */
+  try {
+    var edtConsent = JSON.parse(localStorage.getItem('edt_consent_v1') || 'null');
+    if (edtConsent) {
+      var edtAds = edtConsent.marketing ? 'granted' : 'denied';
+      gtag('consent', 'update', {
+        analytics_storage: edtConsent.analytics ? 'granted' : 'denied',
+        ad_storage: edtAds, ad_user_data: edtAds, ad_personalization: edtAds,
+        personalization_storage: edtAds
+      });
+    }
+  } catch (e) {}
 </script>
 <!-- Google Tag Manager (GTM-KDSX3LGR) : chargé après le Consent Mode v2 ci-dessus.
      Les conversions Google Ads restent envoyées par gtag (script.js) : ne pas
@@ -493,7 +507,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </div>
 
-<script src="script.js?v=8"></script>
+<script src="script.js?v=9"></script>
 
 </body>
 </html>
