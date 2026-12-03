@@ -760,6 +760,12 @@ document.addEventListener('click', function(e){
       // Conversion Google Ads « RDV - Réservation en ligne » : comptée sur la page Merci,
       // uniquement quand on y arrive juste après un envoi réussi (pas en visite directe).
       var thanksUrl = LANG === 'en' ? 'thank-you.html' : 'merci.html';
+      // Garde gclid / gbraid / wbraid dans l'adresse : sans cookies (consentement refusé),
+      // c'est ce qui permet à Google de rattacher la réservation au clic sur l'annonce.
+      var adParams = (window.location.search || '').slice(1).split('&').filter(function(p){
+        return /^(gclid|gbraid|wbraid|gad_source|gad_campaignid)=/.test(p);
+      });
+      if (adParams.length) thanksUrl += '?' + adParams.join('&');
       var pending = {
         id: 'rdv-' + bookedKey + '-' + bookedTime,
         recap: svcText.name + ', ' + longDate(bookedDay) + I18N.recapAt + bookedTime,
