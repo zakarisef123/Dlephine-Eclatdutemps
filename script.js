@@ -642,6 +642,9 @@ document.addEventListener('click', function(e){
       .then(function(data){
         if (!data || !data.booked) return;
         serverBooked = data.booked;
+        // Le serveur fait foi : un créneau libéré (annulation) se débloque aussi sur l'appareil
+        // de la personne qui l'avait réservé.
+        try { localStorage.removeItem(STORAGE_KEY); } catch(e){}
         if (selectedDay && selectedTime && bookedFor(dateKey(selectedDay)).indexOf(selectedTime) !== -1){
           selectedTime = null;
         }
