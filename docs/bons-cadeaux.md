@@ -41,3 +41,11 @@ Adresse d'expédition par défaut : bons-cadeaux@eclatdutemps.com (modifiable av
 ## Paiement en ligne (plus tard)
 Pour encaisser en ligne (carte et TWINT) : créer un compte Stripe, puis brancher Stripe Checkout sur la commande
 (la fonction `vouchers.mjs` passerait le bon en « émis » à la réception du paiement). À faire seulement une fois le compte créé.
+
+## E-mail de confirmation des rendez-vous
+Quand une cliente réserve un créneau sur le site, elle reçoit automatiquement un e-mail
+« Votre rendez-vous est confirmé » (soin, date, heure, paiement cash/TWINT, WhatsApp) avec le rendez-vous
+en pièce jointe (.ics) à ajouter à son agenda. Les réponses à cet e-mail arrivent sur Eclatdutemps@hotmail.com.
+Envoi par Resend avec la même variable `RESEND_API_KEY` que les bons cadeaux, depuis rendez-vous@eclatdutemps.com
+(modifiable avec la variable `BOOKING_MAIL_FROM`). Tant que `RESEND_API_KEY` n'est pas configurée, c'est la réponse
+automatique de FormSubmit (texte simple) qui est envoyée à la place. Code : `netlify/functions/slots.mjs`.
