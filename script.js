@@ -676,6 +676,17 @@ document.addEventListener('click', function(e){
     }).catch(function(){});
   }
 
+  // Demande l'envoi de l'e-mail de confirmation (Resend). Ne bloque jamais la réservation :
+  // la demande est déjà partie chez Delphine, un échec ici est simplement ignoré.
+  function sendConfirmation(key, time, token, name, email, serviceId){
+    return fetch(SLOTS_API, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'confirm', date: key, time: time, token: token,
+                             name: name, email: email, service: serviceId, lang: LANG })
+    }).catch(function(){});
+  }
+
   // Message d'erreur avec le téléphone et WhatsApp cliquables, pour ne perdre aucune demande.
   function showErrorWithContact(){
     var tel = WHATSAPP_NUMBER.replace(/\s/g, '');
@@ -718,8 +729,8 @@ document.addEventListener('click', function(e){
     if (subjectInput) subjectInput.value = defaultSubject;
     var bookedDay = selectedDay;
     var bookedTime = selectedTime;
-    payload.append('_autoresponse', confirmationEmail(
-      document.getElementById('bkName').value.trim(), bookedService, bookedDay, bookedTime));
+    var clientEmail = document.getElementById('bkEmail').value.trim();
+    var clientFirstName = document.getElementById('bkName').value.trim();
     var bookedKey = dateKey(bookedDay);
     var reservation = {};
 
@@ -745,6 +756,11 @@ document.addEventListener('click', function(e){
         err.taken = true;
         throw err;
       }
+      // E-mail de confirmation à la cliente : envoyé par notre fonction (Resend) quand elle est
+      // configurée ; sinon (ou service injoignable), réponse automatique de FormSubmit en secours.
+      if (!r.token || !r.mail){
+        payload.append('_autoresponse', confirmationEmail(clientFirstName, bookedService, bookedDay, bookedTime));
+      }
       return fetch(FORM_ENDPOINT, {
         method: 'POST',
         headers: { 'Accept': 'application/json' },
@@ -757,6 +773,10 @@ document.addEventListener('click', function(e){
       return res.json().catch(function(){ return {}; });
     }).then(function(data){
       if (!data || String(data.success) !== 'true') throw new Error('formsubmit');
+      if (reservation.token && reservation.mail){
+        return sendConfirmation(bookedKey, bookedTime, reservation.token, clientFirstName, clientEmail, bookedService.id);
+      }
+    }).then(function(){
       // Conversion Google Ads « RDV - Réservation en ligne » : comptée sur la page Merci,
       // uniquement quand on y arrive juste après un envoi réussi (pas en visite directe).
       var thanksUrl = LANG === 'en' ? 'thank-you.html' : 'merci.html';
