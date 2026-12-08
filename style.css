@@ -1185,6 +1185,10 @@
   .blog-article li{margin-bottom:9px;}
   .blog-article strong{color:var(--ink);}
   .blog-article a{color:var(--wine);text-decoration:underline;text-underline-offset:2px;}
+  /* Les boutons d'un article gardent leurs couleurs (sinon texte bordeaux sur fond bordeaux, invisible). */
+  .blog-article a.btn{text-decoration:none;}
+  .blog-article a.btn-primary,.blog-article a.btn-primary:hover{color:#fff;}
+  .blog-article a.btn-ghost:hover{color:#fff;}
   .blog-article .article-photo{border-radius:16px;overflow:hidden;margin:8px 0 40px;box-shadow:var(--shadow);}
   .blog-article .article-photo img{width:100%;height:340px;object-fit:cover;display:block;}
   .blog-article blockquote{
@@ -1439,6 +1443,13 @@
   .kb-values li{font-size:.92rem;color:var(--ink);padding-left:18px;position:relative;}
   .kb-values li:before{content:"";position:absolute;left:0;top:.65em;width:8px;height:1px;background:var(--gold);}
 
+  /* Formation de Delphine (pages Kobido et Philosophie) */
+  .kb-credentials,.credentials ul{list-style:none;margin:20px 0 4px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;gap:8px;}
+  .kb-credentials li,.credentials li{font-size:.95rem;color:var(--ink);line-height:1.5;display:grid;grid-template-columns:56px 1fr;}
+  .kb-credentials strong,.credentials strong{font-family:var(--serif);color:var(--gold);font-weight:600;}
+  .credentials{margin:26px 0 6px;}
+  .credentials ul{margin-top:10px;}
+
   /* ---------- Avis ---------- */
   .kb-reviews{text-align:center;max-width:620px;margin:0 auto;}
   .kb-reviews .kb-btn-row{justify-content:center;margin-top:26px;}
@@ -1579,3 +1590,8 @@
   .gv-card.gv-export:before{display:none;}
   .gv-card.gv-export .gv-inner{outline:none;box-shadow:inset 0 0 0 5px #fbf8f2,inset 0 0 0 6px #e3d3b8;}
   .gv-row.is-focus{border-color:var(--wine);box-shadow:0 0 0 2px var(--wine);}
+
+/* Téléphone : un bouton au texte long passe à la ligne au lieu de sortir de l'écran. */
+@media (max-width:600px){
+  .btn{white-space:normal;max-width:100%;justify-content:center;text-align:center;line-height:1.35;}
+}
