@@ -80,7 +80,8 @@ var ADS_CONVERSIONS = {
   calendarOpen: { label: 'BZTaCOu8k8AdEN2BkP9E' },             // RDV - Ouverture du calendrier (secondaire)
   phoneClick:   { label: 'GZpmCO68k8AdEN2BkP9E', value: 139 }, // Appel - Clic sur le numéro (principale)
   emailClick:   { label: 'Xh8FCOm9k8AdEN2BkP9E' },             // Contact - Clic e-mail (secondaire)
-  mapsClick:    { label: 'FcKLCOy9k8AdEN2BkP9E' }              // Itinéraire - Clic Google Maps (secondaire)
+  mapsClick:    { label: 'FcKLCOy9k8AdEN2BkP9E' },             // Itinéraire - Clic Google Maps (secondaire)
+  whatsappClick:{ label: 'EfZfCMbQg8odEN2BkP9E' }              // Contact - Clic WhatsApp (site) (secondaire)
 };
 
 function trackConversion(name, extra){
@@ -130,7 +131,7 @@ var PENDING_BOOKING_KEY = 'edt_pending_booking';
   trackConversion('booking', extra);
 })();
 
-// Clics sur téléphone, e-mail et Google Maps : un seul écouteur pour tous les liens du site.
+// Clics sur téléphone, e-mail, Google Maps et WhatsApp : un seul écouteur pour tous les liens du site.
 document.addEventListener('click', function(e){
   var a = e.target.closest ? e.target.closest('a[href]') : null;
   if (!a) return;
@@ -138,6 +139,7 @@ document.addEventListener('click', function(e){
   if (href.indexOf('tel:') === 0) trackConversion('phoneClick');
   else if (href.indexOf('mailto:') === 0 || href.indexOf('/cdn-cgi/l/email-protection') !== -1) trackConversion('emailClick');
   else if (/google\.[a-z.]+\/maps|maps\.app\.goo\.gl|goo\.gl\/maps/.test(href)) trackConversion('mapsClick');
+  else if (/(^|\/\/)(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)\//.test(href)) trackConversion('whatsappClick');
 }, true);
 
 /* ---------- Gestion du consentement RGPD (bandeau + Google Consent Mode v2) ---------- */
