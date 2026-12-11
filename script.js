@@ -81,12 +81,16 @@ var ADS_CONVERSIONS = {
   phoneClick:   { label: 'GZpmCO68k8AdEN2BkP9E', value: 139 }, // Appel - Clic sur le numéro (principale)
   emailClick:   { label: 'Xh8FCOm9k8AdEN2BkP9E' },             // Contact - Clic e-mail (secondaire)
   mapsClick:    { label: 'FcKLCOy9k8AdEN2BkP9E' },             // Itinéraire - Clic Google Maps (secondaire)
-  whatsappClick:{ label: 'EfZfCMbQg8odEN2BkP9E' }              // Contact - Clic WhatsApp (site) (secondaire)
+  whatsappClick:{ label: 'EfZfCMbQg8odEN2BkP9E' },             // Contact - Clic WhatsApp (site) (secondaire)
+  // Bon cadeau - Commande en ligne (principale). Valeur = prix du bon, envoyée par gift.js.
+  // /!\ Coller ici le libellé (label) de l'action de conversion créée dans Google Ads :
+  // tant qu'il est vide, aucune commande de bon cadeau n'est comptée dans Ads.
+  giftVoucher:  { label: '' }
 };
 
 function trackConversion(name, extra){
   var c = ADS_CONVERSIONS[name];
-  if (!c || typeof window.gtag !== 'function') return;
+  if (!c || !c.label || typeof window.gtag !== 'function') return;
   var params = { send_to: ADS_ID + '/' + c.label };
   if (c.value){ params.value = c.value; params.currency = 'CHF'; }
   if (extra){ for (var k in extra){ if (Object.prototype.hasOwnProperty.call(extra, k)) params[k] = extra[k]; } }

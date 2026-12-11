@@ -206,6 +206,11 @@
           byId('giftDone').hidden = false;
           byId('giftDoneCode').textContent = res.code;
           byId('giftDone').scrollIntoView({ behavior: 'smooth', block: 'center' });
+          // Conversion Google Ads « Bon cadeau - Commande en ligne » (script.js) : valeur = prix du bon,
+          // numéro du bon en identifiant de transaction (pas de double comptage), e-mail/téléphone
+          // pour les conversions améliorées (seulement si les cookies marketing sont acceptés).
+          if (typeof window.setEnhancedConversionData === 'function') window.setEnhancedConversionData(data.buyerEmail, data.buyerPhone);
+          if (typeof window.trackConversion === 'function') window.trackConversion('giftVoucher', { value: selected.amount, currency: 'CHF', transaction_id: res.code });
           if (typeof window.gtag === 'function') window.gtag('event', 'gift_voucher_request', { value: selected.amount, currency: 'CHF' });
         })
         .catch(function(){
