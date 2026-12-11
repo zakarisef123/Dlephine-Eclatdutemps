@@ -88,15 +88,17 @@ function voucherEmail(v) {
     `Hello ${v.buyerName || ""},`, "",
     "Thank you, your payment has been received. Your gift voucher is attached to this email as a PDF, ready to give or to print.", "",
     `${v.serviceName}`, `For: ${v.beneficiary}`, `Voucher number: ${v.code}`, `Valid until: ${fmtDate(v.validUntil, "en")}`, "",
-    `To book, simply call or message ${PHONE} (phone / WhatsApp) or book online at ${SITE}booking.html, quoting the voucher number.`,
-    `The voucher can also be viewed online: ${link}`, "",
+    `Download the voucher (PDF): ${link}&download=1`,
+    `View or print it online: ${link}`, "",
+    `To arrange the appointment, call Delphine on ${PHONE} (phone / WhatsApp), quoting the voucher number.`, "",
     "Kind regards,", "", "Delphine Flagner", `WhatsApp: ${PHONE}`,
   ] : [
     `Bonjour ${v.buyerName || ""},`, "",
     "Merci, votre règlement a bien été reçu. Vous trouverez votre bon cadeau en pièce jointe (PDF), prêt à offrir ou à imprimer.", "",
     `${v.serviceName}`, `Bénéficiaire : ${v.beneficiary}`, `Numéro du bon : ${v.code}`, `Valable jusqu'au : ${fmtDate(v.validUntil, "fr")}`, "",
-    `Pour réserver le soin, il suffit d'appeler ou d'écrire au ${PHONE} (téléphone / WhatsApp) ou de réserver en ligne sur ${SITE}reservation.html, en indiquant le numéro du bon.`,
-    `Le bon est aussi consultable en ligne : ${link}`, "",
+    `Télécharger le bon (PDF) : ${link}&download=1`,
+    `Voir ou imprimer le bon en ligne : ${link}`, "",
+    `Pour convenir du rendez-vous, appelez Delphine au ${PHONE} (téléphone / WhatsApp) en indiquant le numéro du bon.`, "",
     "Au plaisir de vous accueillir,", "", "Delphine Flagner", `WhatsApp : ${PHONE}`,
   ];
   const html = `<div style="font-family:Georgia,serif;background:#fbf8f2;padding:32px 20px;color:#362a22;">
@@ -104,6 +106,8 @@ function voucherEmail(v) {
     <p style="text-align:center;margin:0 0 6px;font-size:12px;letter-spacing:4px;text-transform:uppercase;color:#a58a63;font-family:Arial,sans-serif;">${en ? "Gift voucher" : "Bon cadeau"}</p>
     <p style="text-align:center;margin:0 0 24px;font-size:22px;">Éclat du Temps</p>
     ${lines.map((l) => (l ? `<p style="margin:0 0 10px;font-size:15px;line-height:1.6;font-family:Arial,sans-serif;">${htmlEsc(l)}</p>` : "")).join("")}
+    <p style="text-align:center;margin:26px 0 12px;"><a href="${link}&download=1" style="display:inline-block;background:#6f4a3c;color:#ffffff;text-decoration:none;padding:14px 26px;font-family:Arial,sans-serif;font-size:15px;">${en ? "Download the gift voucher (PDF)" : "Télécharger le bon cadeau (PDF)"}</a></p>
+    <p style="text-align:center;margin:0;font-size:15px;font-family:Arial,sans-serif;">${en ? "To arrange the appointment, call Delphine:" : "Pour convenir du rendez-vous, appelez Delphine :"} <a href="tel:+41782654925" style="color:#6f4a3c;font-weight:bold;">${PHONE}</a></p>
   </div></div>`;
   return {
     subject: en ? `Your Éclat du Temps gift voucher - ${v.serviceName}` : `Votre bon cadeau Éclat du Temps - ${v.serviceName}`,
@@ -144,6 +148,8 @@ function buildVoucher(body, { issued }) {
       beneficiary, sender: clean(body.sender, 80), message: cleanMessage(body.message, 400),
       buyerName: clean(body.buyerName, 80), buyerEmail: clean(body.buyerEmail, 120).toLowerCase(),
       buyerPhone: clean(body.buyerPhone, 40),
+      // Clic Google Ads d'origine (gclid / gbraid / wbraid) : permet d'importer la vente dans Ads.
+      adClick: clean(body.adClick, 300) || null,
       status: issued ? "issued" : "pending", createdAt: now,
       issuedAt: issued ? now : null, validUntil: issued ? addMonths(now, VALIDITY_MONTHS) : null,
       redeemedAt: null, history: [{ at: now, event: issued ? "created_issued" : "requested" }],

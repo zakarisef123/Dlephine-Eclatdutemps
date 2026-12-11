@@ -117,6 +117,22 @@ function setEnhancedConversionData(email, phone){
   if (data.email || data.phone_number) gtag('set', 'user_data', data);
 }
 
+// Clic sur une annonce Google Ads : on garde gclid / gbraid / wbraid 90 jours, pour pouvoir
+// rattacher une commande (bon cadeau) passée plus tard sur une autre page à ce clic.
+var AD_CLICK_KEY = 'edt_ad_click';
+(function(){
+  var q = (window.location.search || '').slice(1).split('&').filter(function(p){ return /^(gclid|gbraid|wbraid)=/.test(p); });
+  if (!q.length) return;
+  try{ localStorage.setItem(AD_CLICK_KEY, JSON.stringify({ params: q.join('&'), ts: Date.now() })); }catch(e){}
+})();
+function getAdClick(){
+  try{
+    var c = JSON.parse(localStorage.getItem(AD_CLICK_KEY) || 'null');
+    if (c && Date.now() - c.ts < 90 * 864e5) return c.params + '&at=' + new Date(c.ts).toISOString();
+  }catch(e){}
+  return '';
+}
+
 // Page Merci (merci.html / thank-you.html) : compte la réservation une seule fois.
 var PENDING_BOOKING_KEY = 'edt_pending_booking';
 (function(){

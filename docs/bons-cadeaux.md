@@ -58,3 +58,11 @@ Le libellé (label) de cette action est à renseigner dans `ADS_CONVERSIONS.gift
 tant qu'il est vide, les commandes de bons cadeaux ne remontent pas dans Google Ads.
 Avant décembre 2026, seule une commande de rendez-vous était suivie : les bons cadeaux n'envoyaient
 qu'un événement « gift_voucher_request » qui n'est rattaché à aucune action de conversion Ads.
+Le clic Ads d'origine (gclid / gbraid / wbraid, gardé 90 jours dans le navigateur) est enregistré avec la commande
+et figure dans l'e-mail reçu par Delphine (ligne « Clic Google Ads ») : en cas de besoin, la vente peut être
+importée à la main dans Google Ads (Conversions > Importations) avec ce gclid.
+
+## Bon émis : téléchargement et prise de rendez-vous
+L'e-mail envoyé à l'acheteur contient un bouton « Télécharger le bon cadeau (PDF) » (lien `bon-cadeau.html?code=…&download=1`
+qui lance le téléchargement) en plus de la pièce jointe. Le bon et l'e-mail indiquent :
+« Pour convenir du rendez-vous, appelez Delphine au +41 78 265 49 25 (téléphone / WhatsApp) ».

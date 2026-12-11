@@ -1553,7 +1553,8 @@
   .gv-meta{display:flex;gap:4cqw;margin-top:2.2cqw;padding-top:1.4cqw;border-top:1px solid #e3d3b8;}
   .gv-meta p{margin:0;font-size:1.75cqw;color:#3b2f27;}
   .gv-meta span{display:block;font-size:1.35cqw;letter-spacing:.16em;text-transform:uppercase;color:#a58a63;margin-bottom:.3cqw;}
-  .gv-book{font-size:1.5cqw;color:#776f68;margin:1.8cqw 0 0;letter-spacing:.03em;}
+  .gv-book strong{color:#362a22;font-weight:700;white-space:nowrap;}
+  .gv-book{font-size:1.9cqw;color:#4a3f37;margin:1.8cqw 0 0;letter-spacing:.03em;}
   .gv-stamp{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-12deg);margin:0;padding:8px 22px;border:2px solid #6f4a3c;color:#6f4a3c;background:rgba(251,248,242,.85);font-size:.9rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;}
   .gv-error{text-align:center;color:var(--ink-soft);}
   .voucher-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:30px 0 0;}
