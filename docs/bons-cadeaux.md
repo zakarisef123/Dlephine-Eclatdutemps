@@ -49,3 +49,20 @@ en pièce jointe (.ics) à ajouter à son agenda. Les réponses à cet e-mail ar
 Envoi par Resend avec la même variable `RESEND_API_KEY` que les bons cadeaux, depuis rendez-vous@eclatdutemps.com
 (modifiable avec la variable `BOOKING_MAIL_FROM`). Tant que `RESEND_API_KEY` n'est pas configurée, c'est la réponse
 automatique de FormSubmit (texte simple) qui est envoyée à la place. Code : `netlify/functions/slots.mjs`.
+
+## Suivi Google Ads des commandes de bons cadeaux
+Chaque commande envoyée depuis /bons-cadeaux.html ou /gift-vouchers.html déclenche la conversion
+« Bon cadeau - Commande en ligne » (valeur = prix du bon, n° du bon en identifiant de transaction,
+e-mail et téléphone pour les conversions améliorées si les cookies marketing sont acceptés).
+Le libellé (label) de cette action est à renseigner dans `ADS_CONVERSIONS.giftVoucher` (script.js) :
+tant qu'il est vide, les commandes de bons cadeaux ne remontent pas dans Google Ads.
+Avant décembre 2026, seule une commande de rendez-vous était suivie : les bons cadeaux n'envoyaient
+qu'un événement « gift_voucher_request » qui n'est rattaché à aucune action de conversion Ads.
+Le clic Ads d'origine (gclid / gbraid / wbraid, gardé 90 jours dans le navigateur) est enregistré avec la commande
+et figure dans l'e-mail reçu par Delphine (ligne « Clic Google Ads ») : en cas de besoin, la vente peut être
+importée à la main dans Google Ads (Conversions > Importations) avec ce gclid.
+
+## Bon émis : téléchargement et prise de rendez-vous
+L'e-mail envoyé à l'acheteur contient un bouton « Télécharger le bon cadeau (PDF) » (lien `bon-cadeau.html?code=…&download=1`
+qui lance le téléchargement) en plus de la pièce jointe. Le bon et l'e-mail indiquent :
+« Pour convenir du rendez-vous, appelez Delphine au +41 78 265 49 25 (téléphone / WhatsApp) ».

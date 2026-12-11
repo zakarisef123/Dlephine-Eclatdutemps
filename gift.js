@@ -26,7 +26,7 @@
     fr: {
       giftVoucher: 'Bon cadeau', offeredTo: 'Offert à', from: 'De la part de', number: 'N°', issued: 'Émis le',
       validUntil: "Valable jusqu'au", atIssue: "à l'émission", validity: VALIDITY_MONTHS + ' mois après émission',
-      bookLine: 'Réservation : eclatdutemps.com · ' + PHONE + ' (téléphone / WhatsApp) · Genève, Eaux-Vives',
+      bookLine: 'Pour convenir du rendez-vous, appelez Delphine au ' + PHONE + ' (téléphone / WhatsApp) · Genève, Eaux-Vives',
       pending: 'En attente de validation', redeemed: 'Bon utilisé', cancelled: 'Bon annulé', expired: 'Bon expiré',
       sending: 'Envoi en cours…', send: 'Commander ce bon cadeau', chooseFirst: 'Choisissez un soin.',
       error: "Une erreur est survenue. Vous pouvez aussi commander votre bon par téléphone ou WhatsApp au " + PHONE + '.',
@@ -36,7 +36,7 @@
     en: {
       giftVoucher: 'Gift voucher', offeredTo: 'For', from: 'From', number: 'No.', issued: 'Issued on',
       validUntil: 'Valid until', atIssue: 'on issue', validity: VALIDITY_MONTHS + ' months after issue',
-      bookLine: 'Booking: eclatdutemps.com · ' + PHONE + ' (phone / WhatsApp) · Geneva, Eaux-Vives',
+      bookLine: 'To arrange your appointment, call Delphine on ' + PHONE + ' (phone / WhatsApp) · Geneva, Eaux-Vives',
       pending: 'Awaiting validation', redeemed: 'Voucher used', cancelled: 'Voucher cancelled', expired: 'Voucher expired',
       sending: 'Sending…', send: 'Order this gift voucher', chooseFirst: 'Please choose a treatment.',
       error: 'Something went wrong. You can also order your voucher by phone or WhatsApp on ' + PHONE + '.',
@@ -71,8 +71,8 @@
   /* ---------- Visuel du bon (partagé : aperçu, page du bon, espace privé) ---------- */
   function voucherHTML(v){
     var L = v.lang === 'en' ? 'en' : (v.lang === 'fr' ? 'fr' : LANG);
-    var t = L === LANG ? T : (L === 'en' ? { giftVoucher: 'Gift voucher', offeredTo: 'For', from: 'From', number: 'No.', issued: 'Issued on', validUntil: 'Valid until', atIssue: 'on issue', bookLine: 'Booking: eclatdutemps.com · ' + PHONE + ' (phone / WhatsApp) · Geneva, Eaux-Vives', chf: 'CHF' }
-                                         : { giftVoucher: 'Bon cadeau', offeredTo: 'Offert à', from: 'De la part de', number: 'N°', issued: 'Émis le', validUntil: "Valable jusqu'au", atIssue: "à l'émission", bookLine: 'Réservation : eclatdutemps.com · ' + PHONE + ' (téléphone / WhatsApp) · Genève, Eaux-Vives', chf: 'CHF' });
+    var t = L === LANG ? T : (L === 'en' ? { giftVoucher: 'Gift voucher', offeredTo: 'For', from: 'From', number: 'No.', issued: 'Issued on', validUntil: 'Valid until', atIssue: 'on issue', bookLine: 'To arrange your appointment, call Delphine on ' + PHONE + ' (phone / WhatsApp) · Geneva, Eaux-Vives', chf: 'CHF' }
+                                         : { giftVoucher: 'Bon cadeau', offeredTo: 'Offert à', from: 'De la part de', number: 'N°', issued: 'Émis le', validUntil: "Valable jusqu'au", atIssue: "à l'émission", bookLine: 'Pour convenir du rendez-vous, appelez Delphine au ' + PHONE + ' (téléphone / WhatsApp) · Genève, Eaux-Vives', chf: 'CHF' });
     var stamp = { pending: T.pending, redeemed: T.redeemed, cancelled: T.cancelled, expired: T.expired }[v.status];
     return '' +
       '<div class="gv-card' + (stamp ? ' has-stamp' : '') + '">' +
@@ -90,7 +90,7 @@
             '<p><span>' + esc(t.issued) + '</span>' + (v.issuedAt ? fmtDate(v.issuedAt, L) : esc(t.atIssue)) + '</p>' +
             '<p><span>' + esc(t.validUntil) + '</span>' + (v.validUntil ? fmtDate(v.validUntil, L) : esc(t.atIssue)) + '</p>' +
           '</div>' +
-          '<p class="gv-book">' + esc(t.bookLine) + '</p>' +
+          '<p class="gv-book">' + esc(t.bookLine).replace(esc(PHONE), '<strong>' + esc(PHONE) + '</strong>').replace(' · ', '<br>') + '</p>' +
         '</div>' +
         (stamp ? '<p class="gv-stamp">' + esc(stamp) + '</p>' : '') +
       '</div>';
@@ -168,7 +168,8 @@
         action: 'request', lang: LANG, service: selected.id,
         beneficiary: byId('gfBeneficiary').value.trim(), sender: byId('gfSender').value.trim(), message: msg.value.trim(),
         buyerName: byId('gfBuyerName').value.trim(), buyerEmail: byId('gfBuyerEmail').value.trim(),
-        buyerPhone: byId('gfBuyerPhone').value.trim(), website: byId('gfWebsite').value
+        buyerPhone: byId('gfBuyerPhone').value.trim(), website: byId('gfWebsite').value,
+        adClick: typeof window.getAdClick === 'function' ? window.getAdClick() : ''
       };
       fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
         .then(function(r){ return r.json().then(function(j){ if (!r.ok) throw new Error(j.error || 'api'); return j; }); })
@@ -196,6 +197,7 @@
             'Bon cadeau': name, 'Bénéficiaire': data.beneficiary,
             'Expéditeur': data.sender || '-', 'Message': data.message || '-',
             'Acheteur': data.buyerName, email: data.buyerEmail, 'Téléphone': data.buyerPhone,
+            'Clic Google Ads': data.adClick || '-',
             'Étape suivante': "Encaisser le règlement (espèces ou TWINT), puis ouvrir le lien « Valider le paiement » ci-dessus et cliquer sur « Paiement reçu : émettre et envoyer ».",
             _replyto: data.buyerEmail, _autoresponse: reply.join('\n')
           }).catch(function(){ /* le bon est enregistré même si l'e-mail échoue : Delphine le voit dans son espace */ })
@@ -206,6 +208,11 @@
           byId('giftDone').hidden = false;
           byId('giftDoneCode').textContent = res.code;
           byId('giftDone').scrollIntoView({ behavior: 'smooth', block: 'center' });
+          // Conversion Google Ads « Bon cadeau - Commande en ligne » (script.js) : valeur = prix du bon,
+          // numéro du bon en identifiant de transaction (pas de double comptage), e-mail/téléphone
+          // pour les conversions améliorées (seulement si les cookies marketing sont acceptés).
+          if (typeof window.setEnhancedConversionData === 'function') window.setEnhancedConversionData(data.buyerEmail, data.buyerPhone);
+          if (typeof window.trackConversion === 'function') window.trackConversion('giftVoucher', { value: selected.amount, currency: 'CHF', transaction_id: res.code });
           if (typeof window.gtag === 'function') window.gtag('event', 'gift_voucher_request', { value: selected.amount, currency: 'CHF' });
         })
         .catch(function(){
@@ -282,6 +289,12 @@
           : 'Ce bon sera valable dès réception du règlement par Éclat du Temps.';
         byId('voucherPdf').addEventListener('click', function(){ downloadPdf(holder.querySelector('.gv-card'), v.code, this); });
         byId('voucherPrint').addEventListener('click', function(){ window.print(); });
+        // Lien « Télécharger le bon » de l'e-mail (…&download=1) : le PDF se télécharge tout seul.
+        if (v.status === 'issued' && new URLSearchParams(location.search).get('download') === '1'){
+          var img = holder.querySelector('.gv-logo');
+          var go = function(){ downloadPdf(holder.querySelector('.gv-card'), v.code, byId('voucherPdf')); };
+          if (img && !img.complete){ img.addEventListener('load', go); img.addEventListener('error', go); } else go();
+        }
       })
       .catch(function(){ holder.innerHTML = '<p class="gv-error">' + esc(T.notFound) + '</p>'; });
   })();
@@ -366,14 +379,16 @@
       var body = en ? [
         'Hello ' + (v.buyerName || '') + ',', '', 'Thank you, your payment has been received. Here is your gift voucher:', '',
         v.serviceName, 'For: ' + v.beneficiary, 'Voucher number: ' + v.code, 'Valid until: ' + fmtDate(v.validUntil, 'en'), '',
-        'View, download (PDF) or print the voucher: ' + voucherUrl(v.code), '',
-        'To book, the recipient can call or message ' + PHONE + ' or book online at ' + SITE + 'booking.html, quoting the voucher number.', '',
+        'Download the voucher (PDF): ' + voucherUrl(v.code) + '&download=1',
+        'View or print the voucher online: ' + voucherUrl(v.code), '',
+        'To arrange the appointment, call Delphine on ' + PHONE + ' (phone / WhatsApp), quoting the voucher number.', '',
         'Kind regards,', '', 'Delphine Flagner', '📱 WhatsApp: ' + PHONE + ' - ' + WHATSAPP_LINK
       ] : [
         'Bonjour ' + (v.buyerName || '') + ',', '', 'Merci, votre règlement a bien été reçu. Voici votre bon cadeau :', '',
         v.serviceName, 'Bénéficiaire : ' + v.beneficiary, 'Numéro du bon : ' + v.code, "Valable jusqu'au : " + fmtDate(v.validUntil, 'fr'), '',
-        'Voir, télécharger (PDF) ou imprimer le bon : ' + voucherUrl(v.code), '',
-        'Pour réserver le soin, il suffit d\'appeler ou d\'écrire au ' + PHONE + ' ou de réserver en ligne sur ' + SITE + 'reservation.html, en indiquant le numéro du bon.', '',
+        'Télécharger le bon (PDF) : ' + voucherUrl(v.code) + '&download=1',
+        'Voir ou imprimer le bon en ligne : ' + voucherUrl(v.code), '',
+        'Pour convenir du rendez-vous, appelez Delphine au ' + PHONE + ' (téléphone / WhatsApp) en indiquant le numéro du bon.', '',
         'Au plaisir de vous accueillir,', '', 'Delphine Flagner', '📱 WhatsApp : ' + PHONE + ' - ' + WHATSAPP_LINK
       ];
       return sendMail({
