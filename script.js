@@ -83,9 +83,7 @@ var ADS_CONVERSIONS = {
   mapsClick:    { label: 'FcKLCOy9k8AdEN2BkP9E' },             // Itinéraire - Clic Google Maps (secondaire)
   whatsappClick:{ label: 'EfZfCMbQg8odEN2BkP9E' },             // Contact - Clic WhatsApp (site) (secondaire)
   // Bon cadeau - Commande en ligne (principale). Valeur = prix du bon, envoyée par gift.js.
-  // /!\ Coller ici le libellé (label) de l'action de conversion créée dans Google Ads :
-  // tant qu'il est vide, aucune commande de bon cadeau n'est comptée dans Ads.
-  giftVoucher:  { label: '' }
+  giftVoucher:  { label: 'PZ5MCM274csdEN2BkP9E' }
 };
 
 function trackConversion(name, extra){
