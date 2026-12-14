@@ -36,7 +36,7 @@ Adresse d'expédition par défaut : bons-cadeaux@eclatdutemps.com (modifiable av
 - Prix des bons : `CATALOG` dans `netlify/functions/vouchers.mjs` et dans `gift.js` (garder les deux identiques).
 - Durée de validité : `VALIDITY_MONTHS` dans ces deux mêmes fichiers.
 - Conditions affichées : section « Conditions » de `bons-cadeaux.html` et `gift-vouchers.html`
-  (les lignes `hidden data-a-completer` sont à compléter puis à rendre visibles).
+ (aucune mention d'échange ni de remboursement).
 
 ## Paiement en ligne (plus tard)
 Pour encaisser en ligne (carte et TWINT) : créer un compte Stripe, puis brancher Stripe Checkout sur la commande
