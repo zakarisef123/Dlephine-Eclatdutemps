@@ -65,3 +65,7 @@
 /gift-vouchers  /gift-vouchers.html  301!
 /bon-cadeau  /bon-cadeau.html  301!
 /espace-bons-cadeaux  /espace-bons-cadeaux.html  301!
+
+# Instagram : eclatdutemps.com/instagram renvoie vers le compte Instagram (pour cartes, flyers, QR codes).
+/instagram  https://www.instagram.com/kobido_geneve_eclatdutemps/  302!
+/insta  https://www.instagram.com/kobido_geneve_eclatdutemps/  302!
