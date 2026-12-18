@@ -1596,3 +1596,8 @@
 @media (max-width:600px){
   .btn{white-space:normal;max-width:100%;justify-content:center;text-align:center;line-height:1.35;}
 }
+
+/* Pied de page : bouton Instagram sous le logo */
+.footer-instagram{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:10px 18px;border:1px solid rgba(255,255,255,.35);border-radius:999px;color:#f3e9dc;text-decoration:none;font-size:.92rem;transition:background .2s,border-color .2s;}
+.footer-instagram:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.6);}
+.footer-instagram svg{flex:0 0 auto;}
